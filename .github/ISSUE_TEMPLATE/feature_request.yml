@@ -1,0 +1,20 @@
+name: 💡 功能建议 / Feature Request
+description: 提出新工作流想法或现有交互优化建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的真实痛点场景 / What problem are you trying to solve?
+      placeholder: 描述你日常多 Agent 开发时遇到的具体卡点
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的解决方案 / Proposed Solution
+      placeholder: 你希望班底怎样处理这个场景？
+    validations:
+      required: true

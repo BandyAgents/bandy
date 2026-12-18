@@ -1,0 +1,32 @@
+name: 🤖 新 AI CLI 适配请求 / CLI Adapter Request
+description: 希望班底新增或改进某款编程 Agent CLI 的自动发现、派工或审批支持
+title: "[Adapter]: "
+labels: ["adapter", "enhancement"]
+body:
+  - type: input
+    id: cli_name
+    attributes:
+      label: CLI 工具名称与官网 / CLI Name & Link
+      placeholder: 例如 OpenHands CLI / https://...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: protocol
+    attributes:
+      label: 支持的调用方式 / Supported Protocol
+      options:
+        - ACP (--acp)
+        - 无头 JSON 流 (--output-format stream-json 等)
+        - 仅交互式 TUI (PTY)
+        - 不确定
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: 安装路径、常用命令与期望场景 / Install Path & Usage Details
+      placeholder: 例如 npm 全局安装、Windows/macOS 常见安装位置、是否支持只读或 Plan 模式等
+    validations:
+      required: true

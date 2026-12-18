@@ -1,0 +1,55 @@
+name: 🐛 Bug 反馈 / Bug Report
+description: 反馈崩溃、CLI 发现异常、派工失败、Worktree 赛马、回滚或界面问题
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！建议在班底左下角点击 **「? 帮助、更新与诊断包」→「导出脱敏诊断包」**，直接把导出的 JSON 拖入下方（已自动擦除 API Key、Token、邮箱、聊天正文和源码路径）。
+        **请勿在 Issue 中粘贴任何真实的 API Key 或私有代码片段。**
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统 / OS
+      options:
+        - macOS (Apple Silicon / arm64)
+        - macOS (Intel / x64)
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - Linux (其他)
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: 班底版本号 / Bandy Version
+      placeholder: 例如 v0.1.0-beta.1
+    validations:
+      required: true
+
+  - type: input
+    id: affected_cli
+    attributes:
+      label: 涉及的 AI CLI 及版本（如适用）/ Affected CLI & Version
+      placeholder: 例如 Codex 0.174 / Claude Code 2.1 / Antigravity 1.5 / 无关
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / Description & Steps to Reproduce
+      description: 请说明你做了什么操作、实际发生了什么、预期行为是什么。
+      placeholder: |
+        1. 打开项目群 ...
+        2. 同时 @Codex @Claude 发送 ...
+        3. 预期：... 实际：...
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 脱敏诊断包或报错截图（可选但强烈推荐）/ Sanitized Diagnostics or Screenshots
+      description: 可直接拖拽脱敏诊断包 `.json` 文件或脱敏后的截图到此处。

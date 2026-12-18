@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>班底 Bandy — Local-First Multi-Agent Coding Workbench</title>
+  <meta
+    name="description"
+    content="Local-first multi-agent group chat workbench for Claude Code, Codex CLI, Antigravity & 20+ coding CLIs. Project scan import, multi-@ Worktree racing, inline diff rework, hidden Git safe rollback, global Attention Inbox & controlled A2A handoff."
+  />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131823;
+      --surface-2: #192131;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #eef2ff;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, rgba(56, 189, 248, 0.14), transparent 60%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(12px);
+      background: rgba(11, 14, 20, 0.8);
+      border-bottom: 1px solid var(--border);
+      z-index: 20;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      object-fit: cover;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+      background: var(--surface);
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--surface-2);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .hero {
+      padding: 72px 0 44px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      background: rgba(52, 211, 153, 0.08);
+      color: var(--accent-2);
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0 auto 16px;
+      max-width: 840px;
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+    }
+
+    .subtitle {
+      margin: 0 auto 30px;
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 15px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #2563eb);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .btn-muted {
+      color: var(--muted);
+      cursor: default;
+    }
+
+    .btn-muted:hover {
+      transform: none;
+      border-color: var(--border);
+    }
+
+    .trust-strip {
+      max-width: 780px;
+      margin: 18px auto 0;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(251, 191, 36, 0.28);
+      background: rgba(251, 191, 36, 0.06);
+      color: #fde68a;
+      font-size: 13px;
+    }
+
+    section { padding: 40px 0; }
+
+    h2 {
+      font-size: 26px;
+      margin: 0 0 20px;
+      letter-spacing: -0.015em;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .card-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+    }
+
+    .faq-item:last-child { border-bottom: 0; }
+    .faq-item strong { display: block; margin-bottom: 4px; font-size: 15px; }
+    .faq-item p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img class="brand-icon" src="./icon.png" alt="Bandy" onerror="this.style.display='none'" />
+        <span>班底 Bandy</span>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="zh-CN">简体中文</button>
+          <button type="button" class="lang-btn" data-lang="en-US">English</button>
+          <button type="button" class="lang-btn" data-lang="ja-JP">日本語</button>
+        </div>
+        <a class="btn" style="padding: 7px 14px; font-size: 13px;" href="https://github.com/fws94/bandy" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge" data-i18n="heroBadge">v0.1.0-beta.1 公测首发 · Local-First 永久免登录免费 · BYOS 零抽成</div>
+      <h1 data-i18n="heroTitle">把你电脑上的全部 AI 编程助手，拉进同一个项目群协同开发</h1>
+      <p class="subtitle" data-i18n="heroSubtitle">
+        30 秒扫描导入本机项目与 20+ CLI，支持同题多 @ 隔离 Worktree 赛马、行内 Diff 批注审修闭环、隐藏 Git 逐文件安全回滚、跨项目「待我处理」全局收件箱与受控 A2A 交接。
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/fws94/bandy/releases/tag/v0.1.0-beta.1" target="_blank" rel="noopener" data-i18n="ctaMac">下载 macOS 版 (.dmg)</a>
+        <a class="btn btn-primary" href="https://github.com/fws94/bandy/releases/tag/v0.1.0-beta.1" target="_blank" rel="noopener" data-i18n="ctaWin">下载 Windows 版 (.exe)</a>
+        <span class="btn btn-muted" data-i18n="ctaLinux">Linux · 计划 W9 发布</span>
+      </div>
+      <div class="trust-strip" data-i18n="smartScreenNote">
+        Windows 公测透明提示：个人独立开发首期暂无商业 EV 证书，如遇 SmartScreen 提示请核对 GitHub Releases 中的 SHA256SUMS.txt 后选择「更多信息 → 仍要运行」。
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="featuresHeading">v0.1.0-beta.1 首发 · 4 大核心工作流（W1–W3）</h2>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-kicker">01 · ZERO-CONFIG</div>
+          <h3 data-i18n="f1Title">30 秒扫描导入项目 &amp; 自动发现 20+ CLI</h3>
+          <p data-i18n="f1Desc">只读扫描本机 Codex / Claude Code / Pi / Cursor 历史项目一键批量建群，自动发现 20+ 国内外编程 CLI，支持多会话线程与模型 / Effort 选择。</p>
+        </article>
+        <article class="card">
+          <div class="card-kicker">02 · WORKTREE RACING &amp; INLINE DIFF</div>
+          <h3 data-i18n="f2Title">同题多 @ 赛马 + 行内 Diff 批注一键返工</h3>
+          <p data-i18n="f2Desc">同时 @Codex @Claude 在独立 Git Worktree 并行解题，并排对比 Diff 择优采纳；选中改动行写批注一键发回原 Agent 修改。</p>
+        </article>
+        <article class="card">
+          <div class="card-kicker">03 · SAFE ROLLBACK</div>
+          <h3 data-i18n="f3Title">隐藏 Git 检查点 + 逐文件安全回滚 + 内嵌终端</h3>
+          <p data-i18n="f3Desc">不污染 git log 记录隐藏检查点，回滚前逐文件展示可恢复与受保护清单，绝不误伤你原有的未提交改动；内置可折叠终端抽屉随时跑测试。</p>
+        </article>
+        <article class="card">
+          <div class="card-kicker">04 · ATTENTION INBOX &amp; A2A HANDOFF</div>
+          <h3 data-i18n="f4Title">全局「待我处理」收件箱 + 审批分级 + 受控交接</h3>
+          <p data-i18n="f4Desc">按 ⌘I / Ctrl+I 秒跳全项目最久阻塞的审批或 Plan，支持 4 档审批策略调节；Agent 完工后可提议交接给下一位好友一键接力 Review。</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="roadmapHeading">接下来每周免费更新路线图（W4 → W9）</h2>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-kicker">W4 – W5 · QUOTA &amp; MEMORY</div>
+          <h3 data-i18n="r1Title">套餐额度 429 自动切换 · 项目共享记忆</h3>
+          <p data-i18n="r1Desc">W4 解锁 Codex / Antigravity / 智谱 GLM / 火山方舟 / 百炼共享额度与 429 降级链；W5 解锁 .agent-hub/memory.md、FTS5 检索与 Project Pulse。</p>
+        </article>
+        <article class="card">
+          <div class="card-kicker">W6 – W7 · PREVIEW &amp; ECOSYSTEM</div>
+          <h3 data-i18n="r2Title">前端 Design Mode 预览 · IM 桥接 · CLI / MCP</h3>
+          <p data-i18n="r2Desc">W6 解锁内嵌预览抓元素与飞书 / 钉钉 / Slack / Telegram 桥接；W7 解锁本机隔离 agent-hub CLI、Stdio MCP Server 与一键 Skill。</p>
+        </article>
+        <article class="card">
+          <div class="card-kicker">W8 – W9 · REMOTE &amp; V1.0</div>
+          <h3 data-i18n="r3Title">手机 E2EE 端到端遥控 · 跨机协作 &amp; Linux</h3>
+          <p data-i18n="r3Desc">W8 压轴解锁手机扫码 X25519 + AES-256-GCM 遥控与离线 Web Push；W9 正式发布跨机协作、SSH 开发机、Linux 安装包与可选远程订阅。</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="agentsHeading">原生适配 20+ 海外与国产编程 Agent</h2>
+      <div class="chips">
+        <span class="chip">Codex CLI</span>
+        <span class="chip">Claude Code</span>
+        <span class="chip">Antigravity (agy)</span>
+        <span class="chip">GitHub Copilot CLI</span>
+        <span class="chip">Cline CLI</span>
+        <span class="chip">Grok Build</span>
+        <span class="chip">OpenCode</span>
+        <span class="chip">Pi / Oh My Pi</span>
+        <span class="chip">Hermes Agent</span>
+        <span class="chip">DeepSeek Harness</span>
+        <span class="chip">Qwen Code</span>
+        <span class="chip">Kimi CLI</span>
+        <span class="chip">Qoder CLI</span>
+        <span class="chip">iFlow CLI</span>
+        <span class="chip">Baidu Comate</span>
+        <span class="chip">Huawei CodeArts</span>
+        <span class="chip">Tencent CodeBuddy / WorkBuddy</span>
+        <span class="chip">MiniMax Code</span>
+        <span class="chip">ZCode (Z.AI)</span>
+        <span class="chip">Trae</span>
+        <span class="chip">Universal ACP / PTY</span>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="faqHeading">Local-First 隐私与信任 FAQ</h2>
+      <div class="card">
+        <div class="faq-item">
+          <strong data-i18n="q1">本机使用需要登录或付费吗？</strong>
+          <p data-i18n="a1">不需要。本机单机全部 Agent 协作、Worktree 赛马、安全回滚与 .agent-hub/ 交接永久免登录免费，断网也能 100% 离线使用。</p>
+        </div>
+        <div class="faq-item">
+          <strong data-i18n="q2">我的 API Key 和账号凭据会上传到服务器吗？</strong>
+          <p data-i18n="a2">绝对不会。模型 API Key 与原生 CLI 登录态严格保留在你的本机系统凭据库（safeStorage）中，BYOS 零抽成；应用内一键导出的诊断包也会深度脱敏擦除所有密钥、Token、邮箱与用户路径。</p>
+        </div>
+        <div class="faq-item">
+          <strong data-i18n="q3">聊天与交接记录存在哪里？卸载软件会丢吗？</strong>
+          <p data-i18n="a3">遵循 File-over-App 原则：主存本机 SQLite，并原子投影为项目目录下人类与 AI 均可直接读取的 .agent-hub/ 文件结构，数据永远归你所有。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 班底 Bandy · Local-First Multi-Agent Workbench</span>
+      <div class="footer-links">
+        <a href="https://github.com/fws94/bandy/releases" target="_blank" rel="noopener" data-i18n="linkReleases">下载与 SHA-256</a>
+        <a href="https://github.com/fws94/bandy/issues/new/choose" target="_blank" rel="noopener" data-i18n="linkIssues">反馈与 Issue</a>
+        <a href="https://github.com/fws94/bandy/discussions" target="_blank" rel="noopener" data-i18n="linkDiscussions">社区讨论</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const DICT = {
+      'zh-CN': {
+        heroBadge: 'v0.1.0-beta.1 公测首发 · Local-First 永久免登录免费 · BYOS 零抽成',
+        heroTitle: '把你电脑上的全部 AI 编程助手，拉进同一个项目群协同开发',
+        heroSubtitle: '30 秒扫描导入本机项目与 20+ CLI，支持同题多 @ 隔离 Worktree 赛马、行内 Diff 批注审修闭环、隐藏 Git 逐文件安全回滚、跨项目「待我处理」全局收件箱与受控 A2A 交接。',
+        ctaMac: '下载 macOS 版 (.dmg)',
+        ctaWin: '下载 Windows 版 (.exe)',
+        ctaLinux: 'Linux · 计划 W9 发布',
+        smartScreenNote: 'Windows 公测透明提示：个人独立开发首期暂无商业 EV 证书，如遇 SmartScreen 提示请核对 GitHub Releases 中的 SHA256SUMS.txt 后选择「更多信息 → 仍要运行」。',
+        featuresHeading: 'v0.1.0-beta.1 首发 · 4 大核心工作流（W1–W3）',
+        f1Title: '30 秒扫描导入项目 & 自动发现 20+ CLI',
+        f1Desc: '只读扫描本机 Codex / Claude Code / Pi / Cursor 历史项目一键批量建群，自动发现 20+ 国内外编程 CLI，支持多会话线程与模型 / Effort 选择。',
+        f2Title: '同题多 @ 赛马 + 行内 Diff 批注一键返工',
+        f2Desc: '同时 @Codex @Claude 在独立 Git Worktree 并行解题，并排对比 Diff 择优采纳；选中改动行写批注一键发回原 Agent 修改。',
+        f3Title: '隐藏 Git 检查点 + 逐文件安全回滚 + 内嵌终端',
+        f3Desc: '不污染 git log 记录隐藏检查点，回滚前逐文件展示可恢复与受保护清单，绝不误伤你原有的未提交改动；内置可折叠终端抽屉随时跑测试。',
+        f4Title: '全局「待我处理」收件箱 + 审批分级 + 受控交接',
+        f4Desc: '按 ⌘I / Ctrl+I 秒跳全项目最久阻塞的审批或 Plan，支持 4 档审批策略调节；Agent 完工后可提议交接给下一位好友一键接力 Review。',
+        roadmapHeading: '接下来每周免费更新路线图（W4 → W9）',
+        r1Title: '套餐额度 429 自动切换 · 项目共享记忆',
+        r1Desc: 'W4 解锁 Codex / Antigravity / 智谱 GLM / 火山方舟 / 百炼共享额度与 429 降级链；W5 解锁 .agent-hub/memory.md、FTS5 检索与 Project Pulse。',
+        r2Title: '前端 Design Mode 预览 · IM 桥接 · CLI / MCP',
+        r2Desc: 'W6 解锁内嵌预览抓元素与飞书 / 钉钉 / Slack / Telegram 桥接；W7 解锁本机隔离 agent-hub CLI、Stdio MCP Server 与一键 Skill。',
+        r3Title: '手机 E2EE 端到端遥控 · 跨机协作 & Linux',
+        r3Desc: 'W8 压轴解锁手机扫码 X25519 + AES-256-GCM 遥控与离线 Web Push；W9 正式发布跨机协作、SSH 开发机、Linux 安装包与可选远程订阅。',
+        agentsHeading: '原生适配 20+ 海外与国产编程 Agent',
+        faqHeading: 'Local-First 隐私与信任 FAQ',
+        q1: '本机使用需要登录或付费吗？',
+        a1: '不需要。本机单机全部 Agent 协作、Worktree 赛马、安全回滚与 .agent-hub/ 交接永久免登录免费，断网也能 100% 离线使用。',
+        q2: '我的 API Key 和账号凭据会上传到服务器吗？',
+        a2: '绝对不会。模型 API Key 与原生 CLI 登录态严格保留在你的本机系统凭据库（safeStorage）中，BYOS 零抽成；应用内一键导出的诊断包也会深度脱敏擦除所有密钥、Token、邮箱与用户路径。',
+        q3: '聊天与交接记录存在哪里？卸载软件会丢吗？',
+        a3: '遵循 File-over-App 原则：主存本机 SQLite，并原子投影为项目目录下人类与 AI 均可直接读取的 .agent-hub/ 文件结构，数据永远归你所有。',
+        linkReleases: '下载与 SHA-256',
+        linkIssues: '反馈与 Issue',
+        linkDiscussions: '社区讨论'
+      },
+      'en-US': {
+        heroBadge: 'v0.1.0-beta.1 Public Beta · Local-First Free Forever · BYOS Zero Markup',
+        heroTitle: 'Put Claude Code, Codex & 20+ Coding CLIs into One Project Group Chat',
+        heroSubtitle: 'Import existing projects and 20+ CLIs in 30 seconds. Run multi-@ Worktree racing, close the inline diff review-rework loop, roll back safely per file, and triage every approval via the global Attention Inbox.',
+        ctaMac: 'Download for macOS (.dmg)',
+        ctaWin: 'Download for Windows (.exe)',
+        ctaLinux: 'Linux · Planned for W9',
+        smartScreenNote: 'Windows Beta Note: Independent release without a commercial EV cert yet. Verify SHA256SUMS.txt on GitHub Releases and choose "More info → Run anyway" if SmartScreen prompts.',
+        featuresHeading: 'v0.1.0-beta.1 Launch · 4 Core Workflows (W1–W3)',
+        f1Title: '30-Second Project Scan & 20+ CLI Auto-Discovery',
+        f1Desc: 'Read-only scan of Codex, Claude Code, Pi & Cursor workspaces with batch import, multi-session threads, and per-agent model & reasoning effort controls.',
+        f2Title: 'Multi-@ Worktree Racing & Inline Diff Rework',
+        f2Desc: '@ multiple agents on the same prompt in isolated Git worktrees, compare diffs side by side, and comment directly on diff lines to send rework back.',
+        f3Title: 'Hidden Git Checkpoints, Per-File Rollback & Terminal',
+        f3Desc: 'Captures hidden Git checkpoints without polluting git log, protects your existing uncommitted edits during rollback, and includes an embedded terminal drawer.',
+        f4Title: 'Global Attention Inbox, Approval Levels & A2A Handoffs',
+        f4Desc: 'Press ⌘I / Ctrl+I to jump straight to the oldest blocked approval or Plan across repos, tune 4 approval levels, and confirm controlled agent-to-agent handoffs.',
+        roadmapHeading: 'Weekly Free Feature Drops Ahead (W4 → W9)',
+        r1Title: '429 Quota Failover · Shared Project Memory',
+        r1Desc: 'W4 unlocks unified quota tracking & 429 backup chains; W5 unlocks .agent-hub/memory.md, SQLite FTS5 search, and cross-agent Project Pulse.',
+        r2Title: 'Design Mode Preview · IM Bridges · Local CLI / MCP',
+        r2Desc: 'W6 unlocks embedded Design Mode preview & Slack/Telegram/Lark/DingTalk bridges; W7 unlocks the isolated local CLI, Stdio MCP server & one-click Skills.',
+        r3Title: 'E2EE Mobile Remote · Cross-Machine & Linux',
+        r3Desc: 'W8 unlocks X25519 + AES-256-GCM mobile remote approvals & offline Web Push; W9 brings cross-machine collaboration, remote SSH targets, Linux & optional Pro/Team.',
+        agentsHeading: 'Native Support for 20+ Coding Agents',
+        faqHeading: 'Local-First Privacy & Trust FAQ',
+        q1: 'Is login or a subscription required for local usage?',
+        a1: 'Never. All local multi-agent orchestration, Worktree racing, safe rollback, and .agent-hub/ handoffs are free forever offline.',
+        q2: 'Do my API keys or credentials ever leave my machine?',
+        a2: 'Never. API keys stay strictly inside your OS keychain (safeStorage) with zero token markup. Exported diagnostics bundles automatically scrub all keys, tokens, emails, and user paths.',
+        q3: 'Where is my project history stored?',
+        a3: 'File-over-App: stored locally in SQLite and atomically projected into readable .agent-hub/ files inside each repository.',
+        linkReleases: 'Releases & SHA-256',
+        linkIssues: 'Report Issues',
+        linkDiscussions: 'Discussions'
+      },
+      'ja-JP': {
+        heroBadge: 'v0.1.0-beta.1 パブリックベータ · ローカル永久無料 · BYOS 手数料ゼロ',
+        heroTitle: 'Claude Code・Codex・20+ の AI コーディング CLI を 1 つのプロジェクトチャットへ',
+        heroSubtitle: '既存プロジェクトと 20+ CLI を 30 秒で一括取り込み。複数 @ による Worktree 並列比較、行内 Diff 修正依頼、隠し Git 安全ロールバック、全プロジェクト横断の受信箱と A2A 引継ぎを搭載。',
+        ctaMac: 'macOS 版をダウンロード (.dmg)',
+        ctaWin: 'Windows 版をダウンロード (.exe)',
+        ctaLinux: 'Linux 版 · W9 公開予定',
+        smartScreenNote: 'Windows ベータ版の案内：個人開発初期のため商用 EV 証明書は未導入です。GitHub Releases の SHA256SUMS.txt を確認の上、SmartScreen 表示時は「詳細情報 → 実行」をお選びください。',
+        featuresHeading: 'v0.1.0-beta.1 初回公開 · 4 つのコアワークフロー（W1–W3）',
+        f1Title: '30 秒プロジェクト自動スキャン & 20+ CLI 検出',
+        f1Desc: 'Codex・Claude Code・Pi・Cursor の既存履歴を読み取り専用で一括インポート。複数スレッドとモデル / Effort 切替にも対応。',
+        f2Title: 'Worktree 並列比較 & 行内 Diff コメント再依頼',
+        f2Desc: '同一課題を複数エージェントに隔離 Worktree で並列依頼し、Diff を比較採用。変更行にコメントを書いてそのまま修正依頼できます。',
+        f3Title: '隠し Git チェックポイント・安全な復元・内蔵ターミナル',
+        f3Desc: 'git log を汚さずにチェックポイントを記録し、既存の未コミット変更を守りながらファイル単位で安全にロールバックできます。',
+        f4Title: '横断「要対応」受信箱・承認レベル調整・A2A 引継ぎ',
+        f4Desc: '⌘I / Ctrl+I で最も古い承認待ちへ即ジャンプ。4 段階の承認レベル調整とワンクリックの安全なエージェント間引継ぎに対応。',
+        roadmapHeading: '今後の毎週無料アップデート予定（W4 → W9）',
+        r1Title: 'クォータ監視 & 429 自動切替・共有メモリ',
+        r1Desc: 'W4 で統合クォータ監視と 429 フェイルオーバー、W5 で .agent-hub/memory.md・FTS5 検索・Project Pulse を順次開放。',
+        r2Title: 'Design Mode プレビュー・IM 連携・CLI / MCP',
+        r2Desc: 'W6 で内蔵プレビューと Slack/Telegram 等への通知連携、W7 でローカル隔離 CLI・Stdio MCP Server・Skill 自動導入を開放。',
+        r3Title: 'E2EE スマホリモコン・マシン間連携 & Linux',
+        r3Desc: 'W8 で X25519 + AES-256-GCM 暗号化スマホリモコンとオフライン通知、W9 でマシン間連携・SSH・Linux 正式版を公開予定。',
+        agentsHeading: '20+ の国内外コーディング Agent にネイティブ対応',
+        faqHeading: 'Local-First プライバシーと信頼性 FAQ',
+        q1: 'ローカル利用にログインや課金は必要ですか？',
+        a1: '不要です。ローカル単体での全機能はログイン不要・オフライン対応で永久無料です。',
+        q2: 'API キーや認証情報がサーバーに送信されますか？',
+        a2: '一切送信されません。認証情報は OS キーチェーン内のみに保管され、診断パック出力時も機密情報・メール・ホームパスを自動マスクします。',
+        q3: 'チャット履歴や引継ぎデータはどこに保存されますか？',
+        a3: 'File-over-App 設計に基づき、ローカル SQLite と各リポジトリ内の .agent-hub/ に読みやすい形式で保存されます。',
+        linkReleases: 'リリース・SHA-256',
+        linkIssues: '不具合報告・要望',
+        linkDiscussions: 'ディスカッション'
+      }
+    };
+
+    function applyLang(lang) {
+      const bundle = DICT[lang] || DICT['en-US'];
+      document.documentElement.lang = lang;
+      for (const el of document.querySelectorAll('[data-i18n]')) {
+        const key = el.getAttribute('data-i18n');
+        if (bundle[key]) el.textContent = bundle[key];
+      }
+      for (const btn of document.querySelectorAll('.lang-btn')) {
+        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+      }
+    }
+
+    for (const btn of document.querySelectorAll('.lang-btn')) {
+      btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang')));
+    }
+
+    const navLang = (navigator.language || '').toLowerCase();
+    if (navLang.startsWith('ja')) applyLang('ja-JP');
+    else if (navLang.startsWith('zh')) applyLang('zh-CN');
+    else applyLang('en-US');
+  </script>
+</body>
+</html>

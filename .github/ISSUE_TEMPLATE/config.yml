@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 社区讨论与使用问答 / Community Discussions
+    url: https://github.com/fws94/bandy/discussions
+    about: 使用技巧、工作流交流、公测建议请前往 Discussions
+  - name: 📦 下载最新版本与校验值 / Releases & SHA-256
+    url: https://github.com/fws94/bandy/releases
+    about: 下载 macOS / Windows 最新安装包与 SHA256SUMS.txt
