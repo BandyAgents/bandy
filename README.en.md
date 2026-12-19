@@ -11,6 +11,8 @@
 
 Bandy brings 20+ coding agents, including Codex, Claude Code and Antigravity, into one project chat on your desktop. Ask one agent to review another’s patch, or have them tackle the same task independently and compare the results.
 
+<br>
+
 ## 01 Project import
 
 <img align="right" src="./assets/chapter-import.png" width="120" alt="Three project folders become separate chats" />
@@ -21,6 +23,8 @@ Bandy finds projects in the local session history of supported coding tools. In 
 
 Choose the agents for each group and start a new thread for each task. You can also open a project directly from a local folder.
 
+<br>
+
 ## 02 Review-Fix Loop
 
 <img align="right" src="./assets/chapter-review.png" width="120" alt="Antigravity reviews the patch, Codex revises it and Antigravity checks the fix" />
@@ -30,6 +34,8 @@ Choose the agents for each group and start a new thread for each task. You can a
 Why did a coupon turn a ¥100 order into a ¥110 bill? Give Antigravity read-only access to review the code and assign fixes to Codex. They work in **one shared, isolated Git worktree**.
 
 Antigravity spots a missing lower bound on the discount rate. Codex sets the minimum to zero and adds a regression test. All eight tests pass. Bandy sends the fix back to Antigravity for review. You check the diff and merge the patch. The order stays at ¥100.
+
+<br>
 
 ## 03 Parallel Racing
 
@@ -48,6 +54,8 @@ In the coupon example, both versions pass their own tests. Try a −10% discount
 
 </details>
 
+<br>
+
 ## 04 Inline feedback
 
 <img align="right" src="./assets/chapter-inline.png" width="120" alt="An inline review comment changes the timeout from 30,000 to 10,000 milliseconds" />
@@ -57,6 +65,8 @@ In the coupon example, both versions pass their own tests. Try a −10% discount
 Leave a note on the line you want changed. Bandy sends the file name, line number and surrounding diff to the agent that wrote the code.
 
 Ask Codex to shorten the default timeout from 30 seconds to 10 and test the exact moment a coupon expires. After you accept the patch, you can clean up the temporary worktrees. A rollback preview shows which files can be restored and which local edits are protected.
+
+<br>
 
 ## 05 Approvals and handoffs
 
@@ -68,11 +78,15 @@ Ask Codex for a plan to improve the status page and get back to the checkout pro
 
 The Inbox also collects handoff suggestions. Confirm a read-only handoff to Antigravity so it can check negative discounts and coupon expiry in the revised checkout code.
 
+<br>
+
 ## Getting started
 
 The first desktop beta, `v0.1.0-beta.1`, is in preparation. **No installer has been published yet.** We plan to support macOS 13 or later on Apple silicon and Intel, and Windows x64. Check [GitHub Releases](https://github.com/BandyAgents/bandy/releases) for installers and checksums when available.
 
 Once installed, sign in to your preferred coding tools, open Bandy and choose **New Project Group**. Codex and Antigravity are the pair in this example. Pick the agents you use. The app supports English, 简体中文, 繁體中文 and 日本語.
+
+<br>
 
 ## Get to know Bandy in seven questions
 
@@ -110,6 +124,8 @@ When you use a cloud model, your coding tool may send prompts and relevant code 
 
 Bandy manages projects and tasks locally. It stores chats and task results in a local SQLite database and keeps project-specific files in `.agent-hub/`.
 
+<br>
+
 ## On the roadmap
 
 | Wave | Feature | Use case |
@@ -122,6 +138,8 @@ Bandy manages projects and tasks locally. It stores chats and task results in a 
 | W9 | **SSH and Linux** | Run tasks on a remote machine over SSH and review changes locally. Install Bandy on Linux. |
 
 W4 through W9 show the planned release order. See [GitHub Releases](https://github.com/BandyAgents/bandy/releases) for confirmed features and dates.
+
+<br>
 
 [Report an issue or request a tool](https://github.com/BandyAgents/bandy/issues/new/choose) · [Discuss workflows](https://github.com/BandyAgents/bandy/discussions) · [Report a security issue privately](./SECURITY.md) · [Icon credits and licenses](./assets/agent-icon-notices.txt)
 

@@ -11,6 +11,8 @@
 
 班底 Bandy 把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。你可以让它们分工审代码，也可以让它们各写一版，再挑出最合适的方案。
 
+<br>
+
 ## 01 项目导入
 
 <img align="right" src="./assets/chapter-import.png" width="120" alt="三个本地项目分别建群" />
@@ -21,6 +23,8 @@ Bandy 从本机会话记录里找出你做过的项目。比如勾选结算服�
 
 每个群都能单独选助手、开新会话。新项目也可以直接选择本地文件夹。
 
+<br>
+
 ## 02 审修闭环
 
 <img align="right" src="./assets/chapter-review.png" width="120" alt="Antigravity 与 Codex 轮流审核和修改" />
@@ -30,6 +34,8 @@ Bandy 从本机会话记录里找出你做过的项目。比如勾选结算服�
 100 元的订单，用券后反而要付 110 元。让 Antigravity 只读审核，Codex 负责修改。两位助手共用**同一份隔离的 Git 工作树**。
 
 Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回归测试。8 项测试通过后，Bandy 自动请 Antigravity 复审。你看过最终改动再合并，订单实付回到 100 元。
+
+<br>
 
 ## 03 并行赛马
 
@@ -48,6 +54,8 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 </details>
 
+<br>
+
 ## 04 行内批注
 
 <img align="right" src="./assets/chapter-inline.png" width="120" alt="在超时设置的代码行上批注，把 30000 毫秒改成 10000 毫秒" />
@@ -57,6 +65,8 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 在代码旁写下「把默认超时从 30 秒改为 10 秒，再补一条优惠券恰好到期时的测试」。Bandy 会把批注、文件名、行号和附近的代码差异一起发回给 Codex。
 
 检查修改后，采纳方案并清理临时工作树。需要撤回时，先看回滚预览，确认哪些文件能恢复、哪些本地改动会受保护。
+
+<br>
 
 ## 05 审批与交接
 
@@ -68,11 +78,15 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 「待我处理」也会列出交接建议。你确认后，Antigravity 就能以只读方式复核结算代码，检查负折扣和优惠券到期时的处理。
 
+<br>
+
 ## 开始使用
 
 首个桌面测试版 `v0.1.0-beta.1` 正在准备中，**安装包尚未公开**。计划支持 macOS 13 及以上（Apple 芯片和 Intel 芯片）和 Windows x64。发布后可在 [GitHub Releases](https://github.com/BandyAgents/bandy/releases) 获取安装包和校验值。
 
 安装后，先在常用的编程工具里完成授权，再打开 Bandy，点击「新建项目群」。上面用 Codex 和 Antigravity 举例，你也可以换成自己的组合。界面支持简体中文、繁體中文、English 和日本語。
+
+<br>
 
 ## 七个问答了解Bandy
 
@@ -110,6 +124,8 @@ Bandy 无需注册或登录，永久免费，不收抽成。你可以继续用�
 
 Bandy 在本机管理项目和任务，聊天记录与任务结果保存在本机的 SQLite 数据库中。项目相关文件保存在 `.agent-hub/` 目录下。
 
+<br>
+
 ## 后续计划
 
 | 阶段 | 计划功能 | 使用场景 |
@@ -122,6 +138,8 @@ Bandy 在本机管理项目和任务，聊天记录与任务结果保存在本�
 | W9 | **跨设备协作与 Linux** | 通过 SSH 把任务交给远程开发机，在本机审查改动。提供 Linux 安装包。 |
 
 W4 至 W9 表示计划发布顺序，具体功能和时间以[发布公告](https://github.com/BandyAgents/bandy/releases)为准。
+
+<br>
 
 [提交问题或申请适配新工具](https://github.com/BandyAgents/bandy/issues/new/choose) · [分享使用经验](https://github.com/BandyAgents/bandy/discussions) · [私下报告安全问题](./SECURITY.md) · [图标来源与许可](./assets/agent-icon-notices.txt)
 

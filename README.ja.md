@@ -11,6 +11,8 @@
 
 Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コーディングツールを、プロジェクトごとのチャットで使えるデスクトップアプリです。レビューと修正を分担させたり、同じタスクを別々に依頼して仕上がりを比べたりできます。
 
+<br>
+
 ## 01 プロジェクトの取り込み
 
 <img align="right" src="./assets/chapter-import.png" width="120" alt="3 つのプロジェクトフォルダからグループを作成" />
@@ -21,6 +23,8 @@ Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コ�
 
 グループごとにメンバーを選び、タスクごとにスレッドを分けられます。ローカルのフォルダから直接プロジェクトを開くこともできます。
 
+<br>
+
 ## 02 レビュー修正ループ
 
 <img align="right" src="./assets/chapter-review.png" width="120" alt="Antigravity の指摘に沿って Codex が修正し、再びレビューに回す" />
@@ -30,6 +34,8 @@ Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コ�
 100 円の注文にクーポンを使ったら、なぜか支払額が 110 円に。Antigravity に読み取り専用のレビューを、Codex に修正を依頼します。2 つのエージェントが**隔離された同じ Git worktree** で作業します。
 
 Antigravity が割引率に下限がないことを指摘し、Codex が下限を 0% に設定して回帰テストを追加します。8 件のテストが通ると、Bandy が Antigravity に再レビューを依頼します。最後に差分を確認してマージすると、支払額は 100 円に戻りました。
+
+<br>
 
 ## 03 並列比較
 
@@ -48,6 +54,8 @@ Antigravity が割引率に下限がないことを指摘し、Codex が下限�
 
 </details>
 
+<br>
+
 ## 04 行ごとのコメント
 
 <img align="right" src="./assets/chapter-inline.png" width="120" alt="タイムアウトを 30000 ミリ秒から 10000 ミリ秒に変更する差分" />
@@ -57,6 +65,8 @@ Antigravity が割引率に下限がないことを指摘し、Codex が下限�
 直してほしい行にコメントを書くと、Bandy がファイル名、行番号、前後の差分を添えて、実装を担当したエージェントに送ります。
 
 たとえば、タイムアウトを 30 秒から 10 秒に変更し、クーポンの有効期限ぴったりのケースもテストに加えるよう Codex に頼めます。採用後は一時的な worktree を整理できます。変更を戻す前に、復元できるファイルと保護されるローカルの変更を確認できます。
+
+<br>
 
 ## 05 承認と引き継ぎ
 
@@ -68,11 +78,15 @@ Codex にステータスページの改修計画を依頼したら、決済プ�
 
 「要対応」には引き継ぎの提案も届きます。Antigravity への引き継ぎを承認すると、割引率が負の場合や有効期限の境界での動作を読み取り専用で確認してもらえます。
 
+<br>
+
 ## 利用を始めるには
 
 初回ベータ版 `v0.1.0-beta.1` は準備中です。**インストーラーはまだ公開していません。** macOS 13 以降（Apple シリコン、Intel）と Windows x64 に対応予定です。公開後は [GitHub Releases](https://github.com/BandyAgents/bandy/releases) からインストーラーとチェックサムを入手できます。
 
 インストール後、使いたいツールの認証を済ませて、Bandy の「新規プロジェクトグループ」を選びます。ここでは Codex と Antigravity を例にしましたが、普段お使いのツールを組み合わせられます。表示言語は日本語、English、简体中文、繁體中文に対応しています。
+
+<br>
 
 ## 7つのQ&AでわかるBandy
 
@@ -110,6 +124,8 @@ Bandy は登録やログインが不要で、ずっと無料です。手数料�
 
 Bandy はプロジェクトとタスクを端末上で管理します。チャット履歴とタスクの結果はローカルの SQLite データベースに、プロジェクト用のファイルは `.agent-hub/` に保存します。
 
+<br>
+
 ## 今後の予定
 
 | 段階 | 予定機能 | 利用シーン |
@@ -122,6 +138,8 @@ Bandy はプロジェクトとタスクを端末上で管理します。チャ�
 | W9 | **SSH と Linux 版** | SSH でリモート開発機に作業を依頼し、手元で差分を確認できます。Linux 版も提供予定です。 |
 
 W4〜W9 はリリース予定順です。機能と公開時期は [GitHub Releases](https://github.com/BandyAgents/bandy/releases) でお知らせします。
+
+<br>
 
 [不具合の報告・対応ツールのリクエスト](https://github.com/BandyAgents/bandy/issues/new/choose) · [使い方の相談](https://github.com/BandyAgents/bandy/discussions) · [セキュリティ上の問題を非公開で報告](./SECURITY.md) · [アイコンの出典とライセンス](./assets/agent-icon-notices.txt)
 
