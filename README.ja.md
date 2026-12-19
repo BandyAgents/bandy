@@ -1,4 +1,4 @@
-[简体中文](./README.md) · [English](./README.en.md) · **日本語**
+[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · [English](./README.en.md) · **日本語**
 
 # マルチエージェント時代は、Bandy ひとつで。
 
@@ -139,4 +139,4 @@ W4〜W9 はリリース予定順です。機能と公開時期は [GitHub Releas
 
 ---
 
-[简体中文](./README.md) · [English](./README.en.md)
+[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · [English](./README.en.md)

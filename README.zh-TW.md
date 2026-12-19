@@ -1,0 +1,142 @@
+[简体中文](./README.md) · **繁體中文** · [English](./README.en.md) · [日本語](./README.ja.md)
+
+# 多Agent時代，一個Bandy就夠了
+
+**完全在本機執行，免登入、永久免費，直接沿用自己的 AI 訂閱，不收任何抽成**
+
+**[▶ 觀看產品示範（1 分 46 秒，繁體中文字幕）](https://bandyagents.github.io/bandy/demo/zh-TW.html)**<br>
+[官網](https://bandyagents.github.io/bandy/?lang=zh-TW) · [公測進度](#開始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [回報問題](https://github.com/BandyAgents/bandy/issues/new/choose)
+
+[![班底 Bandy 支援 20 多款 AI 程式設計助手，包括 Codex、Claude Code、Antigravity、Qwen Code 和 Kimi Code](./assets/agents-zh-TW.jpg)](https://bandyagents.github.io/bandy/demo/zh-TW.html)
+
+班底 Bandy 讓你在同一個專案群組裡使用 Codex、Claude Code、Antigravity 等 20 多款 AI 程式設計助手。你可以請一位助手寫程式、另一位審查，也能讓它們各寫一版，再挑出最合適的方案。
+
+<br>
+
+## 功能簡介
+
+### 01 匯入專案
+
+<img align="right" src="./assets/chapter-import.png" width="120" alt="三個本機專案各自建立群組" />
+
+**一次為三個專案建立群組**
+
+Bandy 會從電腦裡的對話紀錄找出你做過的專案。勾選結帳服務、狀態頁和命令列工具，按一下「匯入所選專案」，就能分別建立三個專案群組。
+
+每個群組都能自行選擇助手，也能為不同任務開啟新對話。新專案則可以直接選取本機資料夾。
+
+### 02 審修閉環
+
+<img align="right" src="./assets/chapter-review.png" width="120" alt="Antigravity 負責審查，Codex 負責修正，完成後再交回複審" />
+
+**改好後，自動送回複審**
+
+一筆 100 元的訂單，套用優惠券後竟然要付 110 元。讓 Antigravity 以唯讀模式審查程式碼，交給 Codex 修正。兩位助手共用**同一份獨立的 Git 工作樹**。
+
+Antigravity 發現折扣率只設了上限。Codex 把下限設為 0，並補上迴歸測試。8 項測試全數通過後，Bandy 自動請 Antigravity 複審。你確認最後的差異再合併，應付金額就回到 100 元。
+
+### 03 並行賽馬
+
+<img align="right" src="./assets/chapter-parallel.png" width="120" alt="兩位助手分別實作同一項需求" />
+
+**同一個需求，兩種做法**
+
+想比較不同的寫法？在同一則訊息裡同時標註 `@Codex` 和 `@Antigravity`。Bandy 會為每位助手建立**獨立的 Git 工作樹**，讓它們同時修改同一個檔案，互不影響。
+
+兩個版本都通過了各自的測試。把同一筆訂單的折扣率設為 −10%，一版收 100 元，另一版卻收 110 元。按「檢視 Diff」找出差異，再按「採納此方案」合併選定的版本。
+
+<details>
+<summary>查看「並行賽馬」的實際畫面</summary>
+
+![Bandy 繁體中文介面並列兩張方案卡，顯示各自的分支、變更檔案、「檢視 Diff」與「採納此方案」按鈕](./assets/bandy-zh-TW.png)
+
+</details>
+
+### 04 行內批註
+
+<img align="right" src="./assets/chapter-inline.png" width="120" alt="在程式碼旁批註，將逾時設定從 30000 毫秒改為 10000 毫秒" />
+
+**把批註和行號一起送回修改**
+
+在要改的那行程式碼旁寫下「把預設逾時從 30 秒改為 10 秒，再補一項優惠券剛好到期時的測試」。Bandy 會把批註、檔名、行號和前後幾行的程式碼差異一起傳給 Codex。
+
+確認修改後，就能採納方案並清理暫存的工作樹。如果想撤銷變更，可以先預覽哪些檔案能還原、哪些本機修改會受到保護。
+
+### 05 審批與交接
+
+<img align="right" src="./assets/chapter-handoff.png" width="120" alt="「待我處理」彙整等待核准的方案與交接建議" />
+
+**跨專案的待辦事項，集中確認**
+
+請 Codex 先提出狀態頁的改善方案，你就能切回結帳專案繼續看程式碼。在 Mac 按 `⌘I`，或在 Windows 按 `Ctrl+I`，即可跳到等待你核准的方案。
+
+「待我處理」也會列出交接建議。你確認後，Antigravity 就能以唯讀模式複核結帳程式碼，檢查折扣率為負數和優惠券到期時的處理方式。
+
+<br>
+
+## 開始使用
+
+首個桌面測試版 `v0.1.0-beta.1` 正在準備中，**尚未公開安裝檔**。預計支援 macOS 13 以上版本（Apple 晶片及 Intel 處理器）與 Windows x64。發布後可到 [GitHub Releases](https://github.com/BandyAgents/bandy/releases) 取得安裝檔與校驗碼。
+
+安裝後，先在常用的程式設計工具中完成授權，再開啟 Bandy，點選「新增專案群組」。上面以 Codex 和 Antigravity 為例，也可以換成你慣用的組合。介面支援簡體中文、繁體中文、English 和日本語。
+
+<br>
+
+## 七個問答了解Bandy
+
+Bandy 在本機執行。使用雲端模型時，AI 工具仍需連網，費用依原服務供應商的規定計算。
+
+### 1. 班底 Bandy 是什麼？
+
+Bandy 是一款桌面應用程式，讓多位 AI 助手在同一個專案群組裡分工撰寫、審查和修改程式碼。支援 Codex、Claude Code、Antigravity 等 20 多款工具。
+
+### 2. 既有專案需要重新設定嗎？
+
+通常不用。先在常用的 AI 工具裡完成授權，開啟 Bandy 後，從本機對話紀錄勾選專案，就能一次建立多個群組。找不到專案時，也可以直接選取資料夾。
+
+### 3. 跟同時開好幾個終端機相比，可以省下哪些步驟？
+
+不用在終端機之間來回複製審查意見。啟動「審修閉環」後，Antigravity 先審查 Codex 寫的程式碼，等 Codex 改好，Bandy 就會自動請 Antigravity 複審。你也可以讓它們各寫一版，再決定要合併哪一版。
+
+### 4. AI 把程式改壞了，能還原嗎？
+
+有 Git 檢查點的任務可以還原。先開啟還原預覽，逐一確認哪些檔案能還原、哪些本機修改會受到保護，再決定是否執行。
+
+你也可以事先限制助手的權限，只讓它審查程式碼，或要求先提出方案。支援互動式審批的工具提供「嚴格審閱」、「平衡模式」、「高自治」和「全自動」四種設定，預設為「平衡模式」。
+
+### 5. 在哪裡查看多個專案的核准請求？
+
+開啟「待我處理」，就能一起查看各專案的核准請求和交接建議。按 `⌘I`（Mac）或 `Ctrl+I`（Windows）即可跳到等待核准的項目。
+
+### 6. 使用 Bandy 需要註冊或另外付費嗎？
+
+Bandy 免註冊、免登入，永久免費，也不收抽成。你可以沿用現有的 AI 訂閱或 API 金鑰。第三方工具可能需要另外登入，用量限制和費用依各服務供應商的規定計算。
+
+### 7. 程式碼和金鑰會離開我的電腦嗎？
+
+使用雲端模型時，AI 工具可能會將提示詞和相關程式碼傳送給服務供應商。如果透過 API 金鑰連線，工具會使用金鑰向你指定的服務驗證身分。
+
+Bandy 在本機管理專案和任務，將對話紀錄與任務結果儲存在本機的 SQLite 資料庫中。專案相關檔案則存放在 `.agent-hub/` 目錄下。
+
+<br>
+
+## 後續計畫
+
+| 階段 | 預計推出的功能 | 使用情境 |
+| :---: | --- | --- |
+| W4 | **用量監控與自動切換** | 查看訂閱的剩餘額度，遇到流量限制時自動切換至備用服務。 |
+| W5 | **專案共享記憶** | 將重要決策存為專案記憶，換助手時自動附上近期進度。 |
+| W6 | **設計預覽與訊息審批** | 在預覽畫面點選網頁元素，請助手修改。透過飛書、釘釘、Slack 或 Telegram 接收通知、核准操作。 |
+| W7 | **CLI 與 MCP 整合** | 從終端機或 MCP 用戶端搜尋專案記憶、查看程式碼差異或交接任務。 |
+| W8 | **手機遙控** | 掃描 QR Code 連接電腦，在手機上查看即時輸出、核准操作或分派任務。 |
+| W9 | **跨裝置協作與 Linux** | 透過 SSH 將任務交給遠端開發機，在本機審查變更。提供 Linux 安裝檔。 |
+
+W4 至 W9 代表預計推出的順序，實際功能和時程以[發布公告](https://github.com/BandyAgents/bandy/releases)為準。
+
+<br>
+
+[回報問題或建議支援新工具](https://github.com/BandyAgents/bandy/issues/new/choose) · [分享使用經驗](https://github.com/BandyAgents/bandy/discussions) · [私下回報安全問題](./SECURITY.md) · [圖示來源與授權](./assets/agent-icon-notices.txt)
+
+---
+
+[简体中文](./README.md) · [English](./README.en.md) · [日本語](./README.ja.md)

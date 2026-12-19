@@ -1,4 +1,4 @@
-**简体中文** · [English](./README.en.md) · [日本語](./README.ja.md)
+**简体中文** · [繁體中文](./README.zh-TW.md) · [English](./README.en.md) · [日本語](./README.ja.md)
 
 # 多Agent时代，一个Bandy就够了
 
@@ -139,4 +139,4 @@ W4 至 W9 表示计划发布顺序，具体功能和时间以[发布公告](http
 
 ---
 
-[English](./README.en.md) · [日本語](./README.ja.md)
+[繁體中文](./README.zh-TW.md) · [English](./README.en.md) · [日本語](./README.ja.md)

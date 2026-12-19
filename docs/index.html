@@ -275,6 +275,19 @@
     }
 
     .footer-links a:hover { color: var(--text); }
+    html:lang(zh-TW) body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+
+    @media (max-width: 610px) {
+      .nav { height: auto; padding-block: 10px; display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+      .nav-actions { display: contents; }
+      .nav-actions > a { grid-area: 1 / 2; }
+      .lang-switch { grid-area: 2 / 1 / 3 / -1; }
+      .lang-btn { flex: 1; white-space: nowrap; padding: 7px 2px; }
+      .grid-2, .grid-3 { grid-template-columns: minmax(0, 1fr); }
+      .card, .trust-strip, .faq-item { overflow-wrap: anywhere; }
+    }
   </style>
 </head>
 <body>
@@ -287,6 +300,7 @@
       <div class="nav-actions">
         <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-btn active" data-lang="zh-CN">简体中文</button>
+          <button type="button" class="lang-btn" data-lang="zh-TW">繁體中文</button>
           <button type="button" class="lang-btn" data-lang="en-US">English</button>
           <button type="button" class="lang-btn" data-lang="ja-JP">日本語</button>
         </div>
@@ -454,6 +468,42 @@
         linkIssues: '反馈与 Issue',
         linkDiscussions: '社区讨论'
       },
+      'zh-TW': {
+        heroBadge: 'v0.1.0-beta.1 準備中 · 免登入、永久免費 · 不收抽成',
+        heroTitle: '多 Agent 時代，一個 Bandy 就夠了',
+        heroSubtitle: '把 Codex、Claude Code、Antigravity 等 20 多款 AI 程式設計助手放進同一個專案群組。你可以讓它們分工寫程式、審查和修正，也能讓它們各寫一版，再比較結果。',
+        ctaMac: 'macOS 發布進度',
+        ctaWin: 'Windows 發布進度',
+        ctaLinux: 'Linux · 預計於 W9 推出',
+        smartScreenNote: '首個桌面測試版尚未公開安裝檔。發布後，可到 GitHub Releases 取得 macOS 和 Windows 安裝檔及 SHA-256 校驗碼。',
+        featuresHeading: '功能簡介',
+        f1Title: '從本機匯入專案，一次建立多個群組',
+        f1Desc: '從電腦裡的對話紀錄勾選既有專案，或直接選取資料夾。Bandy 會找出已安裝的命令列工具，讓你為各個專案選擇助手、模型和推理強度。',
+        f2Title: '比較兩種做法，在程式碼旁留下批註',
+        f2Desc: '同時標註兩位助手，讓它們在各自的 Git 工作樹裡實作。你可以並排比較結果、留下行內批註，也可以啟動「審修閉環」，讓一位助手審查，另一位修正，再自動送回複審。',
+        f3Title: '還原變更前，先看哪些檔案會受影響',
+        f3Desc: '有 Git 檢查點的任務可以預覽還原結果。逐一確認哪些檔案能還原、哪些本機修改受到保護，還能開啟內建終端機執行測試。',
+        f4Title: '集中核准各專案的請求，確認交接',
+        f4Desc: '按 ⌘I 或 Ctrl+I，跳到等待核准的方案。「待我處理」也會列出交接建議，讓你決定是否請另一位助手以唯讀模式複核程式碼。',
+        roadmapHeading: '後續計畫（W4 至 W9）',
+        r1Title: '用量監控與專案共享記憶',
+        r1Desc: '查看訂閱的剩餘額度，遇到流量限制時自動切換至備用服務。換助手時，讓它接手前先讀取專案決策和近期進度。',
+        r2Title: '設計預覽、訊息審批與 CLI／MCP 整合',
+        r2Desc: '在預覽畫面點選要修改的元素。透過飛書、釘釘、Slack 或 Telegram 核准操作，也能從終端機或 MCP 用戶端交接任務。',
+        r3Title: '手機遙控、跨裝置協作與 Linux',
+        r3Desc: '掃描 QR Code 連接電腦，在手機上查看進度、核准操作。也計畫支援透過 SSH 使用遠端開發機，並提供 Linux 安裝檔。',
+        agentsHeading: '支援 20 多款 AI 程式設計助手',
+        faqHeading: '本機使用與隱私',
+        q1: '使用 Bandy 需要登入或另外付費嗎？',
+        a1: 'Bandy 免登入、永久免費，也不收抽成。你可沿用既有的 AI 訂閱或 API 金鑰。第三方工具可能需要另行登入，費用與用量限制依各服務供應商的規定計算。',
+        q2: '程式碼和 API 金鑰會離開我的電腦嗎？',
+        a2: '使用雲端模型時，AI 工具可能會將提示詞和相關程式碼傳送給服務供應商。若透過 API 金鑰連線，工具會用金鑰向你指定的服務驗證身分。',
+        q3: '對話紀錄和交接資料儲存在哪裡？',
+        a3: 'Bandy 在本機管理專案與任務，將對話紀錄和任務結果儲存在本機 SQLite 資料庫中。專案相關檔案則存放在 .agent-hub/ 目錄下。',
+        linkReleases: '發布紀錄與 SHA-256',
+        linkIssues: '回報問題',
+        linkDiscussions: '社群討論'
+      },
       'en-US': {
         heroBadge: 'v0.1.0-beta.1 Public Beta · Local-First Free Forever · BYOS Zero Markup',
         heroTitle: 'Put Claude Code, Codex & 20+ Coding CLIs into One Project Group Chat',
@@ -528,24 +578,41 @@
       }
     };
 
+    const originalTitle = document.title;
+    const repoLink = document.querySelector('.nav-actions > a');
+    const repoUrl = repoLink.href;
+
     function applyLang(lang) {
       const bundle = DICT[lang] || DICT['en-US'];
       document.documentElement.lang = lang;
+      document.title = lang === 'zh-TW' ? '班底 Bandy · 多 Agent 程式開發工作台' : originalTitle;
+      repoLink.href = lang === 'zh-TW' ? repoUrl + '/blob/main/README.zh-TW.md' : repoUrl;
       for (const el of document.querySelectorAll('[data-i18n]')) {
         const key = el.getAttribute('data-i18n');
         if (bundle[key]) el.textContent = bundle[key];
       }
       for (const btn of document.querySelectorAll('.lang-btn')) {
-        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+        const selected = btn.getAttribute('data-lang') === lang;
+        btn.classList.toggle('active', selected);
+        btn.setAttribute('aria-pressed', String(selected));
       }
     }
 
     for (const btn of document.querySelectorAll('.lang-btn')) {
-      btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang')));
+      btn.addEventListener('click', () => {
+        const lang = btn.getAttribute('data-lang');
+        applyLang(lang);
+        const url = new URL(location.href);
+        url.searchParams.set('lang', lang);
+        history.replaceState(null, '', url);
+      });
     }
 
     const navLang = (navigator.language || '').toLowerCase();
-    if (navLang.startsWith('ja')) applyLang('ja-JP');
+    const requested = new URLSearchParams(location.search).get('lang');
+    if (Object.prototype.hasOwnProperty.call(DICT, requested)) applyLang(requested);
+    else if (/^zh-(?:hant|tw|hk|mo)(?:-|$)/.test(navLang)) applyLang('zh-TW');
+    else if (navLang.startsWith('ja')) applyLang('ja-JP');
     else if (navLang.startsWith('zh')) applyLang('zh-CN');
     else applyLang('en-US');
   </script>

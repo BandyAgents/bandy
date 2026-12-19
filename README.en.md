@@ -1,4 +1,4 @@
-[简体中文](./README.md) · **English** · [日本語](./README.ja.md)
+[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · **English** · [日本語](./README.ja.md)
 
 # In the multi-agent era, all you need is Bandy.
 
@@ -139,4 +139,4 @@ W4 through W9 show the planned release order. See [GitHub Releases](https://gith
 
 ---
 
-[简体中文](./README.md) · [日本語](./README.ja.md)
+[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · [日本語](./README.ja.md)
