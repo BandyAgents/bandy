@@ -7,7 +7,7 @@ Bandy is built around strict **Local-First** and **BYOS (Bring Your Own Subscrip
 1. **Zero Credential Exfiltration**: Model API keys and native CLI credentials remain strictly on your local machine (OS keychain via Electron `safeStorage` or local environment variables). Bandy never proxies your model traffic or adds token markup.
 2. **Read-Only Project Scanning**: The local project scanner only reads session metadata headers to discover existing workspaces. It never modifies third-party CLI files and never extracts API keys or tokens.
 3. **Sanitized Diagnostics Bundles**: Diagnostics exported via **Help & Support → Export Sanitized Diagnostics** automatically scrub API keys, JWTs, OAuth tokens, emails, user home paths, chat message bodies, and repository source code.
-4. **Installer Integrity**: Every release published under [GitHub Releases](https://github.com/fws94/bandy/releases) ships with `SHA256SUMS.txt`. macOS releases are signed with Developer ID and notarized by Apple.
+4. **Installer Integrity**: Every release published under [GitHub Releases](https://github.com/BandyAgents/bandy/releases) ships with `SHA256SUMS.txt`. macOS releases are signed with Developer ID and notarized by Apple.
 
 ## Reporting a Vulnerability / 报告安全问题
 

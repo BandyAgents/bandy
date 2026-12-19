@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/fws94/bandy/releases"><img src="https://img.shields.io/badge/release-v0.1.0--beta.1-0ea5e9?style=flat-square" alt="Latest Beta" /></a>
+  <a href="https://github.com/BandyAgents/bandy/releases"><img src="https://img.shields.io/badge/release-v0.1.0--beta.1-0ea5e9?style=flat-square" alt="Latest Beta" /></a>
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-10b981?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/badge/local--first-free%20forever%20offline-6366f1?style=flat-square" alt="Local-First" />
   <img src="https://img.shields.io/badge/languages-简中%20%7C%20繁中%20%7C%20EN%20%7C%20日本語-64748b?style=flat-square" alt="4 Languages" />
@@ -66,7 +66,7 @@
 
 ## 📦 下载与安装
 
-前往 **[GitHub Releases](https://github.com/fws94/bandy/releases)** 下载 `v0.1.0-beta.1` 安装包：
+前往 **[GitHub Releases](https://github.com/BandyAgents/bandy/releases)** 下载 `v0.1.0-beta.1` 安装包：
 
 | 平台 | 安装包格式 | 说明 |
 | :--- | :--- | :--- |
@@ -120,8 +120,8 @@ shasum -a 256 "班底 Bandy-0.1.0-beta.1-arm64.dmg"
 
 公测期高频迭代，欢迎随时提 Bug 或功能建议：
 
-- **提交 Bug / 适配新 CLI / 功能建议**：[GitHub Issues](https://github.com/fws94/bandy/issues/new/choose)（建议附上应用内导出的脱敏诊断包 JSON）
-- **使用交流与经验分享**：[GitHub Discussions](https://github.com/fws94/bandy/discussions)
+- **提交 Bug / 适配新 CLI / 功能建议**：[GitHub Issues](https://github.com/BandyAgents/bandy/issues/new/choose)（建议附上应用内导出的脱敏诊断包 JSON）
+- **使用交流与经验分享**：[GitHub Discussions](https://github.com/BandyAgents/bandy/discussions)
 - **微信公测交流群**：*(发布时放入防过期的个人联系二维码或活码图片，如 `assets/wechat-group.png`)*
 
 ---
@@ -137,4 +137,4 @@ shasum -a 256 "班底 Bandy-0.1.0-beta.1-arm64.dmg"
 - **Global Attention Inbox (`⌘I` / `Ctrl+I`), adjustable approval levels & controlled A2A handoffs**: Jump directly to the oldest pending approval or Plan across all repositories, tune approval strictness per workflow, and confirm agent-to-agent handoffs in one click.
 - **Local-First & Free Forever Offline**: No account required for local usage, zero token markup (BYOS), and 4 built-in languages (`zh-CN`, `zh-TW`, `en-US`, `ja-JP`).
 
-Download installers & `SHA256SUMS.txt` from **[GitHub Releases](https://github.com/fws94/bandy/releases)** or open an issue via **[GitHub Issues](https://github.com/fws94/bandy/issues/new/choose)**.
+Download installers & `SHA256SUMS.txt` from **[GitHub Releases](https://github.com/BandyAgents/bandy/releases)** or open an issue via **[GitHub Issues](https://github.com/BandyAgents/bandy/issues/new/choose)**.
