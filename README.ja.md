@@ -13,7 +13,9 @@ Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コ�
 
 <br>
 
-## 01 プロジェクトの取り込み
+## 機能紹介
+
+### 01 プロジェクトの取り込み
 
 <img align="right" src="./assets/chapter-import.png" width="120" alt="3 つのプロジェクトフォルダからグループを作成" />
 
@@ -23,9 +25,7 @@ Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コ�
 
 グループごとにメンバーを選び、タスクごとにスレッドを分けられます。ローカルのフォルダから直接プロジェクトを開くこともできます。
 
-<br>
-
-## 02 レビュー修正ループ
+### 02 レビュー修正ループ
 
 <img align="right" src="./assets/chapter-review.png" width="120" alt="Antigravity の指摘に沿って Codex が修正し、再びレビューに回す" />
 
@@ -35,9 +35,7 @@ Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コ�
 
 Antigravity が割引率に下限がないことを指摘し、Codex が下限を 0% に設定して回帰テストを追加します。8 件のテストが通ると、Bandy が Antigravity に再レビューを依頼します。最後に差分を確認してマージすると、支払額は 100 円に戻りました。
 
-<br>
-
-## 03 並列比較
+### 03 並列比較
 
 <img align="right" src="./assets/chapter-parallel.png" width="120" alt="同じ依頼を別々の作業ツリーで実行" />
 
@@ -54,9 +52,7 @@ Antigravity が割引率に下限がないことを指摘し、Codex が下限�
 
 </details>
 
-<br>
-
-## 04 行ごとのコメント
+### 04 行ごとのコメント
 
 <img align="right" src="./assets/chapter-inline.png" width="120" alt="タイムアウトを 30000 ミリ秒から 10000 ミリ秒に変更する差分" />
 
@@ -66,9 +62,7 @@ Antigravity が割引率に下限がないことを指摘し、Codex が下限�
 
 たとえば、タイムアウトを 30 秒から 10 秒に変更し、クーポンの有効期限ぴったりのケースもテストに加えるよう Codex に頼めます。採用後は一時的な worktree を整理できます。変更を戻す前に、復元できるファイルと保護されるローカルの変更を確認できます。
 
-<br>
-
-## 05 承認と引き継ぎ
+### 05 承認と引き継ぎ
 
 <img align="right" src="./assets/chapter-handoff.png" width="120" alt="承認待ちの計画と引き継ぎの提案を一覧表示" />
 

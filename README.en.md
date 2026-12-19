@@ -13,7 +13,9 @@ Bandy brings 20+ coding agents, including Codex, Claude Code and Antigravity, in
 
 <br>
 
-## 01 Project import
+## Features
+
+### 01 Project import
 
 <img align="right" src="./assets/chapter-import.png" width="120" alt="Three project folders become separate chats" />
 
@@ -23,9 +25,7 @@ Bandy finds projects in the local session history of supported coding tools. In 
 
 Choose the agents for each group and start a new thread for each task. You can also open a project directly from a local folder.
 
-<br>
-
-## 02 Review-Fix Loop
+### 02 Review-Fix Loop
 
 <img align="right" src="./assets/chapter-review.png" width="120" alt="Antigravity reviews the patch, Codex revises it and Antigravity checks the fix" />
 
@@ -35,9 +35,7 @@ Why did a coupon turn a ¥100 order into a ¥110 bill? Give Antigravity read-onl
 
 Antigravity spots a missing lower bound on the discount rate. Codex sets the minimum to zero and adds a regression test. All eight tests pass. Bandy sends the fix back to Antigravity for review. You check the diff and merge the patch. The order stays at ¥100.
 
-<br>
-
-## 03 Parallel Racing
+### 03 Parallel Racing
 
 <img align="right" src="./assets/chapter-parallel.png" width="120" alt="Bandy sends the same prompt to two separate worktrees" />
 
@@ -54,9 +52,7 @@ In the coupon example, both versions pass their own tests. Try a −10% discount
 
 </details>
 
-<br>
-
-## 04 Inline feedback
+### 04 Inline feedback
 
 <img align="right" src="./assets/chapter-inline.png" width="120" alt="An inline review comment changes the timeout from 30,000 to 10,000 milliseconds" />
 
@@ -66,9 +62,7 @@ Leave a note on the line you want changed. Bandy sends the file name, line numbe
 
 Ask Codex to shorten the default timeout from 30 seconds to 10 and test the exact moment a coupon expires. After you accept the patch, you can clean up the temporary worktrees. A rollback preview shows which files can be restored and which local edits are protected.
 
-<br>
-
-## 05 Approvals and handoffs
+### 05 Approvals and handoffs
 
 <img align="right" src="./assets/chapter-handoff.png" width="120" alt="The Inbox holds plans and handoff requests from multiple projects" />
 

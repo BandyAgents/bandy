@@ -13,7 +13,9 @@
 
 <br>
 
-## 01 项目导入
+## 功能简介
+
+### 01 项目导入
 
 <img align="right" src="./assets/chapter-import.png" width="120" alt="三个本地项目分别建群" />
 
@@ -23,9 +25,7 @@ Bandy 从本机会话记录里找出你做过的项目。比如勾选结算服�
 
 每个群都能单独选助手、开新会话。新项目也可以直接选择本地文件夹。
 
-<br>
-
-## 02 审修闭环
+### 02 审修闭环
 
 <img align="right" src="./assets/chapter-review.png" width="120" alt="Antigravity 与 Codex 轮流审核和修改" />
 
@@ -35,9 +35,7 @@ Bandy 从本机会话记录里找出你做过的项目。比如勾选结算服�
 
 Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回归测试。8 项测试通过后，Bandy 自动请 Antigravity 复审。你看过最终改动再合并，订单实付回到 100 元。
 
-<br>
-
-## 03 并行赛马
+### 03 并行赛马
 
 <img align="right" src="./assets/chapter-parallel.png" width="120" alt="同一条需求分给两位助手，分别实现" />
 
@@ -54,9 +52,7 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 </details>
 
-<br>
-
-## 04 行内批注
+### 04 行内批注
 
 <img align="right" src="./assets/chapter-inline.png" width="120" alt="在超时设置的代码行上批注，把 30000 毫秒改成 10000 毫秒" />
 
@@ -66,9 +62,7 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 检查修改后，采纳方案并清理临时工作树。需要撤回时，先看回滚预览，确认哪些文件能恢复、哪些本地改动会受保护。
 
-<br>
-
-## 05 审批与交接
+### 05 审批与交接
 
 <img align="right" src="./assets/chapter-handoff.png" width="120" alt="收件箱汇总待批准的计划与交接建议" />
 
