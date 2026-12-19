@@ -84,12 +84,18 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 </details>
 
-<details>
-<summary>后续计划</summary>
+## 后续计划
 
-用量监控与限流切换、项目共享记忆、设计预览、聊天工具集成、CLI 与 MCP 服务、手机遥控、跨设备协作和 Linux 安装包都在计划中。具体时间以发布公告为准。
+| 阶段 | 计划功能 | 使用场景 |
+| :---: | --- | --- |
+| W4 | **额度监控与自动切换** | 查看订阅剩余额度，遇到限流时自动切换到备用服务。 |
+| W5 | **项目共享记忆** | 把关键决策存为项目记忆，换助手时自动附上近期进展。 |
+| W6 | **设计预览与消息审批** | 在预览里点选页面元素，让助手修改。通过飞书、钉钉、Slack 或 Telegram 接收通知、处理审批。 |
+| W7 | **CLI 与 MCP 接入** | 从终端或 MCP 客户端检索项目记忆、查看代码差异、交接任务。 |
+| W8 | **手机遥控** | 扫码连接电脑，在手机上查看实时输出、批准操作或分配任务。 |
+| W9 | **跨设备协作与 Linux** | 通过 SSH 把任务交给远程开发机，在本机审查改动。提供 Linux 安装包。 |
 
-</details>
+W4 至 W9 表示计划发布顺序，具体功能和时间以[发布公告](https://github.com/BandyAgents/bandy/releases)为准。
 
 [提交问题或申请适配新工具](https://github.com/BandyAgents/bandy/issues/new/choose) · [分享使用经验](https://github.com/BandyAgents/bandy/discussions) · [私下报告安全问题](./SECURITY.md) · [图标来源与许可](./assets/agent-icon-notices.txt)
 

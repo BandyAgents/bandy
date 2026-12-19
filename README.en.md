@@ -84,12 +84,18 @@ Once installed, sign in to your preferred coding tools, open Bandy and choose **
 
 </details>
 
-<details>
-<summary>On the roadmap</summary>
+## On the roadmap
 
-We plan to add usage tracking and provider fallback, shared project memory, design previews, messaging integrations, a CLI and MCP server, mobile access, cross-machine collaboration and Linux packages. Release dates are still open.
+| Wave | Feature | Use case |
+| :---: | --- | --- |
+| W4 | **Quotas and failover** | Track remaining quotas and switch providers automatically when rate-limited. |
+| W5 | **Shared memory** | Save decisions and brief the next agent on recent changes automatically. |
+| W6 | **Preview and approvals** | Select a page element to request edits. Get alerts and approve tasks in Feishu, DingTalk, Slack or Telegram. |
+| W7 | **CLI and MCP** | Search project memory, review diffs and hand off tasks from a terminal or MCP client. |
+| W8 | **Mobile access** | Pair your phone by QR code to see live output, approve actions and assign tasks. |
+| W9 | **SSH and Linux** | Run tasks on a remote machine over SSH and review changes locally. Install Bandy on Linux. |
 
-</details>
+W4 through W9 show the planned release order. See [GitHub Releases](https://github.com/BandyAgents/bandy/releases) for confirmed features and dates.
 
 [Report an issue or request a tool](https://github.com/BandyAgents/bandy/issues/new/choose) · [Discuss workflows](https://github.com/BandyAgents/bandy/discussions) · [Report a security issue privately](./SECURITY.md) · [Icon credits and licenses](./assets/agent-icon-notices.txt)
 
