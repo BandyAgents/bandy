@@ -5,11 +5,13 @@
 **Runs on your device. No login. Free forever. Use your existing AI subscription. Bandy takes no cut.**
 
 **[▶ Watch the demo (1 min 46 sec)](https://bandyagents.github.io/bandy/demo/en.html)**<br>
-[Website](https://bandyagents.github.io/bandy/) · [Beta status](#getting-started) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
+[Website](https://bandyagents.github.io/bandy/?lang=en-US) · [Beta status](#getting-started) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[![Bandy works with 20+ AI coding agents, including Codex, Claude Code, Antigravity, Qwen Code and Kimi Code](./assets/agents-en.jpg)](https://bandyagents.github.io/bandy/demo/en.html)
+[![The English Bandy interface showing branches, changed files, View Diff and Adopt Solution for two parallel proposals](./assets/bandy-en.png)](https://bandyagents.github.io/bandy/demo/en.html)
 
 Bandy brings 20+ coding agents, including Codex, Claude Code and Antigravity, into one project chat on your desktop. Ask one agent to review another’s patch, or have them tackle the same task independently and compare the results.
+
+[See all 20+ supported coding agents](https://bandyagents.github.io/bandy/?lang=en-US#agents)
 
 <br>
 
@@ -44,13 +46,6 @@ Antigravity spots a missing lower bound on the discount rate. Codex sets the min
 Mention `@Codex` and `@Antigravity` in one message. Each agent gets **its own Git worktree**, so both can edit the same file in parallel.
 
 In the coupon example, both versions pass their own tests. Try a −10% discount on the same ¥100 order. One version charges ¥100 and the other charges ¥110. Select **View Diff** on each proposal to see why, then **Adopt Solution** to merge your choice.
-
-<details>
-<summary>See the two proposals in Bandy</summary>
-
-![The English Bandy interface showing branches, changed files, View Diff and Adopt Solution for two parallel proposals](./assets/bandy-en.png)
-
-</details>
 
 ### 04 Inline feedback
 
@@ -134,6 +129,8 @@ Bandy manages projects and tasks locally. It stores chats and task results in a 
 W4 through W9 show the planned release order. See [GitHub Releases](https://github.com/BandyAgents/bandy/releases) for confirmed features and dates.
 
 <br>
+
+You can use the Bandy desktop app on your computer for free, including for commercial work. Third-party AI services set their own fees and usage limits.
 
 [Report an issue or request a tool](https://github.com/BandyAgents/bandy/issues/new/choose) · [Discuss workflows](https://github.com/BandyAgents/bandy/discussions) · [Report a security issue privately](./SECURITY.md) · [Icon credits and licenses](./assets/agent-icon-notices.txt)
 

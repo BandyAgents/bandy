@@ -5,11 +5,13 @@
 **ローカルで動作。ログイン不要で、ずっと無料。ご利用中の AI サブスクリプションをそのまま使え、手数料もかかりません。**
 
 **[▶ デモを見る（1 分 46 秒・日本語字幕）](https://bandyagents.github.io/bandy/demo/ja.html)**<br>
-[公式サイト](https://bandyagents.github.io/bandy/) · [配布状況](#利用を始めるには) · [質問](https://github.com/BandyAgents/bandy/discussions) · [不具合報告](https://github.com/BandyAgents/bandy/issues/new/choose)
+[公式サイト](https://bandyagents.github.io/bandy/?lang=ja-JP) · [配布状況](#利用を始めるには) · [質問](https://github.com/BandyAgents/bandy/discussions) · [不具合報告](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[![Bandy は Codex、Claude Code、Antigravity、Qwen Code、Kimi Code など 20 種類以上の AI コーディングツールに対応](./assets/agents-ja.jpg)](https://bandyagents.github.io/bandy/demo/ja.html)
+[![日本語画面に 2 つの実装のブランチ、変更ファイル、「Diff を見る」「この案を採用」が並んでいる](./assets/bandy-ja.png)](https://bandyagents.github.io/bandy/demo/ja.html)
 
 Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コーディングツールを、プロジェクトごとのチャットで使えるデスクトップアプリです。レビューと修正を分担させたり、同じタスクを別々に依頼して仕上がりを比べたりできます。
+
+[対応する 20 種類以上のツールを見る](https://bandyagents.github.io/bandy/?lang=ja-JP#agents)
 
 <br>
 
@@ -44,13 +46,6 @@ Antigravity が割引率に下限がないことを指摘し、Codex が下限�
 同じメッセージで `@Codex` と `@Antigravity` をメンションします。それぞれが**別々の Git worktree** を使うので、同じファイルを同時に編集できます。
 
 今回の例では、どちらも自分で追加したテストには合格しました。ところが 100 円の注文に −10% の割引率を指定すると、片方は 100 円、もう片方は 110 円に。「Diff を見る」で違いを確かめ、「この案を採用」でマージできます。
-
-<details>
-<summary>並列比較の画面を見る</summary>
-
-![日本語画面に 2 つの実装のブランチ、変更ファイル、「Diff を見る」「この案を採用」が並んでいる](./assets/bandy-ja.png)
-
-</details>
 
 ### 04 行ごとのコメント
 
@@ -134,6 +129,8 @@ Bandy はプロジェクトとタスクを端末上で管理します。チャ�
 W4〜W9 はリリース予定順です。機能と公開時期は [GitHub Releases](https://github.com/BandyAgents/bandy/releases) でお知らせします。
 
 <br>
+
+Bandy のデスクトップアプリは、お使いの端末で個人のプロジェクトにも業務にも無料でご利用いただけます。外部 AI サービスの料金や利用上限は、各社の規定に従います。
 
 [不具合の報告・対応ツールのリクエスト](https://github.com/BandyAgents/bandy/issues/new/choose) · [使い方の相談](https://github.com/BandyAgents/bandy/discussions) · [セキュリティ上の問題を非公開で報告](./SECURITY.md) · [アイコンの出典とライセンス](./assets/agent-icon-notices.txt)
 

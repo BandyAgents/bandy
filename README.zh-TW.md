@@ -7,9 +7,11 @@
 **[▶ 觀看產品示範（1 分 46 秒，繁體中文字幕）](https://bandyagents.github.io/bandy/demo/zh-TW.html)**<br>
 [官網](https://bandyagents.github.io/bandy/?lang=zh-TW) · [公測進度](#開始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [回報問題](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[![班底 Bandy 支援 20 多款 AI 程式設計助手，包括 Codex、Claude Code、Antigravity、Qwen Code 和 Kimi Code](./assets/agents-zh-TW.jpg)](https://bandyagents.github.io/bandy/demo/zh-TW.html)
+[![Bandy 繁體中文介面並列兩張方案卡，顯示各自的分支、變更檔案、「檢視 Diff」與「採納此方案」按鈕](./assets/bandy-zh-TW.png)](https://bandyagents.github.io/bandy/demo/zh-TW.html)
 
 班底 Bandy 讓你在同一個專案群組裡使用 Codex、Claude Code、Antigravity 等 20 多款 AI 程式設計助手。你可以請一位助手寫程式、另一位審查，也能讓它們各寫一版，再挑出最合適的方案。
+
+[查看支援的 20 多款程式設計助手](https://bandyagents.github.io/bandy/?lang=zh-TW#agents)
 
 <br>
 
@@ -44,13 +46,6 @@ Antigravity 發現折扣率只設了上限。Codex 把下限設為 0，並補上
 想比較不同的寫法？在同一則訊息裡同時標註 `@Codex` 和 `@Antigravity`。Bandy 會為每位助手建立**獨立的 Git 工作樹**，讓它們同時修改同一個檔案，互不影響。
 
 兩個版本都通過了各自的測試。把同一筆訂單的折扣率設為 −10%，一版收 100 元，另一版卻收 110 元。按「檢視 Diff」找出差異，再按「採納此方案」合併選定的版本。
-
-<details>
-<summary>查看「並行賽馬」的實際畫面</summary>
-
-![Bandy 繁體中文介面並列兩張方案卡，顯示各自的分支、變更檔案、「檢視 Diff」與「採納此方案」按鈕](./assets/bandy-zh-TW.png)
-
-</details>
 
 ### 04 行內批註
 
@@ -134,6 +129,8 @@ Bandy 在本機管理專案和任務，將對話紀錄與任務結果儲存在�
 W4 至 W9 代表預計推出的順序，實際功能和時程以[發布公告](https://github.com/BandyAgents/bandy/releases)為準。
 
 <br>
+
+Bandy 桌面應用程式可在本機免費用於個人專案及商業工作。第三方 AI 服務的費用與使用限制依各服務供應商的規定計算。
 
 [回報問題或建議支援新工具](https://github.com/BandyAgents/bandy/issues/new/choose) · [分享使用經驗](https://github.com/BandyAgents/bandy/discussions) · [私下回報安全問題](./SECURITY.md) · [圖示來源與授權](./assets/agent-icon-notices.txt)
 

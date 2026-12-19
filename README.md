@@ -5,11 +5,13 @@
 **纯本地运行，免登录永久免费，直接复用你自己的 AI 订阅，不收任何抽成**
 
 **[▶ 观看产品演示（1 分 46 秒）](https://bandyagents.github.io/bandy/demo/)**<br>
-[官网](https://bandyagents.github.io/bandy/) · [公测进度](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
+[官网](https://bandyagents.github.io/bandy/?lang=zh-CN) · [公测进度](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[![班底 Bandy 支持 20 多款 AI 编程助手，包括 Codex、Claude Code、Antigravity、Qwen Code 和 Kimi Code](./assets/agents-zh-CN.jpg)](https://bandyagents.github.io/bandy/demo/)
+[![班底的中文界面里，两张方案卡片并排显示各自的分支、修改文件、查看 Diff 和采纳按钮](./assets/bandy-zh-CN.png)](https://bandyagents.github.io/bandy/demo/)
 
 班底 Bandy 把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。你可以让它们分工审代码，也可以让它们各写一版，再挑出最合适的方案。
+
+[查看支持的 20 多款编程助手](https://bandyagents.github.io/bandy/?lang=zh-CN#agents)
 
 <br>
 
@@ -44,13 +46,6 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 想比较不同的写法？在一条消息里同时 `@Codex` 和 `@Antigravity`。Bandy 给每位助手分配**独立的 Git 工作树**，两边可以同时修改同一个文件。
 
 两份实现都通过了各自的测试，但给同一笔订单传入 −10% 的折扣率，一版收 100 元，另一版收 110 元。点「查看 Diff」找出差异，再点「采纳此方案」合并选中的版本。
-
-<details>
-<summary>查看并行赛马的实际界面</summary>
-
-![班底的中文界面里，两张方案卡片并排显示各自的分支、修改文件、查看 Diff 和采纳按钮](./assets/bandy-zh-CN.png)
-
-</details>
 
 ### 04 行内批注
 
@@ -134,6 +129,8 @@ Bandy 在本机管理项目和任务，聊天记录与任务结果保存在本�
 W4 至 W9 表示计划发布顺序，具体功能和时间以[发布公告](https://github.com/BandyAgents/bandy/releases)为准。
 
 <br>
+
+Bandy 桌面应用可在本机免费用于个人项目和商业工作。第三方 AI 服务的费用和使用限制由各服务商单独规定。
 
 [提交问题或申请适配新工具](https://github.com/BandyAgents/bandy/issues/new/choose) · [分享使用经验](https://github.com/BandyAgents/bandy/discussions) · [私下报告安全问题](./SECURITY.md) · [图标来源与许可](./assets/agent-icon-notices.txt)
 
