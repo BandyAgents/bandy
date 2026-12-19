@@ -7,8 +7,6 @@
 **[▶ 观看产品演示（1 分 46 秒）](https://bandyagents.github.io/bandy/demo/)**<br>
 [官网](https://bandyagents.github.io/bandy/?lang=zh-CN) · [下载未签名公测版](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[![班底 Bandy 支持 20 多款 AI 编程助手，包括 Codex、Claude Code、Antigravity、Qwen Code 和 Kimi Code](./assets/agents-zh-CN.jpg)](https://bandyagents.github.io/bandy/demo/)
-
 班底 Bandy 把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。你可以让它们分工审代码，也可以让它们各写一版，再挑出最合适的方案。
 
 [查看支持的 20 多款编程助手](https://bandyagents.github.io/bandy/?lang=zh-CN#agents)

@@ -7,8 +7,6 @@
 **[▶ Watch the demo (1 min 46 sec)](https://bandyagents.github.io/bandy/demo/en.html)**<br>
 [Website](https://bandyagents.github.io/bandy/?lang=en-US) · [Download the unsigned beta](#getting-started) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[![Bandy works with 20+ AI coding agents, including Codex, Claude Code, Antigravity, Qwen Code and Kimi Code](./assets/agents-en.jpg)](https://bandyagents.github.io/bandy/demo/en.html)
-
 Bandy brings 20+ coding agents, including Codex, Claude Code and Antigravity, into one project chat on your desktop. Ask one agent to review another’s patch, or have them tackle the same task independently and compare the results.
 
 [See all 20+ supported coding agents](https://bandyagents.github.io/bandy/?lang=en-US#agents)

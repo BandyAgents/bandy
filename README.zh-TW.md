@@ -7,8 +7,6 @@
 **[▶ 觀看產品示範（1 分 46 秒，繁體中文字幕）](https://bandyagents.github.io/bandy/demo/zh-TW.html)**<br>
 [官網](https://bandyagents.github.io/bandy/?lang=zh-TW) · [下載未簽署的公測版](#開始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [回報問題](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[![班底 Bandy 支援 20 多款 AI 程式設計助手，包括 Codex、Claude Code、Antigravity、Qwen Code 和 Kimi Code](./assets/agents-zh-TW.jpg)](https://bandyagents.github.io/bandy/demo/zh-TW.html)
-
 班底 Bandy 讓你在同一個專案群組裡使用 Codex、Claude Code、Antigravity 等 20 多款 AI 程式設計助手。你可以請一位助手寫程式、另一位審查，也能讓它們各寫一版，再挑出最合適的方案。
 
 [查看支援的 20 多款程式設計助手](https://bandyagents.github.io/bandy/?lang=zh-TW#agents)

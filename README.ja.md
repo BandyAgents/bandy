@@ -7,8 +7,6 @@
 **[▶ デモを見る（1 分 46 秒・日本語字幕）](https://bandyagents.github.io/bandy/demo/ja.html)**<br>
 [公式サイト](https://bandyagents.github.io/bandy/?lang=ja-JP) · [未署名ベータ版をダウンロード](#利用を始めるには) · [質問](https://github.com/BandyAgents/bandy/discussions) · [不具合報告](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[![Bandy は Codex、Claude Code、Antigravity、Qwen Code、Kimi Code など 20 種類以上の AI コーディングツールに対応](./assets/agents-ja.jpg)](https://bandyagents.github.io/bandy/demo/ja.html)
-
 Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コーディングツールを、プロジェクトごとのチャットで使えるデスクトップアプリです。レビューと修正を分担させたり、同じタスクを別々に依頼して仕上がりを比べたりできます。
 
 [対応する 20 種類以上のツールを見る](https://bandyagents.github.io/bandy/?lang=ja-JP#agents)
