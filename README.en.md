@@ -1,78 +1,98 @@
 [简体中文](./README.md) · **English** · [日本語](./README.ja.md)
 
-# <img src="./assets/icon.png" width="42" height="42" alt="" /> Bandy
+# In the multi-agent era, all you need is Bandy.
 
-**Give two coding agents the same task. Compare their changes before you merge.**
+**Runs on your device. No login. Free forever. Use your existing AI subscription. Bandy takes no cut.**
 
-Bandy brings 20+ coding CLIs, including Codex, Claude Code and Antigravity, into one local-first desktop app. Mention two agents in a project chat and each gets its own Git worktree. Review the changed files, leave an inline comment and send it back to the agent that wrote the code.
+[Website](https://bandyagents.github.io/bandy/) · [Beta status](#getting-started) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[Website](https://bandyagents.github.io/bandy/) · [Beta status](#beta-availability) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
+![Bandy works with 20+ AI coding agents, including Codex, Claude Code, Antigravity, Qwen Code and Kimi Code](./assets/agents-en.jpg)
 
-![A Bandy project chat showing Codex and Antigravity working on coupon rules in separate Git worktrees, with a diff and a merge action for each proposal.](./assets/bandy-en.png)
+Bandy brings 20+ coding agents, including Codex, Claude Code and Antigravity, into one project chat on your desktop. Ask one agent to review another’s patch, or have them tackle the same task independently and compare the results.
 
-## Why did a coupon add $10?
+## 01 Project import
 
-We opened a sample checkout project and sent one message.
+<img align="right" src="./assets/chapter-import.png" width="120" alt="Three project folders become separate chats" />
 
-> `@Codex` `@Antigravity` Check coupon expiry and minimum spend. Cap discounts at 30% and add tests.
+**Three projects. One click.**
 
-Both implementations passed the tests their authors wrote. Then we tried the same edge case in both worktrees. The order was **$100**, the coupon was valid, the minimum spend was met, and the discount rate was **−10%**.
+Bandy finds projects in the local session history of supported coding tools. In this example, we select the checkout API, status page and command-line toolkit and create a chat for each in one click.
 
-| Implementation in this example | How it handled the rate | Total |
-| --- | --- | ---: |
-| Codex | Capped it at 30% and let negative values through | $110 |
-| Antigravity | Kept it between 0% and 30% | $100 |
+Choose the agents for each group and start a new thread for each task. You can also open a project directly from a local folder.
 
-We had specified a maximum discount and left the minimum undefined. For this project, **a coupon must never increase the total**.
+## 02 Review-Fix Loop
 
-Select **View Diff** on the Codex card and leave a comment on the discount calculation.
+<img align="right" src="./assets/chapter-review.png" width="120" alt="Antigravity reviews the patch, Codex revises it and Antigravity checks the fix" />
 
-> Treat negative discounts as zero. Add a regression test that checks a $100 order with a −10% coupon still costs $100.
+**Fixes go back for review automatically.**
 
-Choose **Send Rework to `@Codex`** to send the file name, line number and surrounding diff with your comment. Run the same test in both worktrees, review the changes and choose **Adopt Solution** to merge the version you want. These results come from one example and can vary between runs.
+Why did a coupon turn a $100 order into a $110 bill? Give Antigravity read-only access to review the code and assign fixes to Codex. They work in **one shared, isolated Git worktree**.
 
-## Set up a project chat
+Antigravity spots a missing lower bound on the discount rate. Codex sets the minimum to zero and adds a regression test. All eight tests pass. Bandy sends the fix back to Antigravity for review. You check the diff and merge the patch. The order stays at $100.
 
-1. **Connect your tools.** Install and sign in to your preferred coding CLIs. Bandy can detect more than 20 tools, including Codex, Claude Code, Antigravity, GitHub Copilot CLI, Cline, OpenCode, Pi, Qwen Code and Kimi Code.
-2. **Pick a repository.** Choose **New Project Group** and select a local Git repository, or find a project from the local session history of a supported CLI. Add the agents you want to work with.
-3. **Choose what each agent can do.** Start with a read-only review, ask for a plan or allow edits in the project. For parallel implementations, mention two agents in the same message and allow project edits. Model, reasoning and approval options vary by CLI.
+## 03 Parallel Racing
 
-For tools with interactive approvals, you can choose **Strict Review**, **Balanced**, **Autonomous** or **Full Auto**. In Balanced mode, agents can edit the workspace and ask before running commands. Other tools use their native approval settings.
+<img align="right" src="./assets/chapter-parallel.png" width="120" alt="Bandy sends the same prompt to two separate worktrees" />
 
-## While the agents work
+**One prompt. Two solutions.**
 
-| When you need to… | In Bandy |
-| --- | --- |
-| Review a change | Compare summaries and file lists side by side. Open either diff and leave comments on individual lines. |
-| Get a second opinion | Quote a reply and hand it to another agent with a specific review request. Keep unrelated tasks in separate threads. |
-| Catch a pending decision | Press `⌘I` on macOS or `Ctrl+I` on Windows to jump to a waiting item across projects. The inbox collects approvals, plans, comparisons and unread results. |
-| Check or undo a change | Run tests in the built-in terminal. For tasks with Git checkpoints, preview which files can be restored and which are protected before rolling back. |
+Mention `@Codex` and `@Antigravity` in one message. Each agent gets **its own Git worktree**, so both can edit the same file in parallel.
 
-## Beta availability
+In the coupon example, both versions pass their own tests. Try a −10% discount on the same $100 order. One version charges $100 and the other charges $110. Select **View Diff** on each proposal to see why, then **Adopt Solution** to merge your choice.
 
-The first desktop beta, `v0.1.0-beta.1`, is in preparation. **No installer has been published yet.** Check [GitHub Releases](https://github.com/BandyAgents/bandy/releases) for builds and checksums when they become available.
+<details>
+<summary>See the two proposals in Bandy</summary>
 
-| Platform | Planned package |
-| --- | --- |
-| macOS 13 or later · Apple silicon and Intel | `.dmg` or `.zip` |
-| Windows · x64 | `.exe` installer |
+![The English Bandy interface showing branches, changed files, View Diff and Adopt Solution for two parallel proposals](./assets/bandy-en.png)
 
-The app supports **English, 简体中文, 繁體中文 and 日本語**. You can switch languages without restarting.
+</details>
 
-### On the roadmap
+## 04 Inline feedback
 
-- Track usage and switch providers when a request hits a rate limit.
-- Share project memory, preview designs and connect messaging tools.
-- Work from the command line, an MCP client, a phone or a second computer. Linux packages are also planned.
+<img align="right" src="./assets/chapter-inline.png" width="120" alt="An inline review comment changes the timeout from 30,000 to 10,000 milliseconds" />
 
-These features are outside the first beta. Release dates are still open.
+**Pin a comment. Get a fix.**
 
-## Where your data goes
+Leave a note on the line you want changed. Bandy sends the file name, line number and surrounding diff to the agent that wrote the code.
 
-Bandy stores chats and task results locally in SQLite and writes project files under `.agent-hub/`. Local features are free and require no Bandy account. Your coding tools use your existing subscriptions or API keys. Depending on their configuration, they may send prompts and code to a model provider, require network access and incur charges.
+Ask Codex to shorten the default timeout from 30 seconds to 10 and test the exact moment a coupon expires. After you accept the patch, you can clean up the temporary worktrees. A rollback preview shows which files can be restored and which local edits are protected.
 
-If you report a bug, include your OS, the CLI name and steps to reproduce it. Check any diagnostic file for private details before you attach it.
+## 05 Approvals and handoffs
 
-[Report a bug or request a CLI integration](https://github.com/BandyAgents/bandy/issues/new/choose) · [Share a workflow](https://github.com/BandyAgents/bandy/discussions) · [Report a security issue privately](./SECURITY.md)
+<img align="right" src="./assets/chapter-handoff.png" width="120" alt="The Inbox holds plans and handoff requests from multiple projects" />
+
+**You approve plans and handoffs.**
+
+Ask Codex for a plan to improve the status page and get back to the checkout project. Press `⌘I` on macOS or `Ctrl+I` on Windows to jump to a pending decision across projects.
+
+The Inbox also collects handoff suggestions. Confirm a read-only handoff to Antigravity so it can check negative discounts and coupon expiry in the revised checkout code.
+
+## Getting started
+
+The first desktop beta, `v0.1.0-beta.1`, is in preparation. **No installer has been published yet.** We plan to support macOS 13 or later on Apple silicon and Intel, and Windows x64. Check [GitHub Releases](https://github.com/BandyAgents/bandy/releases) for installers and checksums when available.
+
+Once installed, sign in to your preferred coding tools, open Bandy and choose **New Project Group**. Codex and Antigravity are the pair in this example. Pick the agents you use. The app supports English, 简体中文, 繁體中文 and 日本語.
+
+**Accounts and costs.** No Bandy account is required. Your coding tools use your own subscriptions or API keys. Cloud models may require a network connection and receive prompts and code. Your provider’s pricing and usage limits apply.
+
+<details>
+<summary>Local data and permissions</summary>
+
+**Local storage.** Bandy manages projects and tasks on your computer. It keeps chats and results in a local SQLite database and writes project files under `.agent-hub/`.
+
+**Permissions.** Ask for a read-only review, request a plan or allow project edits. Interactive agents support Strict Review, Balanced, Autonomous and Full Auto, with Balanced as the default.
+
+</details>
+
+<details>
+<summary>On the roadmap</summary>
+
+We plan to add usage tracking and provider fallback, shared project memory, design previews, messaging integrations, a CLI and MCP server, mobile access, cross-machine collaboration and Linux packages. Release dates are still open.
+
+</details>
+
+[Report an issue or request a tool](https://github.com/BandyAgents/bandy/issues/new/choose) · [Discuss workflows](https://github.com/BandyAgents/bandy/discussions) · [Report a security issue privately](./SECURITY.md) · [Icon credits and licenses](./assets/agent-icon-notices.txt)
+
+---
 
 [简体中文](./README.md) · [日本語](./README.ja.md)

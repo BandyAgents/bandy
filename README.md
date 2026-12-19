@@ -1,80 +1,98 @@
 **简体中文** · [English](./README.en.md) · [日本語](./README.ja.md)
 
-# <img src="./assets/icon.png" width="42" height="42" alt="" /> 班底 Bandy
+# 多Agent时代，一个Bandy就够了
 
-**同一道题，让两位 AI 编程助手分别实现。看完改动，再决定合并哪一版。**
+**纯本地运行，免登录永久免费，直接复用你自己的 AI 订阅，不收任何抽成**
 
-班底 Bandy 是一款本地优先的桌面应用。它能把 Codex、Claude Code、Antigravity 等 20 多种编程工具拉进同一个项目群。同时 `@` 两位助手，它们会在各自的 Git 工作树（worktree）里并行写代码。你可以并排看两份方案，点开代码差异，直接在有问题的那一行批注，让原来的助手修改。
+[官网](https://bandyagents.github.io/bandy/) · [公测进度](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-[官网](https://bandyagents.github.io/bandy/) · [公测与下载](#公测与下载) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
+![班底 Bandy 支持 20 多款 AI 编程助手，包括 Codex、Claude Code、Antigravity、Qwen Code 和 Kimi Code](./assets/agents-zh-CN.jpg)
 
-![班底的项目群聊界面。Codex 和 Antigravity 分别实现优惠券计价规则，两张卡片并排显示各自的分支、修改文件、查看 Diff 和采纳按钮。](./assets/bandy-zh-CN.png)
+班底 Bandy 把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。你可以让它们分工审代码，也可以让它们各写一版，再挑出最合适的方案。
 
-## 同一张券，为什么多收了 10 元？
+## 01 项目导入
 
-在一个结算示例项目里，我们给两位助手发了同一条消息。
+<img align="right" src="./assets/chapter-import.png" width="120" alt="三个本地项目分别建群" />
 
-> `@Codex` `@Antigravity` 支持优惠券有效期和最低消费，折扣比例上限 30%，并补充测试。
+**三个项目，一键建群**
 
-两份实现都通过了各自写的测试。接着，我们在两个工作树里试了同一笔订单。订单金额 **100 元**，已满足最低消费，优惠券还在有效期内，但传入的折扣比例是 **−10%**。
+Bandy 从本机会话记录里找出你做过的项目。比如勾选结算服务、状态页和命令行工具，点一次导入，就能分别建好三个项目群。
 
-| 这次的实现 | 怎么处理折扣比例 | 实付 |
-| --- | --- | ---: |
-| Codex | 只限制上限 30%，负数直接参与计算 | 110 元 |
-| Antigravity | 把折扣比例限制在 0% 到 30% 之间 | 100 元 |
+每个群都能单独选助手、开新会话。新项目也可以直接选择本地文件夹。
 
-最初的需求只写了上限，没写下限。我们给这个项目补了一条规则。**用券不能让顾客多付钱。**
+## 02 审修闭环
 
-打开 Codex 卡片上的 **「查看 Diff」**，在计算折扣的那一行写下批注。
+<img align="right" src="./assets/chapter-review.png" width="120" alt="Antigravity 与 Codex 轮流审核和修改" />
 
-> 折扣比例为负数时按 0% 处理。请加一条回归测试，验证 100 元的订单使用 −10% 的优惠券后，实付仍为 100 元。
+**自动返工，改完再审**
 
-点击 **「发回给 `@Codex` 修改」**，班底会把文件名、行号、附近的代码差异和批注一起发回。修完后，在两个工作树里跑同一条测试，检查改动，再点 **「采纳此方案」** 合并选中的版本。上表只记录了这一次的结果。
+100 元的订单，用券后反而要付 110 元。让 Antigravity 只读审核，Codex 负责修改。两位助手共用**同一份隔离的 Git 工作树**。
 
-## 从一个本地项目开始
+Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回归测试。8 项测试通过后，Bandy 自动请 Antigravity 复审。你看过最终改动再合并，订单实付回到 100 元。
 
-1. **准备常用的编程工具。** 先安装并登录你想用的 CLI。班底可以识别 20 多种工具，包括 Codex、Claude Code、Antigravity、GitHub Copilot CLI、Cline、OpenCode、Pi、Qwen Code 和 Kimi Code 等。
-2. **选择仓库和群成员。** 点击「新建项目群」，选一个本地 Git 仓库，加入需要的助手。也可以从受支持的 CLI 本机会话记录中查找已有项目。
-3. **决定允许助手做什么。** 可以只读复核、先做计划，或允许在项目内修改。要对比两份实现，就允许项目内修改，在同一条消息里同时 `@` 两位助手。可选的模型、推理强度和审批方式取决于具体 CLI。
+## 03 并行赛马
 
-支持交互审批的助手可选 **严格审阅、平衡模式、高自治、全自动** 四档。默认的平衡模式允许修改工作区文件，执行命令前需要确认。其他工具沿用各自的审批设置。
+<img align="right" src="./assets/chapter-parallel.png" width="120" alt="同一条需求分给两位助手，分别实现" />
 
-## 多个任务同时进行时
+**一个需求，两套方案**
 
-| 你要做的事 | 在班底里怎么做 |
-| --- | --- |
-| 审查代码 | 并排看两份摘要和文件清单。打开任一方案的 Diff，逐行批注，发回修改。 |
-| 请另一位助手复核 | 引用上一位助手的回复，写明要检查的问题，再交给另一位助手。不同任务可以分到独立的会话线程。 |
-| 找到卡在审批的任务 | Mac 按 `⌘I`，Windows 按 `Ctrl+I`，跳转到等你处理的事项。「待我处理」汇总各项目的审批请求、待确认计划、待采纳方案和未读结果。 |
-| 验证或撤回修改 | 在内置终端里跑测试。对有 Git 检查点的任务，回滚前可以逐个文件核对哪些能恢复、哪些会受保护。 |
+想比较不同的写法？在一条消息里同时 `@Codex` 和 `@Antigravity`。Bandy 给每位助手分配**独立的 Git 工作树**，两边可以同时修改同一个文件。
 
-## 公测与下载
+两份实现都通过了各自的测试，但给同一笔订单传入 −10% 的折扣率，一版收 100 元，另一版收 110 元。点「查看 Diff」找出差异，再点「采纳此方案」合并选中的版本。
 
-首个桌面测试版 `v0.1.0-beta.1` 正在准备中，**目前尚未公开安装包**。发布后，可到 [GitHub Releases](https://github.com/BandyAgents/bandy/releases) 获取安装包和校验值。
+<details>
+<summary>查看并行赛马的实际界面</summary>
 
-| 目标平台 | 计划提供的格式 |
-| --- | --- |
-| macOS 13 及以上 · Apple 芯片和 Intel 芯片 | `.dmg` 或 `.zip` |
-| Windows · x64 | `.exe` 安装包 |
+![班底的中文界面里，两张方案卡片并排显示各自的分支、修改文件、查看 Diff 和采纳按钮](./assets/bandy-zh-CN.png)
 
-应用内支持 **简体中文、繁體中文、English、日本語**，切换语言无需重启。
+</details>
 
-### 后续计划
+## 04 行内批注
 
-- 查看各家服务的用量，遇到限流时切换服务商。
-- 在项目内共享记忆、预览设计稿、接入常用聊天工具。
-- 从命令行、MCP 客户端、手机或另一台电脑参与协作，并提供 Linux 安装包。
+<img align="right" src="./assets/chapter-inline.png" width="120" alt="在超时设置的代码行上批注，把 30000 毫秒改成 10000 毫秒" />
 
-以上功能不在首个测试版内，具体时间以发布公告为准。
+**带着行号，发回修改**
 
-## 数据存在哪里
+在代码旁写下「把默认超时从 30 秒改为 10 秒，再补一条优惠券恰好到期时的测试」。Bandy 会把批注、文件名、行号和附近的代码差异一起发回给 Codex。
 
-聊天记录和任务结果存放在本机 SQLite 数据库，项目相关文件写在 `.agent-hub/` 目录中。本地功能免费，无需注册 Bandy 账号。
+检查修改后，采纳方案并清理临时工作树。需要撤回时，先看回滚预览，确认哪些文件能恢复、哪些本地改动会受保护。
 
-各编程工具沿用你已有的订阅或 API 密钥。根据工具和模型服务的配置，提示词和代码可能会发送给服务商，也可能需要联网并产生费用。
+## 05 审批与交接
 
-反馈问题时，请附上操作系统、CLI 名称和复现步骤。如需上传诊断文件，请先检查其中是否还有私人信息。
+<img align="right" src="./assets/chapter-handoff.png" width="120" alt="收件箱汇总待批准的计划与交接建议" />
 
-[提交问题或申请适配新的 CLI](https://github.com/BandyAgents/bandy/issues/new/choose) · [分享使用经验](https://github.com/BandyAgents/bandy/discussions) · [私下报告安全问题](./SECURITY.md)
+**跨项目待办，由你确认**
+
+让 Codex 先给状态页出方案，你可以接着看结算项目的代码。在 Mac 上按 `⌘I`，Windows 上按 `Ctrl+I`，就能跳到等你批准的计划。
+
+「待我处理」也会列出交接建议。你确认后，Antigravity 就能以只读方式复核结算代码，检查负折扣和优惠券到期时的处理。
+
+## 开始使用
+
+首个桌面测试版 `v0.1.0-beta.1` 正在准备中，**安装包尚未公开**。计划支持 macOS 13 及以上（Apple 芯片和 Intel 芯片）和 Windows x64。发布后可在 [GitHub Releases](https://github.com/BandyAgents/bandy/releases) 获取安装包和校验值。
+
+安装后，先在常用的编程工具里完成授权，再打开 Bandy，点击「新建项目群」。上面用 Codex 和 Antigravity 举例，你也可以换成自己的组合。界面支持简体中文、繁體中文、English 和日本語。
+
+**登录与费用。** 无需注册或登录 Bandy。第三方 AI 工具沿用你的订阅或 API 密钥。使用云模型时，工具可能联网并向服务商发送提示词和代码，费用按服务商的规则计算。
+
+<details>
+<summary>本地数据与操作权限</summary>
+
+**本地运行。** Bandy 在本机管理项目和任务，把聊天记录与任务结果保存在本机 SQLite 数据库，项目文件写入 `.agent-hub/`。
+
+**操作权限。** 可以只读复核、先做计划，或允许修改项目。支持交互审批的工具有严格审阅、平衡模式、高自治和全自动四档，默认采用平衡模式。
+
+</details>
+
+<details>
+<summary>后续计划</summary>
+
+用量监控与限流切换、项目共享记忆、设计预览、聊天工具集成、CLI 与 MCP 服务、手机遥控、跨设备协作和 Linux 安装包都在计划中。具体时间以发布公告为准。
+
+</details>
+
+[提交问题或申请适配新工具](https://github.com/BandyAgents/bandy/issues/new/choose) · [分享使用经验](https://github.com/BandyAgents/bandy/discussions) · [私下报告安全问题](./SECURITY.md) · [图标来源与许可](./assets/agent-icon-notices.txt)
+
+---
 
 [English](./README.en.md) · [日本語](./README.ja.md)
