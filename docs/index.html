@@ -21,9 +21,9 @@
   <meta name="twitter:image" content="https://bandyagents.github.io/bandy/media/social.png">
   <link rel="canonical" href="https://bandyagents.github.io/bandy/">
   <link rel="icon" href="./icon.png">
-  <link rel="stylesheet" href="./styles.css?v=0.1.0-beta.1">
+  <link rel="stylesheet" href="./styles.css?v=0.1.0-beta.1-cover">
   <script src="./i18n.js?v=0.1.0-beta.1" defer></script>
-  <script src="./app.js?v=0.1.0-beta.1" defer></script>
+  <script src="./app.js?v=0.1.0-beta.1-cover" defer></script>
 </head>
 <body id="top">
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -78,13 +78,17 @@
         <div class="stage" id="demo">
           <div class="frame">
             <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <button id="cover-play" class="enhanced" type="button" data-label="watch" aria-controls="video">
+              <svg aria-hidden="true"><use href="#play"/></svg>
+              <span data-i18n="watchBeta">观看演示</span> · 01:46
+              <img id="demo-cover" width="1920" height="1080" alt="" fetchpriority="high">
+            </button>
             <span class="film-name">Bandy <span data-i18n="tour">产品演示</span> · 01:46</span>
             <a id="player" href="./demo/"><span data-i18n="player">独立播放器</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
           <div class="screen">
-            <video id="video" class="enhanced" width="1920" height="1080" controls playsinline muted preload="metadata" data-label="tour"></video>
-            <button id="cover-play" class="enhanced" type="button" data-label="watch"><svg aria-hidden="true"><use href="#play"/></svg></button>
-            <noscript><a href="./demo/"><img src="./media/bandy-zh-CN.png" width="2352" height="1224" alt="打开 Bandy 独立演示播放器"></a></noscript>
+            <video id="video" class="enhanced" width="1920" height="1080" playsinline muted preload="metadata" data-label="tour"></video>
+            <noscript><a href="./demo/"><img src="./media/agents-zh-CN.jpg" width="1920" height="1080" alt="Bandy 支持 20 多款 AI 编程助手，点击观看产品演示"></a></noscript>
           </div>
           <div class="chapters enhanced" role="group" data-label="chapters"></div>
         </div>

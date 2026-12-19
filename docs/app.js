@@ -161,7 +161,8 @@ const RELEASE_CONFIG = {
   });
 
   function play() {
-    film.play().catch(() => { /* Leave the native controls available. */ });
+    film.controls = true;
+    film.play().catch(() => { $('#cover-play').hidden = true; });
   }
 
   function cue(time, scroll) {
@@ -189,7 +190,9 @@ const RELEASE_CONFIG = {
     const playing = !film.paused && !film.ended;
     const ended = film.ended;
     const changed = film.getAttribute('src') !== media.video;
-    film.poster = media.poster;
+    film.poster = media.agents;
+    $('#demo-cover').src = media.agents;
+    $('#demo-cover').alt = copy.agentsAlt;
     $('#player').href = media.player;
     $('#watch').href = '#demo';
     if (changed) {
@@ -220,7 +223,10 @@ const RELEASE_CONFIG = {
     showChapter();
   }
   film.addEventListener('play', () => { $('#cover-play').hidden = true; });
-  film.addEventListener('ended', () => { $('#cover-play').hidden = false; });
+  film.addEventListener('ended', () => {
+    film.controls = false;
+    $('#cover-play').hidden = false;
+  });
   for (const event of ['timeupdate', 'seeked']) film.addEventListener(event, showChapter);
   $('#watch').addEventListener('click', event => {
     event.preventDefault();
