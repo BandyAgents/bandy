@@ -1,6 +1,7 @@
 // Switch to 'released' only after all named assets and SHA256SUMS.txt are public.
 const RELEASE_CONFIG = {
-  status: 'coming_soon',
+  status: 'released',
+  unsignedPrerelease: true,
   version: '0.1.0-beta.1',
   mirror: '',
   files: {
@@ -72,37 +73,61 @@ const RELEASE_CONFIG = {
     try { localStorage.setItem(storageKey, lang); } catch { /* Keep the selection in this tab. */ }
   }
 
+  function showCommand() {
+    const key = $('#verify-file').value;
+    const file = RELEASE_CONFIG.files[key].replace('{version}', version);
+    $('#command').textContent = key === 'win'
+      ? "Get-FileHash -LiteralPath '.\\" + file.replaceAll("'", "''") + "' -Algorithm SHA256"
+      : "shasum -a 256 " + file;
+    $('#copy').textContent = copy.copy;
+  }
+  $('#verify-file').addEventListener('change', showCommand);
+
   function renderRelease() {
+    const unsigned = released && RELEASE_CONFIG.unsignedPrerelease;
     $('#version').textContent = 'v' + version;
-    $('#status').textContent = released ? copy.released : copy.coming;
+    $('#status').textContent = unsigned ? copy.unsigned : released ? copy.released : copy.coming;
     $('.release').classList.toggle('live', released);
-    $('#progress').setAttribute('aria-label', copy.progress + ' · v' + version);
-    $('#prelaunch').hidden = released;
-    $('#downloads').hidden = $('#checksums').hidden = !released;
+    $('.release').classList.toggle('unsigned', unsigned);
+    $('#risk').hidden = !unsigned;
+    $('#downloads').hidden = $('#checksums').hidden = $('#hash-list').hidden = !released;
+    const tag = 'v' + encodeURIComponent(version);
+    $('#progress').href = repo + '/releases' + (released ? '/tag/' + tag : '');
+    $('#progress span').textContent = released ? copy.notes : copy.progress;
     if (!released) return;
 
-    const base = repo + '/releases/download/v' + encodeURIComponent(version) + '/';
+    const base = repo + '/releases/download/' + tag + '/';
     const winFirst = /Windows/i.test(navigator.userAgent);
     const macFirst = /Macintosh/i.test(navigator.userAgent) && !/iPad|iPhone/.test(navigator.userAgent);
     const options = [
-      ['arm', 'macOS · Apple silicon'],
-      ['intel', 'macOS · Intel'],
-      ['win', 'Windows · x64']
+      ['arm', 'macOS', copy.arm],
+      ['intel', 'macOS', 'Intel'],
+      ['win', 'Windows', 'x64']
     ];
     if (winFirst) options.unshift(options.pop());
     const box = $('#downloads');
+    const picker = $('#verify-file');
+    const previous = picker.value;
     box.replaceChildren();
-    for (const [key, label] of options) {
+    picker.replaceChildren();
+    for (const [key, system, chip] of options) {
       const file = RELEASE_CONFIG.files[key].replace('{version}', version);
       const primary = key === 'win' ? winFirst : macFirst;
-      const link = el('a', '↓ ' + label, 'btn ' + (primary ? 'primary' : 'secondary'));
+      const link = el('a', undefined, 'btn ' + (primary ? 'primary' : 'secondary'));
+      link.append(el('span', '↓ ' + system), el('span', chip));
+      link.setAttribute('aria-label', copy.downloads + ' · ' + system + ' · ' + chip);
       link.dataset.platform = key;
       link.href = base + encodeURIComponent(file);
+      const shell = key === 'win' ? 'PowerShell' : copy.terminal;
+      picker.add(new Option(shell + ' · ' + chip, key));
+      link.addEventListener('click', () => {
+        picker.value = key;
+        showCommand();
+      });
       box.append(link);
-      if (key === 'win') {
-        $('#command').textContent = "Get-FileHash -LiteralPath '.\\" + file.replaceAll("'", "''") + "' -Algorithm SHA256";
-      }
     }
+    if (previous) picker.value = previous;
+    showCommand();
     if (/^https:\/\/[^/]/i.test(RELEASE_CONFIG.mirror)) {
       const mirror = el('a', copy.mirror + ' ↗', 'text-link');
       mirror.href = RELEASE_CONFIG.mirror;
@@ -110,6 +135,15 @@ const RELEASE_CONFIG = {
     }
     $('#hash-list').href = base + 'SHA256SUMS.txt';
   }
+
+  function revealChecksums() {
+    const panel = $('#checksums');
+    if (released && location.hash === '#checksums') {
+      panel.open = true;
+      requestAnimationFrame(() => panel.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    }
+  }
+  window.addEventListener('hashchange', revealChecksums);
 
   $('#copy').addEventListener('click', async () => {
     const command = $('#command');
@@ -329,6 +363,7 @@ const RELEASE_CONFIG = {
   $$('[data-lang]').forEach(button => button.addEventListener('click', () => selectLanguage(button.dataset.lang)));
   render(preferredLanguage());
   document.documentElement.classList.add('ready');
+  revealChecksums();
   // Anchor targets below the video become visible once their localized content is mounted.
   if (['#agents', '#faq', '#workflows', '#roadmap', '#demo'].includes(location.hash)) {
     requestAnimationFrame(() => $(location.hash).scrollIntoView({ block: 'start', behavior: 'instant' }));

@@ -5,7 +5,7 @@
 **Runs on your device. No login. Free forever. Use your existing AI subscription. Bandy takes no cut.**
 
 **[▶ Watch the demo (1 min 46 sec)](https://bandyagents.github.io/bandy/demo/en.html)**<br>
-[Website](https://bandyagents.github.io/bandy/?lang=en-US) · [Beta status](#getting-started) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
+[Website](https://bandyagents.github.io/bandy/?lang=en-US) · [Download the unsigned beta](#getting-started) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 [![The English Bandy interface showing branches, changed files, View Diff and Adopt Solution for two parallel proposals](./assets/bandy-en.png)](https://bandyagents.github.io/bandy/demo/en.html)
 
@@ -71,7 +71,15 @@ The Inbox also collects handoff suggestions. Confirm a read-only handoff to Anti
 
 ## Getting started
 
-The first desktop beta, `v0.1.0-beta.1`, is in preparation. **No installer has been published yet.** We plan to support macOS 13 or later on Apple silicon and Intel, and Windows x64. Check [GitHub Releases](https://github.com/BandyAgents/bandy/releases) for installers and checksums when available.
+**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · Unsigned pre-release for testing only.** The macOS apps have ad hoc signatures only. They have no Developer ID signature or Apple notarization. The Windows installer has no Authenticode signature. Use a separate test environment. Stop if your system blocks the app, the source is unclear, or the checksum differs.
+
+| Platform | Download | What we tested |
+| --- | --- | --- |
+| macOS 13+ · Apple silicon | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | Background startup, offline mode, CLI and shutdown on an Apple silicon Mac |
+| macOS 13+ · Intel | [Bandy-0.1.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-x64.dmg) | Disk image mounted and checked. No Intel Mac run yet. |
+| Windows · x64 | [Bandy-Setup-0.1.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-Setup-0.1.0-beta.1-x64.exe) | Installer unpacked and checked. No Windows installation or launch yet. |
+
+Before installing, compare the file’s SHA-256 with its entry in [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/SHA256SUMS.txt). [How to verify your download](https://bandyagents.github.io/bandy/?lang=en-US#checksums)
 
 Once installed, sign in to your preferred coding tools, open Bandy and choose **New Project Group**. Codex and Antigravity are the pair in this example. Pick the agents you use. The app supports English, 简体中文, 繁體中文 and 日本語.
 

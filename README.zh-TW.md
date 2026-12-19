@@ -5,7 +5,7 @@
 **完全在本機執行，免登入、永久免費，直接沿用自己的 AI 訂閱，不收任何抽成**
 
 **[▶ 觀看產品示範（1 分 46 秒，繁體中文字幕）](https://bandyagents.github.io/bandy/demo/zh-TW.html)**<br>
-[官網](https://bandyagents.github.io/bandy/?lang=zh-TW) · [公測進度](#開始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [回報問題](https://github.com/BandyAgents/bandy/issues/new/choose)
+[官網](https://bandyagents.github.io/bandy/?lang=zh-TW) · [下載未簽署的公測版](#開始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [回報問題](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 [![Bandy 繁體中文介面並列兩張方案卡，顯示各自的分支、變更檔案、「檢視 Diff」與「採納此方案」按鈕](./assets/bandy-zh-TW.png)](https://bandyagents.github.io/bandy/demo/zh-TW.html)
 
@@ -71,7 +71,15 @@ Antigravity 發現折扣率只設了上限。Codex 把下限設為 0，並補上
 
 ## 開始使用
 
-首個桌面測試版 `v0.1.0-beta.1` 正在準備中，**尚未公開安裝檔**。預計支援 macOS 13 以上版本（Apple 晶片及 Intel 處理器）與 Windows x64。發布後可到 [GitHub Releases](https://github.com/BandyAgents/bandy/releases) 取得安裝檔與校驗碼。
+**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · 未簽署的預覽版，僅供測試。** Mac 應用程式只有臨時簽章，沒有 Developer ID 發行簽章，也未經 Apple 公證。Windows 安裝檔沒有 Authenticode 簽章。請在獨立的環境測試。若系統攔截、無法確認來源或雜湊值不符，請停止安裝。
+
+| 平台 | 下載安裝檔 | 驗證範圍 |
+| --- | --- | --- |
+| macOS 13+ · Apple 晶片 | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | 已在本機測試背景啟動、離線模式、命令列和結束程式 |
+| macOS 13+ · Intel | [Bandy-0.1.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-x64.dmg) | 已掛載檢查，未在 Intel Mac 上執行 |
+| Windows · x64 | [Bandy-Setup-0.1.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-Setup-0.1.0-beta.1-x64.exe) | 已解壓縮檢查，未在 Windows 上安裝或執行 |
+
+安裝前，請比對檔案的 SHA-256 與 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) 中的同名項目。[查看驗證方式](https://bandyagents.github.io/bandy/?lang=zh-TW#checksums)
 
 安裝後，先在常用的程式設計工具中完成授權，再開啟 Bandy，點選「新增專案群組」。上面以 Codex 和 Antigravity 為例，也可以換成你慣用的組合。介面支援簡體中文、繁體中文、English 和日本語。
 

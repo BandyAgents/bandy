@@ -5,7 +5,7 @@
 **ローカルで動作。ログイン不要で、ずっと無料。ご利用中の AI サブスクリプションをそのまま使え、手数料もかかりません。**
 
 **[▶ デモを見る（1 分 46 秒・日本語字幕）](https://bandyagents.github.io/bandy/demo/ja.html)**<br>
-[公式サイト](https://bandyagents.github.io/bandy/?lang=ja-JP) · [配布状況](#利用を始めるには) · [質問](https://github.com/BandyAgents/bandy/discussions) · [不具合報告](https://github.com/BandyAgents/bandy/issues/new/choose)
+[公式サイト](https://bandyagents.github.io/bandy/?lang=ja-JP) · [未署名ベータ版をダウンロード](#利用を始めるには) · [質問](https://github.com/BandyAgents/bandy/discussions) · [不具合報告](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 [![日本語画面に 2 つの実装のブランチ、変更ファイル、「Diff を見る」「この案を採用」が並んでいる](./assets/bandy-ja.png)](https://bandyagents.github.io/bandy/demo/ja.html)
 
@@ -71,7 +71,15 @@ Codex にステータスページの改修計画を依頼したら、決済プ�
 
 ## 利用を始めるには
 
-初回ベータ版 `v0.1.0-beta.1` は準備中です。**インストーラーはまだ公開していません。** macOS 13 以降（Apple シリコン、Intel）と Windows x64 に対応予定です。公開後は [GitHub Releases](https://github.com/BandyAgents/bandy/releases) からインストーラーとチェックサムを入手できます。
+**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · テスト専用の未署名ベータ版です。** Mac 版はアドホック署名のみで、Developer ID による署名も Apple の公証も受けていません。Windows 版には Authenticode 署名がありません。独立したテスト環境でお試しください。OS が起動をブロックした場合、配布元を確認できない場合、またはハッシュ値が一致しない場合は、インストールを中止してください。
+
+| 環境 | ダウンロード | 確認した範囲 |
+| --- | --- | --- |
+| macOS 13 以降 · Apple シリコン | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | 実機でバックグラウンド起動、オフライン動作、CLI、終了を確認 |
+| macOS 13 以降 · Intel | [Bandy-0.1.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-x64.dmg) | ディスクイメージのマウントと検証のみ。Intel Mac での動作は未確認 |
+| Windows · x64 | [Bandy-Setup-0.1.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-Setup-0.1.0-beta.1-x64.exe) | 展開して内容を検証。Windows 実機でのインストールと起動は未確認 |
+
+インストール前に、ファイルの SHA-256 を [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) の同名ファイルの値と照合してください。[確認手順](https://bandyagents.github.io/bandy/?lang=ja-JP#checksums)
 
 インストール後、使いたいツールの認証を済ませて、Bandy の「新規プロジェクトグループ」を選びます。ここでは Codex と Antigravity を例にしましたが、普段お使いのツールを組み合わせられます。表示言語は日本語、English、简体中文、繁體中文に対応しています。
 

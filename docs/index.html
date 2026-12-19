@@ -21,9 +21,9 @@
   <meta name="twitter:image" content="https://bandyagents.github.io/bandy/media/social.png">
   <link rel="canonical" href="https://bandyagents.github.io/bandy/">
   <link rel="icon" href="./icon.png">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./i18n.js" defer></script>
-  <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=0.1.0-beta.1">
+  <script src="./i18n.js?v=0.1.0-beta.1" defer></script>
+  <script src="./app.js?v=0.1.0-beta.1" defer></script>
 </head>
 <body id="top">
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -55,21 +55,24 @@
     <div class="intro">
       <section class="wrap hero" aria-labelledby="headline">
         <div class="pitch">
-          <div class="release"><span class="dot"></span><span id="version">v0.1.0-beta.1</span><span id="status">公测筹备中</span><span class="status-note" data-i18n="statusNote">纯本地 · 免登录 · 永久免费</span></div>
+          <div class="release unsigned"><span class="dot"></span><span id="version">v0.1.0-beta.1</span><span id="status">未签名公测版</span><span class="status-note" data-i18n="statusNote">纯本地 · 免登录 · 永久免费</span></div>
           <h1 id="headline"><span>多 Agent 时代，</span><span>一个 Bandy 就够了</span></h1>
           <p class="lede" data-i18n="sub">把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。</p>
           <p class="promise" data-i18n="promise">纯本地运行，免登录永久免费，直接复用你自己的 AI 订阅，不收任何抽成</p>
-          <div id="prelaunch" class="ctas">
-            <a id="watch" class="btn primary" href="./demo/"><svg aria-hidden="true"><use href="#play"/></svg><span data-i18n="watch">观看 1 分 46 秒产品演示</span></a>
-            <a id="progress" class="btn secondary" href="https://github.com/BandyAgents/bandy/releases"><span data-i18n="progress">查看发布进度</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          </div>
-          <div id="downloads" class="ctas" data-label="downloads" role="group" hidden></div>
+          <div id="downloads" class="ctas" data-label="downloads" aria-describedby="risk" role="group" hidden></div>
           <p class="platforms" data-i18n="support">macOS 13+（Apple 芯片及 Intel）· Windows x64 · Linux 计划 W9</p>
+          <p id="risk"><strong data-i18n="testOnly">仅供测试</strong> <span data-i18n="risk">Mac 仅有临时签名，未经 Apple 公证。Windows 未签名。Intel Mac 和 Windows 尚未实机验证。如系统拦截，请停止安装。</span></p>
+          <div id="actions" class="inline">
+            <a id="watch" href="./demo/"><svg aria-hidden="true"><use href="#play"/></svg><span data-i18n="watchBeta">观看演示</span></a>
+            <a id="progress" href="https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1"><span data-i18n="notes">下载未签名公测版及查看说明</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a id="hash-list" href="https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/SHA256SUMS.txt">SHA256SUMS.txt<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
           <details id="checksums" hidden>
             <summary data-i18n="check"></summary>
             <p data-i18n="instructions"></p>
+            <select id="verify-file" data-label="check"></select>
             <code id="command"></code>
-            <div class="inline"><button type="button" id="copy" aria-live="polite" data-i18n="copy"></button><a id="hash-list">SHA256SUMS.txt ↗</a></div>
+            <button type="button" id="copy" aria-live="polite" data-i18n="copy"></button>
           </details>
         </div>
         <div class="stage" id="demo">

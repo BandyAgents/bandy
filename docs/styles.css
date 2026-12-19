@@ -114,12 +114,36 @@ h1:lang(ja) { font-size: clamp(1.9rem, 2.68vw, 2.56rem); line-height: 1.3; line-
 .secondary:hover { background: var(--surface-active); border-color: var(--border-strong) }
 .text-link { padding: 10px 6px }
 .platforms { font-size: .79rem; color: var(--text-muted); margin-top: 18px }
-#downloads .btn { min-height: 42px; padding: 10px 12px; font-size: .88rem }
-#checksums { margin-top: 16px; font-size: .88rem }
-#checksums summary { color: var(--accent) }
+.unsigned .dot { background: var(--warn); box-shadow: 0 0 0 5px #fbbf2415 }
+.unsigned #status, #risk strong { color: #ffce81 }
+#downloads { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(6px, .8vw, 12px); margin-top: 23px }
+#downloads .btn { flex-direction: column; min-height: 62px; gap: 3px; padding: 9px 3px; font-size: .95rem }
+#downloads .btn span:last-child { font-size: .79rem; font-weight: 500; white-space: normal; text-align: center }
+#downloads .text-link { grid-column: 1 / -1 }
+#downloads + .platforms { margin-top: 11px }
+#risk { margin-top: 13px; font-size: .83rem; line-height: 1.6 }
+#risk strong { display: inline-block; padding: 0 6px; margin-right: 3px; border-radius: 5px; background: #ffbf4717; font-size: .92em }
+#actions { gap: 4px 18px; margin-top: 11px; font-size: .84rem }
+#actions a { display: inline-flex; align-items: center; gap: 3px; min-height: 30px }
+#actions svg { width: 1em; height: 1em }
+#checksums { margin-top: 6px; font-size: .86rem; scroll-margin-top: 1rem }
+#checksums summary { color: var(--accent); width: fit-content; cursor: pointer }
+#verify-file { padding: 7px; border-radius: 7px; max-width: 100%; color: var(--text); background: var(--surface-2); border: 1px solid var(--border-strong); font: inherit }
 #checksums p, #command { margin-block: 10px }
 #command { display: block; padding: 14px; border-radius: 10px; background: var(--surface-2); overflow-wrap: anywhere; user-select: all }
-#copy { font-weight: 600; color: var(--text) }
+#copy { font-weight: 600; color: var(--text); padding-block: 5px }
+@media (max-width: 950px) {
+  #downloads, #checksums { max-width: 520px; margin-inline: auto }
+  #actions { justify-content: center }
+  #checksums summary { margin-inline: auto }
+  #checksums[open] { text-align: left }
+}
+@media (max-width: 420px) {
+  #actions { gap: 3px 11px; font-size: .78rem }
+  #downloads .btn { font-size: .85rem }
+  #downloads .btn span:last-child { font-size: .73rem }
+  #downloads .btn:lang(ja) span:last-child { font-size: clamp(.625rem, 2.86vw, .73rem) }
+}
 
 .stage {
   background: #120f1dfc; border-radius: 20px; border: 1px solid #c9abff45;
@@ -332,7 +356,6 @@ footer p { width: 100%; font-size: .82rem }
 @media (max-width: 389px) {
   .dots { display: none }
   .pitch .btn { width: 100% }
-  .pitch #prelaunch .secondary { border: 0; background: transparent; min-height: 38px; padding: 6px }
   .languages button { font-size: .74rem }
 }
 @media (prefers-reduced-motion: reduce) {

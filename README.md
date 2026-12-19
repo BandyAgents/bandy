@@ -5,7 +5,7 @@
 **纯本地运行，免登录永久免费，直接复用你自己的 AI 订阅，不收任何抽成**
 
 **[▶ 观看产品演示（1 分 46 秒）](https://bandyagents.github.io/bandy/demo/)**<br>
-[官网](https://bandyagents.github.io/bandy/?lang=zh-CN) · [公测进度](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
+[官网](https://bandyagents.github.io/bandy/?lang=zh-CN) · [下载未签名公测版](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 [![班底的中文界面里，两张方案卡片并排显示各自的分支、修改文件、查看 Diff 和采纳按钮](./assets/bandy-zh-CN.png)](https://bandyagents.github.io/bandy/demo/)
 
@@ -71,7 +71,15 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 ## 开始使用
 
-首个桌面测试版 `v0.1.0-beta.1` 正在准备中，**安装包尚未公开**。计划支持 macOS 13 及以上（Apple 芯片和 Intel 芯片）和 Windows x64。发布后可在 [GitHub Releases](https://github.com/BandyAgents/bandy/releases) 获取安装包和校验值。
+**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · 未签名预发布版，仅供测试。** Mac 应用仅有临时签名，未经 Developer ID 发行签名和 Apple 公证。Windows 安装包没有 Authenticode 签名。请使用独立测试环境，若系统拦截、来源存疑或校验不符，请停止安装。
+
+| 平台 | 下载安装包 | 验证范围 |
+| --- | --- | --- |
+| macOS 13+ · Apple 芯片 | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | 本机通过后台启动、离线模式、命令行和退出测试 |
+| macOS 13+ · Intel | [Bandy-0.1.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-x64.dmg) | 已挂载校验，未在 Intel Mac 上运行 |
+| Windows · x64 | [Bandy-Setup-0.1.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-Setup-0.1.0-beta.1-x64.exe) | 已解包校验，未在 Windows 上安装或运行 |
+
+安装前，请将文件的 SHA-256 与 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) 中的同名条目核对。[查看校验方法](https://bandyagents.github.io/bandy/?lang=zh-CN#checksums)
 
 安装后，先在常用的编程工具里完成授权，再打开 Bandy，点击「新建项目群」。上面用 Codex 和 Antigravity 举例，你也可以换成自己的组合。界面支持简体中文、繁體中文、English 和日本語。
 
