@@ -7,7 +7,12 @@ Bandy is built around strict **Local-First** and **BYOS (Bring Your Own Subscrip
 1. **Zero Credential Exfiltration**: Model API keys and native CLI credentials remain strictly on your local machine (OS keychain via Electron `safeStorage` or local environment variables). Bandy never proxies your model traffic or adds token markup.
 2. **Read-Only Project Scanning**: The local project scanner only reads session metadata headers to discover existing workspaces. It never modifies third-party CLI files and never extracts API keys or tokens.
 3. **Sanitized Diagnostics Bundles**: Diagnostics exported via **Help & Support → Export Sanitized Diagnostics** automatically scrub API keys, JWTs, OAuth tokens, emails, user home paths, chat message bodies, and repository source code.
-4. **Installer Integrity**: Every release published under [GitHub Releases](https://github.com/BandyAgents/bandy/releases) ships with `SHA256SUMS.txt`. macOS releases are signed with Developer ID and notarized by Apple.
+4. **Installer integrity.** Compare your download with the matching entry in `SHA256SUMS.txt` from the same [GitHub release](https://github.com/BandyAgents/bandy/releases). This checks file integrity. It does not establish publisher identity.
+
+> [!WARNING]
+> **Unsigned pre-release `v0.1.0-beta.1`.** The macOS builds are ad hoc signed only. They have no Developer ID signature or Apple notarization. The Windows installer has no Authenticode signature. Use a separate test environment. Stop if the OS blocks the app, the checksum differs, or the source is unclear.
+>
+> **未签名预发布版 `v0.1.0-beta.1` 仅供测试。** Mac 版只有临时签名，未经 Developer ID 发行签名和 Apple 公证。Windows 版没有 Authenticode 签名。请在独立环境中测试。若系统拦截、校验值不符或来源存疑，请停止安装。
 
 ## Reporting a Vulnerability / 报告安全问题
 
