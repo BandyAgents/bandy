@@ -17,11 +17,11 @@ Bandy brings 20+ coding agents, including Codex, Claude Code and Antigravity, in
 
 ### 01 Project import
 
-<img align="right" src="./assets/chapter-import.png" width="120" alt="Three project folders become separate chats" />
+<img align="right" src="./assets/chapter-import.png" width="120" alt="A separate group chat for each local project" />
 
-**Three projects. One click.**
+**Create a group chat for every local project in one click.**
 
-Bandy finds projects in the local session history of supported coding tools. In this example, we select the checkout API, status page and command-line toolkit and create a chat for each in one click.
+Bandy finds projects in the local session history of supported coding tools and selects all eligible projects by default. Click **Import Selected** to create a separate chat for each project.
 
 Choose the agents for each group and start a new thread for each task. You can also open a project directly from a local folder.
 
