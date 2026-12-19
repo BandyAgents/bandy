@@ -4,9 +4,10 @@
 
 **Runs on your device. No login. Free forever. Use your existing AI subscription. Bandy takes no cut.**
 
+**[▶ Watch the demo (1 min 46 sec)](https://bandyagents.github.io/bandy/demo/en.html)**<br>
 [Website](https://bandyagents.github.io/bandy/) · [Beta status](#getting-started) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
 
-![Bandy works with 20+ AI coding agents, including Codex, Claude Code, Antigravity, Qwen Code and Kimi Code](./assets/agents-en.jpg)
+[![Bandy works with 20+ AI coding agents, including Codex, Claude Code, Antigravity, Qwen Code and Kimi Code](./assets/agents-en.jpg)](https://bandyagents.github.io/bandy/demo/en.html)
 
 Bandy brings 20+ coding agents, including Codex, Claude Code and Antigravity, into one project chat on your desktop. Ask one agent to review another’s patch, or have them tackle the same task independently and compare the results.
 
@@ -26,9 +27,9 @@ Choose the agents for each group and start a new thread for each task. You can a
 
 **Fixes go back for review automatically.**
 
-Why did a coupon turn a $100 order into a $110 bill? Give Antigravity read-only access to review the code and assign fixes to Codex. They work in **one shared, isolated Git worktree**.
+Why did a coupon turn a ¥100 order into a ¥110 bill? Give Antigravity read-only access to review the code and assign fixes to Codex. They work in **one shared, isolated Git worktree**.
 
-Antigravity spots a missing lower bound on the discount rate. Codex sets the minimum to zero and adds a regression test. All eight tests pass. Bandy sends the fix back to Antigravity for review. You check the diff and merge the patch. The order stays at $100.
+Antigravity spots a missing lower bound on the discount rate. Codex sets the minimum to zero and adds a regression test. All eight tests pass. Bandy sends the fix back to Antigravity for review. You check the diff and merge the patch. The order stays at ¥100.
 
 ## 03 Parallel Racing
 
@@ -38,7 +39,7 @@ Antigravity spots a missing lower bound on the discount rate. Codex sets the min
 
 Mention `@Codex` and `@Antigravity` in one message. Each agent gets **its own Git worktree**, so both can edit the same file in parallel.
 
-In the coupon example, both versions pass their own tests. Try a −10% discount on the same $100 order. One version charges $100 and the other charges $110. Select **View Diff** on each proposal to see why, then **Adopt Solution** to merge your choice.
+In the coupon example, both versions pass their own tests. Try a −10% discount on the same ¥100 order. One version charges ¥100 and the other charges ¥110. Select **View Diff** on each proposal to see why, then **Adopt Solution** to merge your choice.
 
 <details>
 <summary>See the two proposals in Bandy</summary>
@@ -73,14 +74,60 @@ The first desktop beta, `v0.1.0-beta.1`, is in preparation. **No installer has b
 
 Once installed, sign in to your preferred coding tools, open Bandy and choose **New Project Group**. Codex and Antigravity are the pair in this example. Pick the agents you use. The app supports English, 简体中文, 繁體中文 and 日本語.
 
-**Accounts and costs.** No Bandy account is required. Your coding tools use your own subscriptions or API keys. Cloud models may require a network connection and receive prompts and code. Your provider’s pricing and usage limits apply.
+## FAQ
+
+Bandy runs locally. Cloud models still require an internet connection, and your AI provider’s pricing applies.
 
 <details>
-<summary>Local data and permissions</summary>
+<summary>What is Bandy?</summary>
 
-**Local storage.** Bandy manages projects and tasks on your computer. It keeps chats and results in a local SQLite database and writes project files under `.agent-hub/`.
+Bandy is a desktop app for working with multiple coding agents in one project chat. It supports more than 20 tools, including Codex, Claude Code and Antigravity. You can ask one agent to write code and another to review it.
 
-**Permissions.** Ask for a read-only review, request a plan or allow project edits. Interactive agents support Strict Review, Balanced, Autonomous and Full Auto, with Balanced as the default.
+</details>
+
+<details>
+<summary>Do I need to set up my projects again?</summary>
+
+Usually, no. Sign in to your coding tools first. Then open Bandy, select projects from your local session history and create a group for each in one click. If a project is missing, choose its folder directly.
+
+</details>
+
+<details>
+<summary>How does Bandy cut down on switching between terminals?</summary>
+
+Bandy passes review comments directly to the agent that wrote the code. In a Review-Fix Loop, Antigravity reviews a patch, Codex fixes it and Bandy sends it back to Antigravity for another look. You can also ask both agents to tackle the same task independently and pick the version to merge.
+
+</details>
+
+<details>
+<summary>Can I undo changes if an agent breaks my code?</summary>
+
+For tasks with a Git checkpoint, open the rollback preview. It shows which files can be restored and which local edits are protected. Review the list before you confirm.
+
+You can also start with a read-only review or ask for a plan before allowing edits. Tools with interactive approvals default to Balanced. You can also choose Strict Review, Autonomous or Full Auto.
+
+</details>
+
+<details>
+<summary>Where do I find pending approvals across projects?</summary>
+
+Open the Inbox to see approval requests and handoff suggestions from all your projects. Press `⌘I` on macOS or `Ctrl+I` on Windows to jump to a pending request.
+
+</details>
+
+<details>
+<summary>Do I need a Bandy account or an extra subscription?</summary>
+
+No. Bandy is free forever, requires no sign-in and takes no cut. Keep using your existing AI subscriptions or API keys. Individual tools may require their own sign-in. Your provider’s prices and usage limits still apply.
+
+</details>
+
+<details>
+<summary>Can my code or API keys leave my computer?</summary>
+
+When you use a cloud model, your coding tool may send prompts and relevant code to the provider. If you use an API key, the tool uses it to authenticate with the service you configured.
+
+Bandy manages projects and tasks locally. It stores chats and task results in a local SQLite database and keeps project-specific files in `.agent-hub/`.
 
 </details>
 
