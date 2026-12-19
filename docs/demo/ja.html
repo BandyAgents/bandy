@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#100e1a">
+  <title>Bandy · 製品デモ</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="./player.css">
+  <script src="./player.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><img src="../icon.png" width="32" height="32" alt="">Bandy <span>製品デモ</span></h1>
+      <nav aria-label="言語">
+        <a href="./index.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+        <a href="./en.html" lang="en" hreflang="en">English</a>
+        <a href="./ja.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+      </nav>
+    </header>
+    <section aria-label="製品デモ">
+      <video controls playsinline muted preload="metadata" width="1920" height="1080" aria-label="Bandy · 製品デモ" src="./bandy-en.mp4">
+        <track kind="subtitles" src="./zh.vtt" srclang="zh-CN" label="简体中文">
+        <track kind="subtitles" src="./en.vtt" srclang="en" label="English">
+        <track kind="subtitles" src="./ja.vtt" srclang="ja" label="日本語" default>
+        <a href="./bandy-en.mp4">動画を直接開く</a>
+      </video>
+      <div class="chapters" role="group" aria-label="チャプター" hidden>
+        <button type="button" data-start="9.6"><span>00:10</span>プロジェクトの取り込み</button>
+        <button type="button" data-start="16.8"><span>00:17</span>レビュー修正ループ</button>
+        <button type="button" data-start="49.2"><span>00:49</span>並列比較</button>
+        <button type="button" data-start="61.8"><span>01:02</span>行ごとのコメント</button>
+        <button type="button" data-start="76.8"><span>01:17</span>承認と引き継ぎ</button>
+      </div>
+    </section>
+    <footer>
+      <a href="https://github.com/BandyAgents/bandy/blob/main/README.ja.md">← GitHub に戻る</a>
+      <a href="./bandy-en.mp4">動画を直接開く <span>↗</span></a>
+    </footer>
+  </main>
+</body>
+</html>
