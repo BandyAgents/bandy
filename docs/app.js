@@ -3,7 +3,8 @@ const RELEASE_CONFIG = {
   status: 'released',
   unsignedPrerelease: true,
   version: '0.1.0-beta.1',
-  mirror: '',
+  mirror: 'https://pan.baidu.com/s/15-KxrRpSrXXppSQlf07iEg?pwd=v2hd',
+  mirrorVersion: '0.1.0-beta.1',
   files: {
     arm: 'Bandy-{version}-mac-arm64.dmg',
     intel: 'Bandy-{version}-mac-x64.dmg',
@@ -128,9 +129,14 @@ const RELEASE_CONFIG = {
     }
     if (previous) picker.value = previous;
     showCommand();
-    if (/^https:\/\/[^/]/i.test(RELEASE_CONFIG.mirror)) {
-      const mirror = el('a', copy.mirror + ' ↗', 'text-link');
-      mirror.href = RELEASE_CONFIG.mirror;
+    if (RELEASE_CONFIG.mirrorVersion === version && /^https:\/\/[^/]/i.test(RELEASE_CONFIG.mirror)) {
+      const url = new URL(RELEASE_CONFIG.mirror);
+      const code = url.searchParams.get('pwd');
+      const label = code ? copy.mirror + ' · ' + copy.mirrorCode + ' ' + code : copy.mirror;
+      const mirror = el('a', undefined, 'text-link');
+      mirror.append(el('span', label + ' ↗'), el('small', copy.mirrorHint));
+      mirror.href = url.href;
+      mirror.rel = 'noreferrer';
       box.append(mirror);
     }
     $('#hash-list').href = base + 'SHA256SUMS.txt';

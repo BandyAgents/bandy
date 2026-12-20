@@ -119,7 +119,19 @@ h1:lang(ja) { font-size: clamp(1.9rem, 2.68vw, 2.56rem); line-height: 1.3; line-
 #downloads { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(6px, .8vw, 12px); margin-top: 23px }
 #downloads .btn { flex-direction: column; min-height: 62px; gap: 3px; padding: 9px 3px; font-size: .95rem }
 #downloads .btn span:last-child { font-size: .79rem; font-weight: 500; white-space: normal; text-align: center }
-#downloads .text-link { grid-column: 1 / -1 }
+#downloads .text-link {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 4px 12px;
+  flex-wrap: wrap;
+  padding: 6px 0;
+  font-size: .9rem;
+}
+#downloads .text-link small { font-weight: 400; font-size: .8rem; color: var(--text-muted) }
+@media (max-width: 950px) {
+  #downloads .text-link { justify-content: center }
+}
 #downloads + .platforms { margin-top: 11px }
 #risk { margin-top: 13px; font-size: .83rem; line-height: 1.6 }
 #risk strong { display: inline-block; padding: 0 6px; margin-right: 3px; border-radius: 5px; background: #ffbf4717; font-size: .92em }

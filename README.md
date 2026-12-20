@@ -71,6 +71,8 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 **[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · 未签名预发布版，仅供测试。** Mac 应用仅有临时签名，未经 Developer ID 发行签名和 Apple 公证。Windows 安装包没有 Authenticode 签名。请使用独立测试环境，若系统拦截、来源存疑或校验不符，请停止安装。
 
+**[国内镜像 · 百度网盘下载](https://pan.baidu.com/s/15-KxrRpSrXXppSQlf07iEg?pwd=v2hd)** · 提取码 `v2hd` · 需登录百度账号
+
 | 平台 | 下载安装包 | 验证范围 |
 | --- | --- | --- |
 | macOS 13+ · Apple 芯片 | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | 本机通过后台启动、离线模式、命令行和退出测试 |
