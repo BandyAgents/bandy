@@ -71,8 +71,6 @@ The Inbox also collects handoff suggestions. Confirm a read-only handoff to Anti
 
 **[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · Unsigned pre-release for testing only.** The macOS apps have ad hoc signatures only. They have no Developer ID signature or Apple notarization. The Windows installer has no Authenticode signature. Use a separate test environment. Stop if your system blocks the app, the source is unclear, or the checksum differs.
 
-**[Baidu Netdisk mirror for mainland China](https://pan.baidu.com/s/15-KxrRpSrXXppSQlf07iEg?pwd=v2hd)** · Code `v2hd` · Baidu sign-in required
-
 | Platform | Download | What we tested |
 | --- | --- | --- |
 | macOS 13+ · Apple silicon | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | Background startup, offline mode, CLI and shutdown on an Apple silicon Mac |

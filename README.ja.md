@@ -71,8 +71,6 @@ Codex にステータスページの改修計画を依頼したら、決済プ�
 
 **[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · テスト専用の未署名ベータ版です。** Mac 版はアドホック署名のみで、Developer ID による署名も Apple の公証も受けていません。Windows 版には Authenticode 署名がありません。独立したテスト環境でお試しください。OS が起動をブロックした場合、配布元を確認できない場合、またはハッシュ値が一致しない場合は、インストールを中止してください。
 
-**[中国本土向けミラー（百度網盤）](https://pan.baidu.com/s/15-KxrRpSrXXppSQlf07iEg?pwd=v2hd)** · 抽出コード `v2hd` · 百度へのログインが必要です
-
 | 環境 | ダウンロード | 確認した範囲 |
 | --- | --- | --- |
 | macOS 13 以降 · Apple シリコン | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | 実機でバックグラウンド起動、オフライン動作、CLI、終了を確認 |
