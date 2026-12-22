@@ -5,7 +5,7 @@
 **ローカルで動作。ログイン不要で、ずっと無料。ご利用中の AI サブスクリプションをそのまま使え、手数料もかかりません。**
 
 **[▶ デモを見る（1 分 46 秒・日本語字幕）](https://bandyagents.github.io/bandy/demo/ja.html)**<br>
-[公式サイト](https://bandyagents.github.io/bandy/?lang=ja-JP) · [未署名ベータ版をダウンロード](#利用を始めるには) · [質問](https://github.com/BandyAgents/bandy/discussions) · [不具合報告](https://github.com/BandyAgents/bandy/issues/new/choose)
+[公式サイト](https://bandyagents.github.io/bandy/?lang=ja-JP) · [ベータ版をダウンロード](#利用を始めるには) · [質問](https://github.com/BandyAgents/bandy/discussions) · [不具合報告](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コーディングツールを、プロジェクトごとのチャットで使えるデスクトップアプリです。レビューと修正を分担させたり、同じタスクを別々に依頼して仕上がりを比べたりできます。
 
@@ -69,7 +69,7 @@ Codex にステータスページの改修計画を依頼したら、決済プ�
 
 ## 利用を始めるには
 
-**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · テスト専用の未署名ベータ版です。** Mac 版はアドホック署名のみで、Developer ID による署名も Apple の公証も受けていません。Windows 版には Authenticode 署名がありません。独立したテスト環境でお試しください。OS が起動をブロックした場合、配布元を確認できない場合、またはハッシュ値が一致しない場合は、インストールを中止してください。
+**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · テスト用のベータ版です。** Apple シリコン版と Intel 版はどちらも Developer ID で署名し、Apple の公証を受けています。Windows 版の EXE は未署名のため、SmartScreen の警告が表示される場合があります。独立した環境でテストしてください。OS によるブロック、ハッシュ値の不一致、配布元への疑問がある場合は、インストールを中止してください。
 
 | 環境 | ダウンロード | 確認した範囲 |
 | --- | --- | --- |

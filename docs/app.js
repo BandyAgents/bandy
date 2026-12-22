@@ -1,7 +1,7 @@
 // Switch to 'released' only after all named assets and SHA256SUMS.txt are public.
 const RELEASE_CONFIG = {
   status: 'released',
-  unsignedPrerelease: true,
+  windowsSigned: false,
   version: '0.1.0-beta.1',
   mirror: '',
   files: {
@@ -84,12 +84,11 @@ const RELEASE_CONFIG = {
   $('#verify-file').addEventListener('change', showCommand);
 
   function renderRelease() {
-    const unsigned = released && RELEASE_CONFIG.unsignedPrerelease;
+    const showWarning = released && !RELEASE_CONFIG.windowsSigned;
     $('#version').textContent = 'v' + version;
-    $('#status').textContent = unsigned ? copy.unsigned : released ? copy.released : copy.coming;
+    $('#status').textContent = released ? copy.released : copy.coming;
     $('.release').classList.toggle('live', released);
-    $('.release').classList.toggle('unsigned', unsigned);
-    $('#risk').hidden = !unsigned;
+    $('#risk').hidden = !showWarning;
     $('#downloads').hidden = $('#checksums').hidden = $('#hash-list').hidden = !released;
     const tag = 'v' + encodeURIComponent(version);
     $('#progress').href = repo + '/releases' + (released ? '/tag/' + tag : '');
@@ -356,6 +355,8 @@ const RELEASE_CONFIG = {
     document.title = copy.pageTitle;
     $('meta[name=description]').content = copy.sub + ' ' + copy.promise;
     $('#guide').href = locale === 'zh-CN' ? repo : repo + '/blob/main/' + copy.media.readme;
+    $('#privacy-link').href = './privacy/?lang=' + locale;
+    $('#support-link').href = './support/?lang=' + locale;
     $$('[data-lang]').forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang)));
     $$('[data-i18n]').forEach(node => { node.textContent = copy[node.dataset.i18n]; });
     $$('[data-label]').forEach(node => node.setAttribute('aria-label', copy[node.dataset.label]));

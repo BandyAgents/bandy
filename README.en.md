@@ -5,7 +5,7 @@
 **Runs on your device. No login. Free forever. Use your existing AI subscription. Bandy takes no cut.**
 
 **[▶ Watch the demo (1 min 46 sec)](https://bandyagents.github.io/bandy/demo/en.html)**<br>
-[Website](https://bandyagents.github.io/bandy/?lang=en-US) · [Download the unsigned beta](#getting-started) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
+[Website](https://bandyagents.github.io/bandy/?lang=en-US) · [Download the beta](#getting-started) · [Discussions](https://github.com/BandyAgents/bandy/discussions) · [Issues](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 Bandy brings 20+ coding agents, including Codex, Claude Code and Antigravity, into one project chat on your desktop. Ask one agent to review another’s patch, or have them tackle the same task independently and compare the results.
 
@@ -69,7 +69,7 @@ The Inbox also collects handoff suggestions. Confirm a read-only handoff to Anti
 
 ## Getting started
 
-**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · Unsigned pre-release for testing only.** The macOS apps have ad hoc signatures only. They have no Developer ID signature or Apple notarization. The Windows installer has no Authenticode signature. Use a separate test environment. Stop if your system blocks the app, the source is unclear, or the checksum differs.
+**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · Beta for testing only.** Both Mac builds are signed with Developer ID and notarized by Apple. The Windows EXE is unsigned and may trigger a SmartScreen warning. Use an isolated test environment. Stop if your system blocks installation, the checksum differs or you cannot verify the source.
 
 | Platform | Download | What we tested |
 | --- | --- | --- |

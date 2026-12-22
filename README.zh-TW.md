@@ -5,7 +5,7 @@
 **完全在本機執行，免登入、永久免費，直接沿用自己的 AI 訂閱，不收任何抽成**
 
 **[▶ 觀看產品示範（1 分 46 秒，繁體中文字幕）](https://bandyagents.github.io/bandy/demo/zh-TW.html)**<br>
-[官網](https://bandyagents.github.io/bandy/?lang=zh-TW) · [下載未簽署的公測版](#開始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [回報問題](https://github.com/BandyAgents/bandy/issues/new/choose)
+[官網](https://bandyagents.github.io/bandy/?lang=zh-TW) · [下載公測版](#開始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [回報問題](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 班底 Bandy 讓你在同一個專案群組裡使用 Codex、Claude Code、Antigravity 等 20 多款 AI 程式設計助手。你可以請一位助手寫程式、另一位審查，也能讓它們各寫一版，再挑出最合適的方案。
 
@@ -69,7 +69,7 @@ Antigravity 發現折扣率只設了上限。Codex 把下限設為 0，並補上
 
 ## 開始使用
 
-**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · 未簽署的預覽版，僅供測試。** Mac 應用程式只有臨時簽章，沒有 Developer ID 發行簽章，也未經 Apple 公證。Windows 安裝檔沒有 Authenticode 簽章。請在獨立的環境測試。若系統攔截、無法確認來源或雜湊值不符，請停止安裝。
+**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · 公測版，僅供測試。** Apple 晶片版和 Intel 版皆已使用 Developer ID 簽署並通過 Apple 公證。Windows EXE 尚未簽署，可能觸發 SmartScreen 警告。請在獨立環境中測試。若系統攔截、雜湊值不符或來源不明，請停止安裝。
 
 | 平台 | 下載安裝檔 | 驗證範圍 |
 | --- | --- | --- |

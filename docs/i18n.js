@@ -1,6 +1,7 @@
 // UI labels, local media and the matching README content for each language.
 const BANDY_I18N = {
   "zh-CN": {
+    "supportLink": "使用与支持",
     "pageTitle": "班底 Bandy · 多 Agent 编程工作台",
     "brand": "班底 Bandy",
     "nav": "网站导航",
@@ -12,9 +13,8 @@ const BANDY_I18N = {
     "planNav": "路线图",
     "coming": "公测筹备中",
     "released": "公测已发布",
-    "unsigned": "未签名公测版",
     "testOnly": "仅供测试",
-    "risk": "Mac 仅有临时签名，未经 Apple 公证。Windows 未签名。Intel Mac 和 Windows 尚未实机验证。如系统拦截，请停止安装。",
+    "risk": "Mac 两个版本均已签名并通过 Apple 公证。Windows EXE 未签名。Intel Mac 和 Windows 尚未实机验证。若系统拦截，请停止安装。",
     "notes": "发布说明",
     "arm": "Apple 芯片",
     "terminal": "macOS 终端",
@@ -173,6 +173,7 @@ const BANDY_I18N = {
     ]
   },
   "zh-TW": {
+    "supportLink": "使用與支援",
     "pageTitle": "班底 Bandy · 多 Agent 程式開發工作台",
     "brand": "班底 Bandy",
     "nav": "網站導覽",
@@ -184,9 +185,8 @@ const BANDY_I18N = {
     "planNav": "開發計畫",
     "coming": "公測準備中",
     "released": "公測版已發布",
-    "unsigned": "未簽署公測版",
     "testOnly": "僅供測試",
-    "risk": "Mac 版只有臨時簽章，未經 Apple 公證。Windows 版未簽署。Intel Mac 和 Windows 尚未以實機驗證。若系統攔截，請停止安裝。",
+    "risk": "兩個 Mac 版本皆已簽署並通過 Apple 公證。Windows EXE 尚未簽署。Intel Mac 和 Windows 尚未以實機驗證。若系統攔截，請停止安裝。",
     "notes": "版本說明",
     "arm": "Apple 晶片",
     "terminal": "macOS 終端機",
@@ -345,6 +345,7 @@ const BANDY_I18N = {
     ]
   },
   "en-US": {
+    "supportLink": "Help and Support",
     "pageTitle": "Bandy · One project chat for 20+ coding agents",
     "brand": "Bandy",
     "nav": "Main navigation",
@@ -356,9 +357,8 @@ const BANDY_I18N = {
     "planNav": "Roadmap",
     "coming": "Beta in preparation",
     "released": "Beta available",
-    "unsigned": "Unsigned beta",
     "testOnly": "For testing only",
-    "risk": "Mac builds are ad hoc signed only and lack Apple notarization. The Windows installer is unsigned. Intel Mac and Windows builds have not been tested on hardware. Stop if your system blocks installation.",
+    "risk": "Both Mac builds are signed with Developer ID and notarized by Apple. The Windows EXE is unsigned. Intel Mac and Windows builds have yet to be tested on hardware. Stop if your system blocks installation.",
     "notes": "Release notes",
     "arm": "Apple silicon",
     "terminal": "macOS Terminal",
@@ -517,6 +517,7 @@ const BANDY_I18N = {
     ]
   },
   "ja-JP": {
+    "supportLink": "使い方とサポート",
     "pageTitle": "Bandy · 20 種類以上の AI をひとつのチャットに",
     "brand": "Bandy",
     "nav": "ナビゲーション",
@@ -528,9 +529,8 @@ const BANDY_I18N = {
     "planNav": "ロードマップ",
     "coming": "ベータ版準備中",
     "released": "ベータ版公開中",
-    "unsigned": "未署名ベータ版",
     "testOnly": "テスト専用",
-    "risk": "Mac 版はアドホック署名のみで、Apple の公証はありません。Windows 版は未署名です。Intel Mac と Windows は実機未検証です。OS がブロックした場合はインストールを中止してください。",
+    "risk": "Mac 版はどちらも署名済みで、Apple の公証を受けています。Windows 版の EXE は未署名です。Intel Mac と Windows は実機未検証です。OS がブロックした場合はインストールを中止してください。",
     "notes": "リリースノート",
     "arm": "Apple シリコン",
     "terminal": "macOS ターミナル",

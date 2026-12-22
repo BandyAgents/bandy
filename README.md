@@ -5,7 +5,7 @@
 **纯本地运行，免登录永久免费，直接复用你自己的 AI 订阅，不收任何抽成**
 
 **[▶ 观看产品演示（1 分 46 秒）](https://bandyagents.github.io/bandy/demo/)**<br>
-[官网](https://bandyagents.github.io/bandy/?lang=zh-CN) · [下载未签名公测版](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
+[官网](https://bandyagents.github.io/bandy/?lang=zh-CN) · [下载公测版](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 班底 Bandy 把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。你可以让它们分工审代码，也可以让它们各写一版，再挑出最合适的方案。
 
@@ -69,9 +69,7 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 ## 开始使用
 
-**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · 未签名预发布版，仅供测试。** Mac 应用仅有临时签名，未经 Developer ID 发行签名和 Apple 公证。Windows 安装包没有 Authenticode 签名。请使用独立测试环境，若系统拦截、来源存疑或校验不符，请停止安装。
-
-**[国内镜像 · 百度网盘下载](https://pan.baidu.com/s/15-KxrRpSrXXppSQlf07iEg?pwd=v2hd)** · 提取码 `v2hd` · 需登录百度账号
+**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · 公测版，仅供测试。** Apple 芯片版和 Intel 版均已使用 Developer ID 签名并通过 Apple 公证。Windows EXE 未签名，可能触发 SmartScreen 提示。请在独立环境中测试。若系统拦截、校验值不符或来源存疑，请停止安装。
 
 | 平台 | 下载安装包 | 验证范围 |
 | --- | --- | --- |
@@ -80,6 +78,8 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 | Windows · x64 | [Bandy-Setup-0.1.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-Setup-0.1.0-beta.1-x64.exe) | 已解包校验，未在 Windows 上安装或运行 |
 
 安装前，请将文件的 SHA-256 与 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) 中的同名条目核对。[查看校验方法](https://bandyagents.github.io/bandy/?lang=zh-CN#checksums)
+
+**[国内镜像 · 百度网盘下载](https://pan.baidu.com/s/1cPPniriTuGOReeZZj_Vt1g?pwd=xq4e)** · 提取码 `xq4e` · 需登录百度账号
 
 安装后，先在常用的编程工具里完成授权，再打开 Bandy，点击「新建项目群」。上面用 Codex 和 Antigravity 举例，你也可以换成自己的组合。界面支持简体中文、繁體中文、English 和日本語。
 
