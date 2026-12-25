@@ -83,7 +83,7 @@ Codex にステータスページの改修計画を依頼したら、決済プ�
 
 <br>
 
-## 7つのQ&AでわかるBandy
+## 7つの Q&A でわかる Bandy
 
 Bandy は端末上で動作します。クラウドモデルの利用にはインターネット接続が必要で、料金は各サービスの契約に従います。
 
@@ -136,7 +136,7 @@ W4〜W9 はリリース予定順です。機能と公開時期は [GitHub Releas
 
 <br>
 
-Bandy のデスクトップアプリは、お使いの端末で個人のプロジェクトにも業務にも無料でご利用いただけます。外部 AI サービスの料金や利用上限は、各社の規定に従います。
+Bandy は **BandyAgents** が開発・保守しています（GitHub: [BandyAgents/bandy](https://github.com/BandyAgents/bandy) · X: [@BandyAgents](https://x.com/BandyAgents)）。Bandy のデスクトップアプリは、お使いの端末で個人のプロジェクトにも業務にも無料でご利用いただけます。外部 AI サービスの料金や利用上限は、各社の規定に従います。
 
 [不具合の報告・対応ツールのリクエスト](https://github.com/BandyAgents/bandy/issues/new/choose) · [使い方の相談](https://github.com/BandyAgents/bandy/discussions) · [セキュリティ上の問題を非公開で報告](./SECURITY.md) · [アイコンの出典とライセンス](./assets/agent-icon-notices.txt)
 

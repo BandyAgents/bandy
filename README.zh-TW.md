@@ -1,6 +1,6 @@
 [简体中文](./README.md) · **繁體中文** · [English](./README.en.md) · [日本語](./README.ja.md)
 
-# 多Agent時代，一個Bandy就夠了
+# 多 Agent 時代，一個 Bandy 就夠了
 
 **完全在本機執行，免登入、永久免費，直接沿用自己的 AI 訂閱，不收任何抽成**
 
@@ -83,7 +83,7 @@ Antigravity 發現折扣率只設了上限。Codex 把下限設為 0，並補上
 
 <br>
 
-## 七個問答了解Bandy
+## 七個問答了解 Bandy
 
 Bandy 在本機執行。使用雲端模型時，AI 工具仍需連網，費用依原服務供應商的規定計算。
 
@@ -136,7 +136,7 @@ W4 至 W9 代表預計推出的順序，實際功能和時程以[發布公告](h
 
 <br>
 
-Bandy 桌面應用程式可在本機免費用於個人專案及商業工作。第三方 AI 服務的費用與使用限制依各服務供應商的規定計算。
+Bandy（班底）由 **BandyAgents** 維護（GitHub：[BandyAgents/bandy](https://github.com/BandyAgents/bandy) · X：[@BandyAgents](https://x.com/BandyAgents)）。Bandy 桌面應用程式可在本機免費用於個人專案及商業工作，第三方 AI 服務的費用與使用限制依各服務供應商的規定計算。
 
 [回報問題或建議支援新工具](https://github.com/BandyAgents/bandy/issues/new/choose) · [分享使用經驗](https://github.com/BandyAgents/bandy/discussions) · [私下回報安全問題](./SECURITY.md) · [圖示來源與授權](./assets/agent-icon-notices.txt)
 

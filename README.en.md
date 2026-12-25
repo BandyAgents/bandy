@@ -136,7 +136,7 @@ W4 through W9 show the planned release order. See [GitHub Releases](https://gith
 
 <br>
 
-You can use the Bandy desktop app on your computer for free, including for commercial work. Third-party AI services set their own fees and usage limits.
+Bandy is maintained by **BandyAgents** (GitHub: [BandyAgents/bandy](https://github.com/BandyAgents/bandy) · X: [@BandyAgents](https://x.com/BandyAgents)). You can use the Bandy desktop app on your computer for free, including for commercial work. Third-party AI services set their own fees and usage limits.
 
 [Report an issue or request a tool](https://github.com/BandyAgents/bandy/issues/new/choose) · [Discuss workflows](https://github.com/BandyAgents/bandy/discussions) · [Report a security issue privately](./SECURITY.md) · [Icon credits and licenses](./assets/agent-icon-notices.txt)
 
