@@ -69,15 +69,15 @@ The Inbox also collects handoff suggestions. Confirm a read-only handoff to Anti
 
 ## Getting started
 
-**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · Beta for testing only.** Both Mac builds are signed with Developer ID and notarized by Apple. The Windows EXE is unsigned and may trigger a SmartScreen warning. Use an isolated test environment. Stop if your system blocks installation, the checksum differs or you cannot verify the source.
+**[v0.2.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.2.0-beta.1) · Beta (Wave 4) for testing only.** Adds **Multi-Agent Council & Brainstorm (`/council`, `/brainstorm`)**, the **Quota Overview panel with 429 failover**, **desktop Dock/taskbar attention alerts**, and a **persistent review-loop progress bar**. Both Mac builds are signed with Developer ID and notarized by Apple. The Windows EXE is unsigned and may trigger a SmartScreen warning. Use an isolated test environment. Stop if your system blocks installation, the checksum differs or you cannot verify the source.
 
 | Platform | Download | What we tested |
 | --- | --- | --- |
-| macOS 13+ · Apple silicon | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | Background startup, offline mode, CLI and shutdown on an Apple silicon Mac |
-| macOS 13+ · Intel | [Bandy-0.1.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-x64.dmg) | Disk image mounted and checked. No Intel Mac run yet. |
-| Windows · x64 | [Bandy-Setup-0.1.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-Setup-0.1.0-beta.1-x64.exe) | Installer unpacked and checked. No Windows installation or launch yet. |
+| macOS 13+ · Apple silicon | [Bandy-0.2.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-arm64.dmg) | Developer ID signed & Apple notarized; Wave 4 startup, native quota module and ASAR/fuses verified on an Apple silicon Mac |
+| macOS 13+ · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | Developer ID signed & Apple notarized; mounted and Gatekeeper-verified. No Intel Mac run yet. |
+| Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | Installer unpacked; inner x64 PE payload, native addon and NSIS hooks verified. No Windows run yet. |
 
-Before installing, compare the file’s SHA-256 with its entry in [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/SHA256SUMS.txt). [How to verify your download](https://bandyagents.github.io/bandy/?lang=en-US#checksums)
+Before installing, compare the file’s SHA-256 with its entry in [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt). [How to verify your download](https://bandyagents.github.io/bandy/?lang=en-US#checksums) · [v0.2.0-beta.1 release notes](./release-notes/v0.2.0-beta.1.md)
 
 Once installed, sign in to your preferred coding tools, open Bandy and choose **New Project Group**. Codex and Antigravity are the pair in this example. Pick the agents you use. The app supports English, 简体中文, 繁體中文 and 日本語.
 
@@ -125,7 +125,7 @@ Bandy manages projects and tasks locally. It stores chats and task results in a 
 
 | Wave | Feature | Use case |
 | :---: | --- | --- |
-| W4 | **Quotas and failover** | Track remaining quotas and switch providers automatically when rate-limited. |
+| W4 *(Live · v0.2)* | **Council, quotas & failover** | Run parallel read-only council/brainstorm sessions, track remaining quotas and switch providers automatically on HTTP 429 rate limits. |
 | W5 | **Shared memory** | Save decisions and brief the next agent on recent changes automatically. |
 | W6 | **Preview and approvals** | Select a page element to request edits. Get alerts and approve tasks in Feishu, DingTalk, Slack or Telegram. |
 | W7 | **CLI and MCP** | Search project memory, review diffs and hand off tasks from a terminal or MCP client. |

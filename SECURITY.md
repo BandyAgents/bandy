@@ -10,9 +10,9 @@ Bandy is built around strict **Local-First** and **BYOS (Bring Your Own Subscrip
 4. **Installer integrity.** Compare your download with the matching entry in `SHA256SUMS.txt` from the same [GitHub release](https://github.com/BandyAgents/bandy/releases). This checks file integrity. It does not establish publisher identity.
 
 > [!WARNING]
-> **v0.1.0-beta.1 · Beta for testing only.** Both Mac builds are signed with Developer ID and notarized by Apple. The Windows EXE is unsigned and may trigger a SmartScreen warning. Use an isolated test environment. Stop if your system blocks installation, the checksum differs or you cannot verify the source.
+> **v0.2.0-beta.1 · Beta for testing only.** Both Mac builds are signed with Developer ID and notarized by Apple. The Windows EXE is unsigned and may trigger a SmartScreen warning. Use an isolated test environment. Stop if your system blocks installation, the checksum differs or you cannot verify the source.
 >
-> **v0.1.0-beta.1 · 公测版，仅供测试。** Apple 芯片版和 Intel 版均已使用 Developer ID 签名并通过 Apple 公证。Windows EXE 未签名，可能触发 SmartScreen 提示。请在独立环境中测试。若系统拦截、校验值不符或来源存疑，请停止安装。
+> **v0.2.0-beta.1 · 公测版，仅供测试。** Apple 芯片版和 Intel 版均已使用 Developer ID 签名并通过 Apple 公证。Windows EXE 未签名，可能触发 SmartScreen 提示。请在独立环境中测试。若系统拦截、校验值不符或来源存疑，请停止安装。
 
 ## Reporting a Vulnerability / 报告安全问题
 

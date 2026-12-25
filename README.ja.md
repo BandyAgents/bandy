@@ -69,15 +69,15 @@ Codex にステータスページの改修計画を依頼したら、決済プ�
 
 ## 利用を始めるには
 
-**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · テスト用のベータ版です。** Apple シリコン版と Intel 版はどちらも Developer ID で署名し、Apple の公証を受けています。Windows 版の EXE は未署名のため、SmartScreen の警告が表示される場合があります。独立した環境でテストしてください。OS によるブロック、ハッシュ値の不一致、配布元への疑問がある場合は、インストールを中止してください。
+**[v0.2.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.2.0-beta.1) · テスト用のベータ版（Wave 4）です。** **円卓会議・ブレインストーミング（`/council`・`/brainstorm`）**、**利用枠一覧パネルと 429 自動切替**、**デスクトップ通知（Dock / タスクバー）**、**常時表示のレビュー進捗バー**を追加しました。Apple シリコン版と Intel 版はどちらも Developer ID で署名し、Apple の公証を受けています。Windows 版の EXE は未署名のため、SmartScreen の警告が表示される場合があります。独立した環境でテストしてください。OS によるブロック、ハッシュ値の不一致、配布元への疑問がある場合は、インストールを中止してください。
 
 | 環境 | ダウンロード | 確認した範囲 |
 | --- | --- | --- |
-| macOS 13 以降 · Apple シリコン | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | 実機でバックグラウンド起動、オフライン動作、CLI、終了を確認 |
-| macOS 13 以降 · Intel | [Bandy-0.1.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-x64.dmg) | ディスクイメージのマウントと検証のみ。Intel Mac での動作は未確認 |
-| Windows · x64 | [Bandy-Setup-0.1.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-Setup-0.1.0-beta.1-x64.exe) | 展開して内容を検証。Windows 実機でのインストールと起動は未確認 |
+| macOS 13 以降 · Apple シリコン | [Bandy-0.2.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-arm64.dmg) | Developer ID 署名・Apple 公証済み。実機で Wave 4 起動、ネイティブ利用枠モジュール、ASAR/Fuses を確認 |
+| macOS 13 以降 · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | Developer ID 署名・Apple 公証済み。マウントと Gatekeeper 検証のみ。Intel Mac での動作は未確認 |
+| Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | 展開して内部の x64 PE バイナリと NSIS 更新フックを検証。Windows 実機での起動は未確認 |
 
-インストール前に、ファイルの SHA-256 を [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) の同名ファイルの値と照合してください。[確認手順](https://bandyagents.github.io/bandy/?lang=ja-JP#checksums)
+インストール前に、ファイルの SHA-256 を [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) の同名ファイルの値と照合してください。[確認手順](https://bandyagents.github.io/bandy/?lang=ja-JP#checksums) · [v0.2.0-beta.1 リリースノート](./release-notes/v0.2.0-beta.1.md)
 
 インストール後、使いたいツールの認証を済ませて、Bandy の「新規プロジェクトグループ」を選びます。ここでは Codex と Antigravity を例にしましたが、普段お使いのツールを組み合わせられます。表示言語は日本語、English、简体中文、繁體中文に対応しています。
 
@@ -125,7 +125,7 @@ Bandy はプロジェクトとタスクを端末上で管理します。チャ�
 
 | 段階 | 予定機能 | 利用シーン |
 | :---: | --- | --- |
-| W4 | **利用枠と自動切替** | 残りの利用枠を確認し、レート制限時に別のサービスに自動で切り替えます。 |
+| W4 *(公開済み · v0.2)* | **円卓会議・利用枠と自動切替** | 複数 AI で読み取り専用の議論を行い、残り利用枠の一覧確認や 429 レート制限時の自動切替に対応。 |
 | W5 | **共有メモリ** | プロジェクトの決定事項を保存し、次の担当に最近の変更点を自動で伝えます。 |
 | W6 | **プレビューと承認** | 画面上の要素を選んで修正を依頼。飛書、DingTalk、Slack、Telegram で通知を受け取り、承認できます。 |
 | W7 | **CLI と MCP** | ターミナルや MCP クライアントでメモリ検索、差分確認、タスクの引き継ぎができます。 |

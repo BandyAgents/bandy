@@ -141,9 +141,9 @@ const BANDY_I18N = {
     "roadmap": "后续计划",
     "plan": [
       [
-        "W4",
-        "额度监控与自动切换",
-        "查看订阅剩余额度，遇到限流时自动切换到备用服务。"
+        "W4 · 已发布",
+        "圆桌/脑暴与额度总览",
+        "拉多位助手只读讨论收敛方案，统一查看多源剩余额度并在 429 限流时自动切备用。"
       ],
       [
         "W5",
@@ -313,9 +313,9 @@ const BANDY_I18N = {
     "roadmap": "後續計畫",
     "plan": [
       [
-        "W4",
-        "用量監控與自動切換",
-        "查看訂閱的剩餘額度，遇到流量限制時自動切換至備用服務。"
+        "W4 · 已發布",
+        "圓桌/腦暴與額度總覽",
+        "邀請多位助手唯讀討論收斂方案，統一查看多源剩餘額度並在 429 限流時自動切換備用。"
       ],
       [
         "W5",
@@ -485,9 +485,9 @@ const BANDY_I18N = {
     "roadmap": "On the roadmap",
     "plan": [
       [
-        "W4",
-        "Quotas and failover",
-        "Track remaining quotas and switch providers automatically when rate-limited."
+        "W4 · Live",
+        "Council, quotas & failover",
+        "Run parallel read-only council/brainstorm sessions, track remaining quotas and switch providers automatically on HTTP 429 rate limits."
       ],
       [
         "W5",
@@ -657,9 +657,9 @@ const BANDY_I18N = {
     "roadmap": "今後の予定",
     "plan": [
       [
-        "W4",
-        "利用枠と自動切替",
-        "残りの利用枠を確認し、レート制限時に別のサービスに自動で切り替えます。"
+        "W4 · 公開済み",
+        "円卓会議・利用枠と自動切替",
+        "複数 AI で読み取り専用の議論を行い、残り利用枠の一覧確認や 429 レート制限時の自動切替に対応。"
       ],
       [
         "W5",

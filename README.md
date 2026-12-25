@@ -69,17 +69,17 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 ## 开始使用
 
-**[v0.1.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.1.0-beta.1) · 公测版，仅供测试。** Apple 芯片版和 Intel 版均已使用 Developer ID 签名并通过 Apple 公证。Windows EXE 未签名，可能触发 SmartScreen 提示。请在独立环境中测试。若系统拦截、校验值不符或来源存疑，请停止安装。
+**[v0.2.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.2.0-beta.1) · 公测版（Wave 4），仅供测试。** 本版新增**圆桌会议 & 头脑风暴（`/council`、`/brainstorm`）**、**左侧「额度总览」面板与 429 自动降级**、**桌面待办系统提醒**及**输入框上方审修进度常驻条**。Apple 芯片版和 Intel 版均已使用 Developer ID 签名并通过 Apple 公证。Windows EXE 未签名，可能触发 SmartScreen 提示。请在独立环境中测试。若系统拦截、校验值不符或来源存疑，请停止安装。
 
 | 平台 | 下载安装包 | 验证范围 |
 | --- | --- | --- |
-| macOS 13+ · Apple 芯片 | [Bandy-0.1.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-arm64.dmg) | 本机通过后台启动、离线模式、命令行和退出测试 |
-| macOS 13+ · Intel | [Bandy-0.1.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-0.1.0-beta.1-mac-x64.dmg) | 已挂载校验，未在 Intel Mac 上运行 |
-| Windows · x64 | [Bandy-Setup-0.1.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/Bandy-Setup-0.1.0-beta.1-x64.exe) | 已解包校验，未在 Windows 上安装或运行 |
+| macOS 13+ · Apple 芯片 | [Bandy-0.2.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-arm64.dmg) | 已完成 Developer ID 签名与 Apple 公证；本机通过 Wave 4 启动、原生额度模块及 ASAR/Fuses 校验 |
+| macOS 13+ · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | 已完成 Developer ID 签名与 Apple 公证；已挂载并通过 Gatekeeper 校验，未在 Intel Mac 上运行 |
+| Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | 已解包校验内层 x64 PE 载荷与更新钩子，未在 Windows 上安装或运行 |
 
-安装前，请将文件的 SHA-256 与 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) 中的同名条目核对。[查看校验方法](https://bandyagents.github.io/bandy/?lang=zh-CN#checksums)
+安装前，请将文件的 SHA-256 与 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) 中的同名条目核对。[查看校验方法](https://bandyagents.github.io/bandy/?lang=zh-CN#checksums) · [查看 v0.2.0-beta.1 完整更新说明](./release-notes/v0.2.0-beta.1.md)
 
-**[国内镜像 · 百度网盘下载](https://pan.baidu.com/s/1cPPniriTuGOReeZZj_Vt1g?pwd=xq4e)** · 提取码 `xq4e` · 需登录百度账号
+**[国内镜像 · 百度网盘下载](https://pan.baidu.com/s/1cPPniriTuGOReeZZj_Vt1g?pwd=xq4e)** · 提取码 `xq4e` · 需登录百度账号（下载后请核对文件名与对应版本 `SHA256SUMS.txt`）
 
 安装后，先在常用的编程工具里完成授权，再打开 Bandy，点击「新建项目群」。上面用 Codex 和 Antigravity 举例，你也可以换成自己的组合。界面支持简体中文、繁體中文、English 和日本語。
 
@@ -127,7 +127,7 @@ Bandy 在本机管理项目和任务，聊天记录与任务结果保存在本�
 
 | 阶段 | 计划功能 | 使用场景 |
 | :---: | --- | --- |
-| W4 | **额度监控与自动切换** | 查看订阅剩余额度，遇到限流时自动切换到备用服务。 |
+| W4 *(已发布 · v0.2)* | **圆桌/脑暴与额度总览** | 拉多位助手只读讨论收敛方案，统一查看多源剩余额度并在 429 限流时自动切备用。 |
 | W5 | **项目共享记忆** | 把关键决策存为项目记忆，换助手时自动附上近期进展。 |
 | W6 | **设计预览与消息审批** | 在预览里点选页面元素，让助手修改。通过飞书、钉钉、Slack 或 Telegram 接收通知、处理审批。 |
 | W7 | **CLI 与 MCP 接入** | 从终端或 MCP 客户端检索项目记忆、查看代码差异、交接任务。 |

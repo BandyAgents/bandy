@@ -2,7 +2,7 @@
 const RELEASE_CONFIG = {
   status: 'released',
   windowsSigned: false,
-  version: '0.1.0-beta.1',
+  version: '0.2.0-beta.1',
   mirror: '',
   files: {
     arm: 'Bandy-{version}-mac-arm64.dmg',
