@@ -79,7 +79,7 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 安装前，请将文件的 SHA-256 与 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) 中的同名条目核对。[查看校验方法](https://bandyagents.github.io/bandy/?lang=zh-CN#checksums) · [查看 v0.2.0-beta.1 完整更新说明](./release-notes/v0.2.0-beta.1.md)
 
-**[国内镜像 · 百度网盘下载](https://pan.baidu.com/s/1cPPniriTuGOReeZZj_Vt1g?pwd=xq4e)** · 提取码 `xq4e` · 需登录百度账号（下载后请核对文件名与对应版本 `SHA256SUMS.txt`）
+**[国内镜像 · 百度网盘下载](https://pan.baidu.com/s/10rpOYdyChNIYgrqoPpHLlA?pwd=br3y)** · 提取码 `br3y` · 需登录百度账号（下载后请核对文件名与对应版本 `SHA256SUMS.txt`）
 
 安装后，先在常用的编程工具里完成授权，再打开 Bandy，点击「新建项目群」。上面用 Codex 和 Antigravity 举例，你也可以换成自己的组合。界面支持简体中文、繁體中文、English 和日本語。
 
