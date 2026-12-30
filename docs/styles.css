@@ -206,6 +206,8 @@ html.ready #cover-play:not([hidden]) + .film-name { display: none }
 .story h3 { font-size: clamp(1.4rem, 2vw, 1.86rem); letter-spacing: -.025em }
 .story p { margin-top: 14px }
 .story-text { grid-area: 1 / 1; min-width: 0 }
+.story.story-plain { grid-template-columns: 1fr; align-content: center }
+.story.story-plain .story-text { max-width: 62ch }
 .chapter-art { grid-area: 1 / 2; justify-self: center }
 .jump { grid-column: 1 / -1; justify-self: end; color: var(--accent); font-size: .94rem; font-weight: 600; min-height: 42px }
 .jump:hover, .inline a:hover, .note:hover, .text-link:hover { text-decoration: underline; text-underline-offset: 4px }

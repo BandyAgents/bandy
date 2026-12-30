@@ -8,7 +8,7 @@ const BANDY_I18N = {
     "language": "语言",
     "skip": "跳至正文",
     "demo": "演示",
-    "workflows": "五大工作流",
+    "workflows": "核心工作流",
     "questionsNav": "问答",
     "planNav": "路线图",
     "coming": "公测筹备中",
@@ -31,7 +31,7 @@ const BANDY_I18N = {
     "player": "独立播放器",
     "tour": "产品演示",
     "chapters": "演示章节",
-    "flowHeading": "五大工作流",
+    "flowHeading": "核心工作流",
     "star": "核心特色",
     "jump": "跳到演示片段",
     "zoom": "放大查看实际界面",
@@ -102,6 +102,18 @@ const BANDY_I18N = {
         "跨项目待办，由你确认",
         "让 Codex 先给状态页出方案，你可以接着看结算项目的代码。在 Mac 上按 `⌘I`，Windows 上按 `Ctrl+I`，就能跳到等你批准的计划。",
         "「待我处理」也会列出交接建议。你确认后，Antigravity 就能以只读方式复核结算代码，检查负折扣和优惠券到期时的处理。"
+      ],
+      [
+        "圆桌与脑暴",
+        "多助手并行讨论，再一键转派",
+        "架构拿不准或想多听思路？输入 `/council` 或 `/brainstorm` 拉至少两位助手并行只读讨论。**圆桌会议**聚焦收敛决策，**头脑风暴**聚焦发散创意。",
+        "Bandy 会保留每条想法的来源归属并自动汇总修订结论，讨论完一键转派给指定助手直接落地开发。"
+      ],
+      [
+        "额度与降级",
+        "剩余额度一眼看清，撞限流自动切备用",
+        "点开左下角「额度总览」浮层，按**剩余高的排前面**统一展示海外订阅与国产 Coding Plan 余额，支持跨来源一键批量刷新与任务完工后自动补刷。",
+        "还可以为每个项目配置限流降级链。任务途中遇到 `429` 限流时，自动或一键切换到备用助手无缝接力，不再手动重头派活。"
       ]
     ],
     "faq": "七个问答了解Bandy",
@@ -181,7 +193,7 @@ const BANDY_I18N = {
     "language": "語言",
     "skip": "跳至內文",
     "demo": "示範",
-    "workflows": "五大工作流程",
+    "workflows": "核心工作流程",
     "questionsNav": "問答",
     "planNav": "開發計畫",
     "coming": "公測準備中",
@@ -204,7 +216,7 @@ const BANDY_I18N = {
     "player": "獨立播放器",
     "tour": "產品示範",
     "chapters": "示範章節",
-    "flowHeading": "五大工作流程",
+    "flowHeading": "核心工作流程",
     "star": "核心特色",
     "jump": "跳到示範片段",
     "zoom": "放大查看實際畫面",
@@ -275,6 +287,18 @@ const BANDY_I18N = {
         "跨專案的待辦事項，集中確認",
         "請 Codex 先提出狀態頁的改善方案，你就能切回結帳專案繼續看程式碼。在 Mac 按 `⌘I`，或在 Windows 按 `Ctrl+I`，即可跳到等待你核准的方案。",
         "「待我處理」也會列出交接建議。你確認後，Antigravity 就能以唯讀模式複核結帳程式碼，檢查折扣率為負數和優惠券到期時的處理方式。"
+      ],
+      [
+        "圓桌與腦暴",
+        "多位助手並行討論，一鍵轉派落地",
+        "架構拿不準或想集思廣益？輸入 `/council` 或 `/brainstorm` 邀請至少兩位助手並行唯讀討論。**圓桌會議**聚焦收斂決策，**頭腦風暴**聚焦發散創意。",
+        "Bandy 會保留每條想法的來源歸屬並自動彙整修訂結論，討論完即可一鍵轉派給指定助手直接開始實作。"
+      ],
+      [
+        "額度與降級",
+        "剩餘額度一目了然，撞限流自動切換",
+        "開啟左下角「額度總覽」浮層，依**剩餘額度高者優先**統一查看國際訂閱與各家 Coding Plan 餘額，支援跨來源一鍵批次重新整理。",
+        "可為每個專案設定限流降級鏈。任務執行途中遇到 `429` 限流時，自動或一鍵切換至備用助手接力，不中斷開發節奏。"
       ]
     ],
     "faq": "七個問答了解Bandy",
@@ -377,7 +401,7 @@ const BANDY_I18N = {
     "player": "Open player",
     "tour": "Product tour",
     "chapters": "Demo chapters",
-    "flowHeading": "Five ways to work with your agents",
+    "flowHeading": "Core workflows",
     "star": "Featured",
     "jump": "Play this chapter",
     "zoom": "Enlarge screenshot",
@@ -448,6 +472,18 @@ const BANDY_I18N = {
         "You approve plans and handoffs.",
         "Ask Codex for a plan to improve the status page and get back to the checkout project. Press `⌘I` on macOS or `Ctrl+I` on Windows to jump to a pending decision across projects.",
         "The Inbox also collects handoff suggestions. Confirm a read-only handoff to Antigravity so it can check negative discounts and coupon expiry in the revised checkout code."
+      ],
+      [
+        "Council & Brainstorm",
+        "Discuss in parallel, then hand off in one click.",
+        "Type `/council` or `/brainstorm` to invite two or more agents into a parallel read-only discussion. **Council** converges on decisions; **Brainstorm** expands ideas.",
+        "Bandy tracks who proposed each idea, synthesizes a revised summary automatically, and lets you hand the conclusion off to an implementation agent in one click."
+      ],
+      [
+        "Quotas & 429 Failover",
+        "See remaining capacity and switch on rate limits.",
+        "Open the **Quota Overview** popover to view remaining capacity across global subscriptions and coding plans—sorted highest availability first—with batch refresh.",
+        "Configure a per-project failover chain so when a provider hits HTTP `429` rate limits mid-task, Bandy switches automatically or in one click to a backup assistant."
       ]
     ],
     "faq": "Get to know Bandy in seven questions",
@@ -550,7 +586,7 @@ const BANDY_I18N = {
     "player": "専用プレーヤー",
     "tour": "製品デモ",
     "chapters": "デモのチャプター",
-    "flowHeading": "5 つのワークフロー",
+    "flowHeading": "主なワークフロー",
     "star": "注目",
     "jump": "この場面を見る",
     "zoom": "画面を拡大",
@@ -621,6 +657,18 @@ const BANDY_I18N = {
         "プロジェクトをまたいで依頼を確認",
         "Codex にステータスページの改修計画を依頼したら、決済プロジェクトの作業に戻れます。Mac では `⌘I`、Windows では `Ctrl+I` で承認待ちの項目へ移動できます。",
         "「要対応」には引き継ぎの提案も届きます。Antigravity への引き継ぎを承認すると、割引率が負の場合や有効期限の境界での動作を読み取り専用で確認してもらえます。"
+      ],
+      [
+        "円卓会議とブレスト",
+        "複数の AI で議論し、ワンクリックで実装へ",
+        "設計方針を迷ったときは `/council` または `/brainstorm` で 2 体以上の AI を読み取り専用の並列議論に招待できます。**円卓会議**は合意形成、**ブレスト**はアイデア発散に向いています。",
+        "各アイデアの提案元を保持したまま要約を自動生成し、結論をそのまま実装担当の AI にワンクリックで引き継げます。"
+      ],
+      [
+        "利用枠と 429 自動切替",
+        "残り枠を一覧確認、レート制限時に自動切替",
+        "左下の「利用枠一覧」ポップオーバーで各サブスクリプションやコーディングプランの残り枠を**余裕の大きい順**に表示し、まとめて最新化できます。",
+        "プロジェクトごとにフォールバック順を設定しておけば、作業中に HTTP `429` レート制限に達しても自動またはワンクリックで予備の AI に引き継げます。"
       ]
     ],
     "faq": "7つのQ&AでわかるBandy",

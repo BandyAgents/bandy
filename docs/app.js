@@ -208,7 +208,7 @@ const RELEASE_CONFIG = {
     film.replaceChildren(track);
     track.track.mode = 'showing';
     if (changed && playing) play();
-    const chapters = copy.features.map(([label], i) => {
+    const chapters = copy.features.slice(0, stamps.length).map(([label], i) => {
       const seconds = Math.round(stamps[i]);
       const timeLabel = [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, '0')).join(':');
       const btn = el('button');
@@ -262,23 +262,23 @@ const RELEASE_CONFIG = {
       if (i === 1) tab.append(el('span', copy.star, 'badge'));
       tab.addEventListener('click', () => selectStep(i));
       steps.append(tab);
-      const story = el('article', undefined, 'story');
+      const hasArt = Boolean(drawings[i]);
+      const story = el('article', undefined, hasArt ? 'story' : 'story story-plain');
       story.id = 'story-' + i;
       story.setAttribute('role', 'tabpanel');
       story.setAttribute('aria-labelledby', tab.id);
-      const drawing = el('img', undefined, 'chapter-art');
-      drawing.src = './media/chapter-' + drawings[i] + '.png';
-      drawing.alt = '';
-      drawing.width = 329;
-      drawing.height = 273;
-      drawing.loading = 'lazy';
+      if (hasArt) {
+        const drawing = el('img', undefined, 'chapter-art');
+        drawing.src = './media/chapter-' + drawings[i] + '.png';
+        drawing.alt = '';
+        drawing.width = 329;
+        drawing.height = 273;
+        drawing.loading = 'lazy';
+        story.append(drawing);
+      }
       const body = el('div', undefined, 'story-text');
       body.append(el('h3', headline), paragraph(p1), paragraph(p2));
-      const jump = el('button', copy.jump + ' ↗', 'jump');
-      jump.type = 'button';
-      jump.dataset.start = stamps[i];
-      jump.addEventListener('click', () => cue(stamps[i], true));
-      story.append(drawing, body);
+      story.append(body);
       if (i === 2) {
         const zoom = el('button', undefined, 'zoom');
         zoom.type = 'button';
@@ -299,14 +299,20 @@ const RELEASE_CONFIG = {
         });
         story.append(zoom);
       }
-      story.append(jump);
+      if (Number.isFinite(stamps[i])) {
+        const jump = el('button', copy.jump + ' ↗', 'jump');
+        jump.type = 'button';
+        jump.dataset.start = stamps[i];
+        jump.addEventListener('click', () => cue(stamps[i], true));
+        story.append(jump);
+      }
       stories.append(story);
     });
     selectStep(activeStep);
   }
 
   $('#steps').addEventListener('keydown', event => {
-    const n = stamps.length;
+    const n = copy.features.length;
     const keys = {
       ArrowUp: (activeStep + n - 1) % n, ArrowLeft: (activeStep + n - 1) % n,
       ArrowDown: (activeStep + 1) % n, ArrowRight: (activeStep + 1) % n, Home: 0, End: n - 1
