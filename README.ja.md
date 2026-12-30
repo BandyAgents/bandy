@@ -4,12 +4,12 @@
 
 **ローカルで動作。ログイン不要で、ずっと無料。ご利用中の AI サブスクリプションをそのまま使え、手数料もかかりません。**
 
-**[▶ デモを見る（1 分 46 秒・日本語字幕）](https://bandyagents.github.io/bandy/demo/ja.html)**<br>
-[公式サイト](https://bandyagents.github.io/bandy/?lang=ja-JP) · [ベータ版をダウンロード](#利用を始めるには) · [質問](https://github.com/BandyAgents/bandy/discussions) · [不具合報告](https://github.com/BandyAgents/bandy/issues/new/choose)
+**[▶ デモを見る（1 分 46 秒・日本語字幕）](https://www.bandyagents.com/demo/ja.html)**<br>
+[公式サイト](https://www.bandyagents.com/?lang=ja-JP) · [ベータ版をダウンロード](#利用を始めるには) · [質問](https://github.com/BandyAgents/bandy/discussions) · [不具合報告](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 Bandy は、Codex、Claude Code、Antigravity など 20 種類以上の AI コーディングツールを、プロジェクトごとのチャットで使えるデスクトップアプリです。レビューと修正を分担させたり、同じタスクを別々に依頼して仕上がりを比べたりできます。
 
-[対応する 20 種類以上のツールを見る](https://bandyagents.github.io/bandy/?lang=ja-JP#agents)
+[対応する 20 種類以上のツールを見る](https://www.bandyagents.com/?lang=ja-JP#agents)
 
 <br>
 
@@ -77,7 +77,7 @@ Codex にステータスページの改修計画を依頼したら、決済プ�
 | macOS 13 以降 · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | Developer ID 署名・Apple 公証済み。マウントと Gatekeeper 検証のみ。Intel Mac での動作は未確認 |
 | Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | 展開して内部の x64 PE バイナリと NSIS 更新フックを検証。Windows 実機での起動は未確認 |
 
-インストール前に、ファイルの SHA-256 を [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) の同名ファイルの値と照合してください。[確認手順](https://bandyagents.github.io/bandy/?lang=ja-JP#checksums) · [v0.2.0-beta.1 リリースノート](./release-notes/v0.2.0-beta.1.md)
+インストール前に、ファイルの SHA-256 を [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) の同名ファイルの値と照合してください。[確認手順](https://www.bandyagents.com/?lang=ja-JP#checksums) · [v0.2.0-beta.1 リリースノート](./release-notes/v0.2.0-beta.1.md)
 
 インストール後、使いたいツールの認証を済ませて、Bandy の「新規プロジェクトグループ」を選びます。ここでは Codex と Antigravity を例にしましたが、普段お使いのツールを組み合わせられます。表示言語は日本語、English、简体中文、繁體中文に対応しています。
 

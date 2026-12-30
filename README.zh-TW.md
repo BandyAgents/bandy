@@ -4,12 +4,12 @@
 
 **完全在本機執行，免登入、永久免費，直接沿用自己的 AI 訂閱，不收任何抽成**
 
-**[▶ 觀看產品示範（1 分 46 秒，繁體中文字幕）](https://bandyagents.github.io/bandy/demo/zh-TW.html)**<br>
-[官網](https://bandyagents.github.io/bandy/?lang=zh-TW) · [下載公測版](#開始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [回報問題](https://github.com/BandyAgents/bandy/issues/new/choose)
+**[▶ 觀看產品示範（1 分 46 秒，繁體中文字幕）](https://www.bandyagents.com/demo/zh-TW.html)**<br>
+[官網](https://www.bandyagents.com/?lang=zh-TW) · [下載公測版](#開始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [回報問題](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 班底 Bandy 讓你在同一個專案群組裡使用 Codex、Claude Code、Antigravity 等 20 多款 AI 程式設計助手。你可以請一位助手寫程式、另一位審查，也能讓它們各寫一版，再挑出最合適的方案。
 
-[查看支援的 20 多款程式設計助手](https://bandyagents.github.io/bandy/?lang=zh-TW#agents)
+[查看支援的 20 多款程式設計助手](https://www.bandyagents.com/?lang=zh-TW#agents)
 
 <br>
 
@@ -77,7 +77,7 @@ Antigravity 發現折扣率只設了上限。Codex 把下限設為 0，並補上
 | macOS 13+ · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | 已完成 Developer ID 簽署與 Apple 公證；已掛載並通過 Gatekeeper 檢查，未在 Intel Mac 上執行 |
 | Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | 已解壓縮檢查內層 x64 PE 載荷與更新鉤子，未在 Windows 上安裝或執行 |
 
-安裝前，請比對檔案的 SHA-256 與 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) 中的同名項目。[查看驗證方式](https://bandyagents.github.io/bandy/?lang=zh-TW#checksums) · [查看 v0.2.0-beta.1 更新說明](./release-notes/v0.2.0-beta.1.md)
+安裝前，請比對檔案的 SHA-256 與 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) 中的同名項目。[查看驗證方式](https://www.bandyagents.com/?lang=zh-TW#checksums) · [查看 v0.2.0-beta.1 更新說明](./release-notes/v0.2.0-beta.1.md)
 
 安裝後，先在常用的程式設計工具中完成授權，再開啟 Bandy，點選「新增專案群組」。上面以 Codex 和 Antigravity 為例，也可以換成你慣用的組合。介面支援簡體中文、繁體中文、English 和日本語。
 

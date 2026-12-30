@@ -4,12 +4,12 @@
 
 **纯本地运行，免登录永久免费，直接复用你自己的 AI 订阅，不收任何抽成**
 
-**[▶ 观看产品演示（1 分 46 秒）](https://bandyagents.github.io/bandy/demo/)**<br>
-[官网](https://bandyagents.github.io/bandy/?lang=zh-CN) · [下载公测版](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
+**[▶ 观看产品演示（1 分 46 秒）](https://www.bandyagents.com/demo/)**<br>
+[官网](https://www.bandyagents.com/?lang=zh-CN) · [下载公测版](#开始使用) · [使用交流](https://github.com/BandyAgents/bandy/discussions) · [反馈问题](https://github.com/BandyAgents/bandy/issues/new/choose)
 
 班底 Bandy 把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。你可以让它们分工审代码，也可以让它们各写一版，再挑出最合适的方案。
 
-[查看支持的 20 多款编程助手](https://bandyagents.github.io/bandy/?lang=zh-CN#agents)
+[查看支持的 20 多款编程助手](https://www.bandyagents.com/?lang=zh-CN#agents)
 
 <br>
 
@@ -77,7 +77,7 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 | macOS 13+ · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | 已完成 Developer ID 签名与 Apple 公证；已挂载并通过 Gatekeeper 校验，未在 Intel Mac 上运行 |
 | Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | 已解包校验内层 x64 PE 载荷与更新钩子，未在 Windows 上安装或运行 |
 
-安装前，请将文件的 SHA-256 与 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) 中的同名条目核对。[查看校验方法](https://bandyagents.github.io/bandy/?lang=zh-CN#checksums) · [查看 v0.2.0-beta.1 完整更新说明](./release-notes/v0.2.0-beta.1.md)
+安装前，请将文件的 SHA-256 与 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) 中的同名条目核对。[查看校验方法](https://www.bandyagents.com/?lang=zh-CN#checksums) · [查看 v0.2.0-beta.1 完整更新说明](./release-notes/v0.2.0-beta.1.md)
 
 **[国内镜像 · 百度网盘下载](https://pan.baidu.com/s/10rpOYdyChNIYgrqoPpHLlA?pwd=br3y)** · 提取码 `br3y` · 需登录百度账号（下载后请核对文件名与对应版本 `SHA256SUMS.txt`）
 
