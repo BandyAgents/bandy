@@ -14,7 +14,7 @@ const BANDY_I18N = {
     "coming": "公测筹备中",
     "released": "公测已发布",
     "testOnly": "仅供测试",
-    "risk": "Mac 两个版本均已签名并通过 Apple 公证。Windows EXE 未签名。Intel Mac 和 Windows 尚未实机验证。若系统拦截，请停止安装。",
+    "risk": "Mac 两个版本均已签名并通过 Apple 公证（Intel 版尚未真机运行）。Windows EXE 未签名，首次运行可能触发 SmartScreen 提示。若系统拦截，请停止安装。",
     "notes": "发布说明",
     "arm": "Apple 芯片",
     "terminal": "macOS 终端",
@@ -27,7 +27,7 @@ const BANDY_I18N = {
     "sub": "把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。",
     "watch": "观看 1 分 46 秒产品演示",
     "progress": "查看发布进度",
-    "support": "macOS 13+（Apple 芯片及 Intel）· Windows x64 · Linux 计划 W9",
+    "support": "macOS 13+（Apple 芯片及 Intel）· Windows x64 · Linux 计划 v1.0",
     "player": "独立播放器",
     "tour": "产品演示",
     "chapters": "演示章节",
@@ -44,7 +44,7 @@ const BANDY_I18N = {
     ],
     "request": "没找到你的工具？申请适配新 CLI",
     "credit": "图标来源与许可",
-    "planning": "W4 至 W9 表示计划推出的顺序，具体功能和时间以发布公告为准。",
+    "planning": "以上路线图表示计划推出的顺序，具体功能和时间以 GitHub Releases 公告为准。",
     "closing": "纯本地运行，免登录永久免费",
     "byos": "直接复用你自己的 AI 订阅，不收任何抽成。",
     "repo": "前往 GitHub",
@@ -117,7 +117,8 @@ const BANDY_I18N = {
       ],
       [
         "和开几个终端相比，能省哪一步？",
-        "不用在几个终端之间来回复制审查意见。比如开启「审修闭环」，让 Antigravity 审查 Codex 写的代码。Codex 改完后，Bandy 会自动请 Antigravity 复审。你也可以让它们各写一版，再决定合并哪一版。"
+        "不用在几个终端之间来回复制审查意见。比如开启「审修闭环」，让 Antigravity 审查 Codex 写的代码，Codex 改完后 Bandy 会自动请 Antigravity 复审；也可以并行赛马各写一版，或发起圆桌/头脑风暴让多位助手先只读讨论再一键转派。",
+        "另外还内置了多源额度总览面板与 429 限流自动降级链，哪个助手额度快见底一目了然，撞限流自动切备用接力。"
       ],
       [
         "AI 改坏了代码，能撤回吗？",
@@ -141,34 +142,34 @@ const BANDY_I18N = {
     "roadmap": "后续计划",
     "plan": [
       [
-        "W4 · 已发布",
-        "圆桌/脑暴与额度总览",
-        "拉多位助手只读讨论收敛方案，统一查看多源剩余额度并在 429 限流时自动切备用。"
+        "v0.2 · 已发布",
+        "圆桌 / 脑暴与额度总览",
+        "邀请多位助手并行只读讨论收敛方案，统一查看多源剩余额度并在 429 限流时自动切备用。"
       ],
       [
-        "W5",
-        "项目共享记忆",
-        "把关键决策存为项目记忆，换助手时自动附上近期进展。"
+        "v0.3 · 即将发布",
+        "多模态发图与审修升级",
+        "支持粘贴与拖拽发图给 20+ 适配器，新增审修高水位防膨胀、PR Review 预取与长回复结论优先展示。"
       ],
       [
-        "W6",
+        "v0.4",
+        "项目共享记忆与后台值守",
+        "把关键决策存为项目共享记忆，换助手时自动附上近期进展，并提供可选的后台值守草案收件箱。"
+      ],
+      [
+        "v0.5",
         "设计预览与消息审批",
         "在预览里点选页面元素，让助手修改。通过飞书、钉钉、Slack 或 Telegram 接收通知、处理审批。"
       ],
       [
-        "W7",
-        "CLI 与 MCP 接入",
-        "从终端或 MCP 客户端检索项目记忆、查看代码差异、交接任务。"
+        "v0.6",
+        "本地 CLI 与 MCP 接入",
+        "从终端或 MCP 客户端反向检索项目记忆、查看代码差异、交接任务。"
       ],
       [
-        "W8",
-        "手机遥控",
-        "扫码连接电脑，在手机上查看实时输出、批准操作或分配任务。"
-      ],
-      [
-        "W9",
-        "跨设备协作与 Linux",
-        "通过 SSH 把任务交给远程开发机，在本机审查改动。提供 Linux 安装包。"
+        "v0.7 ～ v1.0",
+        "手机遥控、跨机协作与 Linux",
+        "扫码端到端加密遥控手机审批，并支持 SSH 远端开发机、跨设备协作与 Linux 安装包。"
       ]
     ]
   },
@@ -186,7 +187,7 @@ const BANDY_I18N = {
     "coming": "公測準備中",
     "released": "公測版已發布",
     "testOnly": "僅供測試",
-    "risk": "兩個 Mac 版本皆已簽署並通過 Apple 公證。Windows EXE 尚未簽署。Intel Mac 和 Windows 尚未以實機驗證。若系統攔截，請停止安裝。",
+    "risk": "兩個 Mac 版本皆已簽署並通過 Apple 公證（Intel 版尚未實機執行）。Windows EXE 尚未簽署，首次執行可能觸發 SmartScreen 提示。若系統攔截，請停止安裝。",
     "notes": "版本說明",
     "arm": "Apple 晶片",
     "terminal": "macOS 終端機",
@@ -199,7 +200,7 @@ const BANDY_I18N = {
     "sub": "把 Codex、Claude Code、Antigravity 等 20 多款 AI 程式設計助手放進同一個專案群組。",
     "watch": "觀看 1 分 46 秒產品示範",
     "progress": "查看發布進度",
-    "support": "macOS 13+（Apple 晶片及 Intel）· Windows x64 · Linux 預計 W9",
+    "support": "macOS 13+（Apple 晶片及 Intel）· Windows x64 · Linux 預計 v1.0",
     "player": "獨立播放器",
     "tour": "產品示範",
     "chapters": "示範章節",
@@ -216,7 +217,7 @@ const BANDY_I18N = {
     ],
     "request": "沒找到你的工具？申請支援新 CLI",
     "credit": "圖示來源與授權",
-    "planning": "W4 至 W9 代表預計推出的順序，實際功能和時程以發布公告為準。",
+    "planning": "以上路線圖代表預計推出的順序，實際功能與時程以 GitHub Releases 公告為準。",
     "closing": "完全在本機執行，免登入、永久免費",
     "byos": "直接沿用自己的 AI 訂閱，不收任何抽成。",
     "repo": "前往 GitHub",
@@ -289,7 +290,8 @@ const BANDY_I18N = {
       ],
       [
         "跟同時開好幾個終端機相比，可以省下哪些步驟？",
-        "不用在終端機之間來回複製審查意見。啟動「審修閉環」後，Antigravity 先審查 Codex 寫的程式碼，等 Codex 改好，Bandy 就會自動請 Antigravity 複審。你也可以讓它們各寫一版，再決定要合併哪一版。"
+        "不用在終端機之間來回複製審查意見。啟動「審修閉環」後，Antigravity 審查 Codex 寫的程式碼，Codex 改好後 Bandy 自動送回複審；也能並行賽馬各寫一版，或發起圓桌/頭腦風暴讓多位助手唯讀討論後一鍵轉派。",
+        "此外內建多源額度總覽面板與 429 限流自動降級鏈，剩餘額度一目了然，觸發限流自動切換備用助手接手。"
       ],
       [
         "AI 把程式改壞了，能還原嗎？",
@@ -313,34 +315,34 @@ const BANDY_I18N = {
     "roadmap": "後續計畫",
     "plan": [
       [
-        "W4 · 已發布",
-        "圓桌/腦暴與額度總覽",
-        "邀請多位助手唯讀討論收斂方案，統一查看多源剩餘額度並在 429 限流時自動切換備用。"
+        "v0.2 · 已發布",
+        "圓桌 / 腦暴與額度總覽",
+        "邀請多位助手並行唯讀討論收斂方案，統一查看多源剩餘額度並在 429 限流時自動切換備用。"
       ],
       [
-        "W5",
-        "專案共享記憶",
-        "將重要決策存為專案記憶，換助手時自動附上近期進度。"
+        "v0.3 · 即將發布",
+        "多模態發圖與審修升級",
+        "支援貼上與拖曳發圖給 20+ 介面卡，新增審修高水位防膨脹、PR Review 預取與長回覆結論優先顯示。"
       ],
       [
-        "W6",
+        "v0.4",
+        "專案共享記憶與背景值守",
+        "將重要決策存為專案記憶，換助手時自動附上近期進度，並提供可選的背景值守草案收件匣。"
+      ],
+      [
+        "v0.5",
         "設計預覽與訊息審批",
         "在預覽畫面點選網頁元素，請助手修改。透過飛書、釘釘、Slack 或 Telegram 接收通知、核准操作。"
       ],
       [
-        "W7",
-        "CLI 與 MCP 整合",
+        "v0.6",
+        "本機 CLI 與 MCP 整合",
         "從終端機或 MCP 用戶端搜尋專案記憶、查看程式碼差異或交接任務。"
       ],
       [
-        "W8",
-        "手機遙控",
-        "掃描 QR Code 連接電腦，在手機上查看即時輸出、核准操作或分派任務。"
-      ],
-      [
-        "W9",
-        "跨裝置協作與 Linux",
-        "透過 SSH 將任務交給遠端開發機，在本機審查變更。提供 Linux 安裝檔。"
+        "v0.7 ～ v1.0",
+        "手機遙控、跨機協作與 Linux",
+        "掃碼端對端加密遙控手機審批，並支援 SSH 遠端開發機、跨裝置協作與 Linux 安裝檔。"
       ]
     ]
   },
@@ -358,7 +360,7 @@ const BANDY_I18N = {
     "coming": "Beta in preparation",
     "released": "Beta available",
     "testOnly": "For testing only",
-    "risk": "Both Mac builds are signed with Developer ID and notarized by Apple. The Windows EXE is unsigned. Intel Mac and Windows builds have yet to be tested on hardware. Stop if your system blocks installation.",
+    "risk": "Both Mac builds are signed with Developer ID and notarized by Apple (Intel Mac build has not been run on Intel hardware yet). The Windows EXE is unsigned and may trigger a SmartScreen warning. Stop if your system blocks installation.",
     "notes": "Release notes",
     "arm": "Apple silicon",
     "terminal": "macOS Terminal",
@@ -371,7 +373,7 @@ const BANDY_I18N = {
     "sub": "Bring 20+ coding agents, including Codex, Claude Code and Antigravity, into one project chat.",
     "watch": "Watch the 1:46 demo",
     "progress": "Beta status",
-    "support": "macOS 13+ (Apple silicon & Intel) · Windows x64 · Linux planned for W9",
+    "support": "macOS 13+ (Apple silicon & Intel) · Windows x64 · Linux planned for v1.0",
     "player": "Open player",
     "tour": "Product tour",
     "chapters": "Demo chapters",
@@ -388,7 +390,7 @@ const BANDY_I18N = {
     ],
     "request": "Request support for another CLI",
     "credit": "Icon credits and licenses",
-    "planning": "W4 through W9 show the planned order. See GitHub Releases for confirmed features and dates.",
+    "planning": "The roadmap shows the planned release order. See GitHub Releases for confirmed features and dates.",
     "closing": "Local. Free forever. No Bandy account.",
     "byos": "Use your existing AI subscriptions. Bandy takes no cut.",
     "repo": "View on GitHub",
@@ -461,7 +463,8 @@ const BANDY_I18N = {
       ],
       [
         "How does Bandy cut down on switching between terminals?",
-        "Bandy passes review comments directly to the agent that wrote the code. In a Review-Fix Loop, Antigravity reviews a patch, Codex fixes it and Bandy sends it back to Antigravity for another look. You can also ask both agents to tackle the same task independently and pick the version to merge."
+        "Bandy passes review comments directly to the agent that wrote the code. In a Review-Fix Loop, Antigravity reviews a patch, Codex fixes it and Bandy sends it back for another look. You can also race agents on the same task, or run a read-only Council / Brainstorm session before handing off implementation.",
+        "Bandy also includes a multi-provider Quota Overview panel and automatic HTTP 429 failover chains so you can spot remaining capacity at a glance and hand off smoothly when rate-limited."
       ],
       [
         "Can I undo changes if an agent breaks my code?",
@@ -485,34 +488,34 @@ const BANDY_I18N = {
     "roadmap": "On the roadmap",
     "plan": [
       [
-        "W4 · Live",
+        "v0.2 · Live",
         "Council, quotas & failover",
         "Run parallel read-only council/brainstorm sessions, track remaining quotas and switch providers automatically on HTTP 429 rate limits."
       ],
       [
-        "W5",
-        "Shared memory",
-        "Save decisions and brief the next agent on recent changes automatically."
+        "v0.3 · Coming soon",
+        "Image attachments & review upgrades",
+        "Paste or drag images across 20+ adapters, with review-loop context watermark guards, PR review prefetching and conclusion-first long replies."
       ],
       [
-        "W6",
-        "Preview and approvals",
+        "v0.4",
+        "Shared memory & watchers",
+        "Save decisions as shared project memory, brief the next agent automatically and collect background watcher drafts."
+      ],
+      [
+        "v0.5",
+        "Preview and IM approvals",
         "Select a page element to request edits. Get alerts and approve tasks in Feishu, DingTalk, Slack or Telegram."
       ],
       [
-        "W7",
-        "CLI and MCP",
+        "v0.6",
+        "Local CLI and MCP",
         "Search project memory, review diffs and hand off tasks from a terminal or MCP client."
       ],
       [
-        "W8",
-        "Mobile access",
-        "Pair your phone by QR code to see live output, approve actions and assign tasks."
-      ],
-      [
-        "W9",
-        "SSH and Linux",
-        "Run tasks on a remote machine over SSH and review changes locally. Install Bandy on Linux."
+        "v0.7 – v1.0",
+        "Mobile remote, SSH & Linux",
+        "Pair your phone over E2EE to approve actions remotely, plus cross-machine SSH workflows and Linux installers."
       ]
     ]
   },
@@ -530,7 +533,7 @@ const BANDY_I18N = {
     "coming": "ベータ版準備中",
     "released": "ベータ版公開中",
     "testOnly": "テスト専用",
-    "risk": "Mac 版はどちらも署名済みで、Apple の公証を受けています。Windows 版の EXE は未署名です。Intel Mac と Windows は実機未検証です。OS がブロックした場合はインストールを中止してください。",
+    "risk": "Mac 版はどちらも署名済みで Apple の公証を受けています（Intel Mac での実機動作は未確認）。Windows 版 EXE は未署名のため、初回実行時に SmartScreen の警告が出る場合があります。OS がブロックした場合はインストールを中止してください。",
     "notes": "リリースノート",
     "arm": "Apple シリコン",
     "terminal": "macOS ターミナル",
@@ -543,7 +546,7 @@ const BANDY_I18N = {
     "sub": "Codex、Claude Code、Antigravity など 20 種類以上の AI を、プロジェクトごとのチャットに集められます。",
     "watch": "デモを見る（1 分 46 秒）",
     "progress": "配布状況",
-    "support": "macOS 13 以降（Apple シリコン・Intel）· Windows x64 · Linux は W9 予定",
+    "support": "macOS 13 以降（Apple シリコン・Intel）· Windows x64 · Linux は v1.0 予定",
     "player": "専用プレーヤー",
     "tour": "製品デモ",
     "chapters": "デモのチャプター",
@@ -560,7 +563,7 @@ const BANDY_I18N = {
     ],
     "request": "ほかの CLI への対応をリクエスト",
     "credit": "アイコンの出典とライセンス",
-    "planning": "W4〜W9 はリリース予定順です。機能と公開時期は GitHub Releases でお知らせします。",
+    "planning": "ロードマップは公開予定順です。確定した機能と公開時期は GitHub Releases でお知らせします。",
     "closing": "ローカルで動作。ログイン不要で、ずっと無料。",
     "byos": "お使いの AI サブスクリプションをそのまま使えます。手数料はかかりません。",
     "repo": "GitHub で見る",
@@ -633,7 +636,8 @@ const BANDY_I18N = {
       ],
       [
         "ターミナルを複数開くのと何が違いますか？",
-        "レビューの指摘を別のターミナルに貼り付ける手間が省けます。「レビュー修正ループ」では、Antigravity が指摘した箇所を Codex が直すと、Bandy が自動で Antigravity に再レビューを依頼します。両方に同じタスクを頼み、採用する案を選ぶこともできます。"
+        "レビューの指摘を別のターミナルに貼り付ける手間が省けます。「レビュー修正ループ」では、Antigravity の指摘を Codex が直すと自動で再レビューに回ります。並列比較のほか、複数の AI による読み取り専用の円卓会議・ブレインストーミングから実装へ引き継ぐこともできます。",
+        "さらに複数の利用枠を一覧できるパネルと 429 レート制限時の自動切替を備え、残り枠を確認しながら途切れず作業を続けられます。"
       ],
       [
         "AI の変更で不具合が出たら元に戻せますか？",
@@ -657,34 +661,34 @@ const BANDY_I18N = {
     "roadmap": "今後の予定",
     "plan": [
       [
-        "W4 · 公開済み",
+        "v0.2 · 公開済み",
         "円卓会議・利用枠と自動切替",
         "複数 AI で読み取り専用の議論を行い、残り利用枠の一覧確認や 429 レート制限時の自動切替に対応。"
       ],
       [
-        "W5",
-        "共有メモリ",
-        "プロジェクトの決定事項を保存し、次の担当に最近の変更点を自動で伝えます。"
+        "v0.3 · まもなく公開",
+        "画像添付とレビュー強化",
+        "20 種類以上のツールへの画像送信に対応。高コンテキスト時の自動圧縮、PR レビュー事前取得、結論優先の長文表示を追加。"
       ],
       [
-        "W6",
-        "プレビューと承認",
+        "v0.4",
+        "共有メモリとバックグラウンド監視",
+        "プロジェクトの決定事項を保存して次の担当に自動共有。任意のバックグラウンド下書き受信箱も追加。"
+      ],
+      [
+        "v0.5",
+        "プレビューと外部 IM 承認",
         "画面上の要素を選んで修正を依頼。飛書、DingTalk、Slack、Telegram で通知を受け取り、承認できます。"
       ],
       [
-        "W7",
-        "CLI と MCP",
+        "v0.6",
+        "ローカル CLI と MCP",
         "ターミナルや MCP クライアントでメモリ検索、差分確認、タスクの引き継ぎができます。"
       ],
       [
-        "W8",
-        "スマホ連携",
-        "QR コードで接続し、外出先で実行状況の確認、操作の承認、タスクの依頼ができます。"
-      ],
-      [
-        "W9",
-        "SSH と Linux 版",
-        "SSH でリモート開発機に作業を依頼し、手元で差分を確認できます。Linux 版も提供予定です。"
+        "v0.7 ～ v1.0",
+        "スマホ連携・SSH と Linux 版",
+        "QR コードによる E2EE リモート承認、SSH 経由の別端末連携、Linux 版インストーラーを提供予定。"
       ]
     ]
   }
