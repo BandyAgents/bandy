@@ -20,7 +20,7 @@ const RELEASE_CONFIG = {
   const $$ = selector => Array.from(document.querySelectorAll(selector));
   const film = $('#video');
   const lightbox = $('#lightbox');
-  const storageKey = 'bandy.language';
+  const languageSelect = $('#lang-select');
   const version = RELEASE_CONFIG.version;
   const released = RELEASE_CONFIG.status === 'released';
   let locale, copy, activeStep = 1;
@@ -50,27 +50,11 @@ const RELEASE_CONFIG = {
     return p;
   }
 
-  function resolveLang(value) {
-    const tag = (value || '').trim().toLowerCase().replaceAll('_', '-');
-    if (/^zh-(?:hant|tw|mo|hk)(?:-|$)/.test(tag)) return 'zh-TW';
-    if (/^zh(?:-|$)/.test(tag)) return 'zh-CN';
-    if (/^ja(?:-|$)/.test(tag)) return 'ja-JP';
-    if (/^en(?:-|$)/.test(tag)) return 'en-US';
-  }
-
-  function preferredLanguage() {
-    let saved;
-    try { saved = localStorage.getItem(storageKey); } catch { /* Storage may be disabled. */ }
-    return resolveLang(new URL(location.href).searchParams.get('lang')) ||
-      resolveLang(saved) || resolveLang(navigator.language) || 'zh-CN';
-  }
-
   function selectLanguage(lang) {
     if (lang !== locale) render(lang);
     const url = new URL(location.href);
     url.searchParams.set('lang', lang);
     try { history.replaceState(null, '', url); } catch { /* Allow local file previews. */ }
-    try { localStorage.setItem(storageKey, lang); } catch { /* Keep the selection in this tab. */ }
   }
 
   function showCommand() {
@@ -203,7 +187,7 @@ const RELEASE_CONFIG = {
     track.kind = 'subtitles';
     track.src = media.captions;
     track.srclang = media.track;
-    track.label = $('[data-lang="' + locale + '"]').textContent;
+    track.label = BandyLanguages.names[locale];
     track.default = true;
     film.replaceChildren(track);
     track.track.mode = 'showing';
@@ -359,11 +343,13 @@ const RELEASE_CONFIG = {
     copy = BANDY_I18N[lang];
     document.documentElement.lang = lang;
     document.title = copy.pageTitle;
+    const canonical = $('link[rel="alternate"][hreflang="' + lang + '"]');
+    if (canonical) $('link[rel="canonical"]').href = canonical.href;
     $('meta[name=description]').content = copy.sub + ' ' + copy.promise;
     $('#guide').href = locale === 'zh-CN' ? repo : repo + '/blob/main/' + copy.media.readme;
     $('#privacy-link').href = './privacy/?lang=' + locale;
     $('#support-link').href = './support/?lang=' + locale;
-    $$('[data-lang]').forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang)));
+    languageSelect.value = lang;
     $$('[data-i18n]').forEach(node => { node.textContent = copy[node.dataset.i18n]; });
     $$('[data-label]').forEach(node => node.setAttribute('aria-label', copy[node.dataset.label]));
     $$('#headline span').forEach((part, i) => { part.textContent = copy.headline[i]; });
@@ -373,8 +359,9 @@ const RELEASE_CONFIG = {
     renderSections();
   }
 
-  $$('[data-lang]').forEach(button => button.addEventListener('click', () => selectLanguage(button.dataset.lang)));
-  render(preferredLanguage());
+  const initialLanguage = BandyLanguages.preferred();
+  BandyLanguages.setup(languageSelect, initialLanguage, selectLanguage);
+  render(initialLanguage);
   document.documentElement.classList.add('ready');
   revealChecksums();
   // Anchor targets below the video become visible once their localized content is mounted.

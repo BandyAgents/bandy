@@ -20,10 +20,22 @@
   <meta name="twitter:site" content="@BandyAgents">
   <meta name="twitter:image" content="https://www.bandyagents.com/media/social.png">
   <link rel="canonical" href="https://www.bandyagents.com/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.bandyagents.com/?lang=zh-CN">
+  <link rel="alternate" hreflang="zh-TW" href="https://www.bandyagents.com/?lang=zh-TW">
+  <link rel="alternate" hreflang="en-US" href="https://www.bandyagents.com/?lang=en-US">
+  <link rel="alternate" hreflang="ja-JP" href="https://www.bandyagents.com/?lang=ja-JP">
+  <link rel="alternate" hreflang="ko-KR" href="https://www.bandyagents.com/?lang=ko-KR">
+  <link rel="alternate" hreflang="de-DE" href="https://www.bandyagents.com/?lang=de-DE">
+  <link rel="alternate" hreflang="es-ES" href="https://www.bandyagents.com/?lang=es-ES">
+  <link rel="alternate" hreflang="fr-FR" href="https://www.bandyagents.com/?lang=fr-FR">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.bandyagents.com/?lang=pt-BR">
+  <link rel="alternate" hreflang="ru-RU" href="https://www.bandyagents.com/?lang=ru-RU">
   <link rel="icon" href="./icon.png">
-  <link rel="stylesheet" href="./styles.css?v=20261230-2">
-  <script src="./i18n.js?v=20261231-3" defer></script>
-  <script src="./app.js?v=20261231-3" defer></script>
+  <link rel="stylesheet" href="./languages.css?v=20261231-10">
+  <script src="./languages.js?v=20261231-10" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=20261231-10">
+  <script src="./i18n.js?v=20261231-10" defer></script>
+  <script src="./app.js?v=20261231-10" defer></script>
 </head>
 <body id="top">
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -41,13 +53,11 @@
         <a href="#faq" data-i18n="questionsNav">问答</a>
         <a href="#roadmap" data-i18n="planNav">路线图</a>
       </nav>
-      <div class="languages enhanced" role="group" data-label="language">
-        <button type="button" lang="zh-CN" data-lang="zh-CN">简体中文</button>
-        <button type="button" lang="zh-TW" data-lang="zh-TW">繁體中文</button>
-        <button type="button" lang="en" data-lang="en-US">English</button>
-        <button type="button" lang="ja" data-lang="ja-JP">日本語</button>
+      <div class="language-picker enhanced">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>
+        <select id="lang-select" aria-label="语言" data-label="language"></select>
       </div>
-      <a class="github" href="https://github.com/BandyAgents/bandy"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+      <a aria-label="GitHub" class="github" href="https://github.com/BandyAgents/bandy"><svg aria-hidden="true"><use href="#github"/></svg><span>GitHub</span></a>
     </div>
   </header>
 
@@ -101,7 +111,7 @@
         <p>导入已有项目，交给多个助手共同审修、并行比较方案、接收行内批注，再由你审批和确认交接。</p>
         <p>100 元订单用了优惠券却要付 110 元？让 Antigravity 只读审查，再由 Codex 修复折扣率下限并补上测试。8 项测试通过后自动复审，最后由你决定是否合并。</p>
         <p><a href="https://github.com/BandyAgents/bandy">查看七个问答与版本路线图</a></p>
-        <nav><a href="https://github.com/BandyAgents/bandy/blob/main/README.zh-TW.md">繁體中文</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.en.md">English</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.ja.md">日本語</a></nav>
+        <nav><a href="https://github.com/BandyAgents/bandy" lang="zh-CN" hreflang="zh-CN">简体中文</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.zh-TW.md" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.en.md" lang="en-US" hreflang="en-US">English</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.ja.md" lang="ja-JP" hreflang="ja-JP">日本語</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.ko.md" lang="ko-KR" hreflang="ko-KR">한국어</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.de.md" lang="de-DE" hreflang="de-DE">Deutsch</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.es.md" lang="es-ES" hreflang="es-ES">Español</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.fr.md" lang="fr-FR" hreflang="fr-FR">Français</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.pt-BR.md" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="https://github.com/BandyAgents/bandy/blob/main/README.ru.md" lang="ru-RU" hreflang="ru-RU">Русский</a></nav>
       </section>
     </noscript>
 
@@ -151,9 +161,9 @@
   <footer class="wrap">
     <div>© 2026 Bandy · <a href="https://x.com/BandyAgents">@BandyAgents</a></div>
     <div class="inline">
-      <a href="https://github.com/BandyAgents/bandy/releases">Releases</a>
-      <a href="https://github.com/BandyAgents/bandy/issues">Issues</a>
-      <a href="https://github.com/BandyAgents/bandy/discussions">Discussions</a>
+      <a href="https://github.com/BandyAgents/bandy/releases" data-i18n="releasesLink">Releases</a>
+      <a href="https://github.com/BandyAgents/bandy/issues" data-i18n="issuesLink">Issues</a>
+      <a href="https://github.com/BandyAgents/bandy/discussions" data-i18n="discussionsLink">Discussions</a>
       <a id="support-link" href="./support/" data-i18n="supportLink">使用与支持</a>
       <a id="privacy-link" href="./privacy/" data-i18n="privacy">安全与隐私</a>
       <a href="https://github.com/BandyAgents/bandy/blob/main/assets/agent-icon-notices.txt" data-i18n="credit">图标来源与许可</a>

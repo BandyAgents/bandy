@@ -1,4 +1,4 @@
-[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · **English** · [日本語](./README.ja.md)
+[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · **English** · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md)
 
 # In the multi-agent era, all you need is Bandy.
 
@@ -79,7 +79,7 @@ The Inbox also collects handoff suggestions. Confirm a read-only handoff to Anti
 
 Before installing, compare the file’s SHA-256 with its entry in [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/SHA256SUMS.txt). [How to verify your download](https://www.bandyagents.com/?lang=en-US#checksums) · [v0.3.0-beta.1 release notes](./release-notes/v0.3.0-beta.1.md)
 
-Once installed, sign in to your preferred coding tools, open Bandy and choose **New Project Group**. Codex and Antigravity are the pair in this example. Pick the agents you use. The app supports English, 简体中文, 繁體中文 and 日本語.
+Once installed, sign in to your preferred coding tools, open Bandy and choose **New Project Group**. Codex and Antigravity are the pair in this example. Pick the agents you use. Choose one of ten interface languages under **Settings → Language** or follow your system language.
 
 <br>
 
@@ -103,7 +103,7 @@ Bandy passes review comments directly to the agent that wrote the code. In a Rev
 
 For tasks with a Git checkpoint, open the rollback preview. It shows which files can be restored and which local edits are protected. Review the list before you confirm.
 
-You can also start with a read-only review or ask for a plan before allowing edits. Tools with interactive approvals default to Balanced. You can also choose Strict Review, Autonomous or Full Auto.
+You can ask for a read-only review or a plan before allowing edits. Tools that support interactive approvals default to **Autonomous**. You can also choose Strict Review, Balanced or Full Auto. Other tools default to Balanced and follow their own approval settings.
 
 ### 5. Where do I find pending approvals across projects?
 
@@ -143,4 +143,4 @@ Bandy is maintained by **BandyAgents** (GitHub: [BandyAgents/bandy](https://gith
 
 ---
 
-[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · [日本語](./README.ja.md)
+[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · **English** · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md)

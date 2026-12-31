@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#100e1a">
+  <title>Bandy · Tour pelo produto</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../languages.css?v=20261231-10">
+  <link rel="stylesheet" href="./player.css?v=20261231-10">
+  <script src="../languages.js?v=20261231-10" defer></script>
+  <script src="./player.js?v=20261231-10" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><a href="../?lang=pt-BR" class="brand"><img src="../icon.png" width="32" height="32" alt="">Bandy</a> <span>Tour pelo produto</span></h1>
+      <div class="language-picker">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>
+        <select id="lang-select" aria-label="Idioma"></select>
+      </div>
+      <noscript><nav><a href="./index.html" lang="zh-CN" hreflang="zh-CN">简体中文</a> · <a href="./zh-TW.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="./en.html" lang="en-US" hreflang="en-US">English</a> · <a href="./ja.html" lang="ja-JP" hreflang="ja-JP">日本語</a> · <a href="./ko.html" lang="ko-KR" hreflang="ko-KR">한국어</a> · <a href="./de.html" lang="de-DE" hreflang="de-DE">Deutsch</a> · <a href="./es.html" lang="es-ES" hreflang="es-ES">Español</a> · <a href="./fr.html" lang="fr-FR" hreflang="fr-FR">Français</a> · <a href="./pt-BR.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="./ru.html" lang="ru-RU" hreflang="ru-RU">Русский</a></nav></noscript>
+    </header>
+    <section aria-label="Tour pelo produto">
+      <video controls playsinline muted preload="metadata" width="1920" height="1080" aria-label="Bandy · Tour pelo produto" src="./bandy-en.mp4">
+        <track kind="subtitles" src="./zh.vtt" srclang="zh-CN" label="简体中文">
+        <track kind="subtitles" src="./zh-TW.vtt" srclang="zh-TW" label="繁體中文">
+        <track kind="subtitles" src="./en.vtt" srclang="en" label="English">
+        <track kind="subtitles" src="./ja.vtt" srclang="ja" label="日本語">
+        <track kind="subtitles" src="./ko.vtt" srclang="ko" label="한국어">
+        <track kind="subtitles" src="./de.vtt" srclang="de" label="Deutsch">
+        <track kind="subtitles" src="./es.vtt" srclang="es" label="Español">
+        <track kind="subtitles" src="./fr.vtt" srclang="fr" label="Français">
+        <track kind="subtitles" src="./pt-BR.vtt" srclang="pt-BR" label="Português (Brasil)" default>
+        <track kind="subtitles" src="./ru.vtt" srclang="ru" label="Русский">
+        <a href="./bandy-en.mp4">Abrir o arquivo de vídeo</a>
+      </video>
+      <div class="chapters" role="group" aria-label="Capítulos da demo" hidden>
+        <button type="button" data-start="9.6"><span>00:10</span>Importar projetos</button>
+        <button type="button" data-start="16.8"><span>00:17</span>Revisar e corrigir</button>
+        <button type="button" data-start="49.2"><span>00:49</span>Comparar em paralelo</button>
+        <button type="button" data-start="61.8"><span>01:02</span>Comentar por linha</button>
+        <button type="button" data-start="76.8"><span>01:17</span>Aprovar e delegar</button>
+      </div>
+    </section>
+    <footer>
+      <a href="https://github.com/BandyAgents/bandy/blob/main/README.pt-BR.md">← Voltar ao GitHub</a>
+      <a href="./bandy-en.mp4">Abrir o arquivo de vídeo <span>↗</span></a>
+    </footer>
+  </main>
+</body>
+</html>

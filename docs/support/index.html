@@ -6,16 +6,22 @@
 <meta name="referrer" content="no-referrer">
 <title>Bandy · 使用与支持</title>
 <link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../information.css">
-<script src="../information.js"></script>
+<link rel="stylesheet" href="../languages.css?v=20261231-10">
+<link rel="stylesheet" href="../information.css?v=20261231-10">
+<script src="../languages.js?v=20261231-10" defer></script>
+<script src="../information.js?v=20261231-10" defer></script>
 </head>
 <body>
 <main>
-<article lang="zh-CN" id="zh-CN">
 <header>
-<a class="brand" href="../?lang=zh-CN" title="返回官网"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
-<nav aria-label="Language"><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN" aria-current="page">简体中文</a><a href="?lang=zh-TW" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="?lang=en-US" hreflang="en-US" lang="en-US">English</a><a href="?lang=ja-JP" hreflang="ja-JP" lang="ja-JP">日本語</a></nav>
+<a class="brand" href="../"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
+<div class="language-picker">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>
+  <select id="lang-select" aria-label="语言"></select>
+</div>
+<noscript><nav><a href="#zh-CN" lang="zh-CN" hreflang="zh-CN">简体中文</a> · <a href="#zh-TW" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="#en-US" lang="en-US" hreflang="en-US">English</a> · <a href="#ja-JP" lang="ja-JP" hreflang="ja-JP">日本語</a> · <a href="#ko-KR" lang="ko-KR" hreflang="ko-KR">한국어</a> · <a href="#de-DE" lang="de-DE" hreflang="de-DE">Deutsch</a> · <a href="#es-ES" lang="es-ES" hreflang="es-ES">Español</a> · <a href="#fr-FR" lang="fr-FR" hreflang="fr-FR">Français</a> · <a href="#pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="#ru-RU" lang="ru-RU" hreflang="ru-RU">Русский</a></nav></noscript>
 </header>
+<article lang="zh-CN" id="zh-CN" data-language="语言">
 <div class="hero">
 <a class="other" href="../privacy/?lang=zh-CN">隐私政策 ↗</a>
 <h1>使用与支持</h1>
@@ -35,11 +41,8 @@
 <a href="../?lang=zh-CN">← 返回官网</a>
 </footer>
 </article>
-<article lang="zh-TW" id="zh-TW">
-<header>
-<a class="brand" href="../?lang=zh-TW" title="回到官網"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
-<nav aria-label="Language"><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="?lang=zh-TW" hreflang="zh-TW" lang="zh-TW" aria-current="page">繁體中文</a><a href="?lang=en-US" hreflang="en-US" lang="en-US">English</a><a href="?lang=ja-JP" hreflang="ja-JP" lang="ja-JP">日本語</a></nav>
-</header>
+
+<article lang="zh-TW" id="zh-TW" data-language="語言">
 <div class="hero">
 <a class="other" href="../privacy/?lang=zh-TW">隱私權政策 ↗</a>
 <h1>使用與支援</h1>
@@ -59,11 +62,8 @@
 <a href="../?lang=zh-TW">← 回到官網</a>
 </footer>
 </article>
-<article lang="en-US" id="en-US">
-<header>
-<a class="brand" href="../?lang=en-US" title="Bandy home"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
-<nav aria-label="Language"><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="?lang=zh-TW" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="?lang=en-US" hreflang="en-US" lang="en-US" aria-current="page">English</a><a href="?lang=ja-JP" hreflang="ja-JP" lang="ja-JP">日本語</a></nav>
-</header>
+
+<article lang="en-US" id="en-US" data-language="Language">
 <div class="hero">
 <a class="other" href="../privacy/?lang=en-US">Privacy Policy ↗</a>
 <h1>Help and Support</h1>
@@ -83,11 +83,8 @@
 <a href="../?lang=en-US">← Bandy home</a>
 </footer>
 </article>
-<article lang="ja-JP" id="ja-JP">
-<header>
-<a class="brand" href="../?lang=ja-JP" title="公式サイトに戻る"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
-<nav aria-label="Language"><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="?lang=zh-TW" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="?lang=en-US" hreflang="en-US" lang="en-US">English</a><a href="?lang=ja-JP" hreflang="ja-JP" lang="ja-JP" aria-current="page">日本語</a></nav>
-</header>
+
+<article lang="ja-JP" id="ja-JP" data-language="言語">
 <div class="hero">
 <a class="other" href="../privacy/?lang=ja-JP">プライバシーポリシー ↗</a>
 <h1>使い方とサポート</h1>
@@ -105,6 +102,132 @@
 <a href="https://github.com/BandyAgents/bandy/discussions">ディスカッションに参加 ↗</a>
 <a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">セキュリティの問題を非公開で報告 ↗</a>
 <a href="../?lang=ja-JP">← 公式サイトに戻る</a>
+</footer>
+</article>
+
+<article lang="ko-KR" id="ko-KR" data-language="언어">
+<div class="hero">
+<a class="other" href="../privacy/?lang=ko-KR">개인정보 처리방침 ↗</a>
+<h1>도움말 및 지원</h1>
+<time datetime="2026-12-24">2026년 12월 24일 업데이트</time>
+<p>첫 프로젝트를 열고 코드 변경 사항을 비교하는 방법을 알아보세요. 도움이 필요하면 BandyAgents에 문의하세요.</p>
+<p>지원 이메일 <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>프로젝트 열기</h2><p>작업 권한이 있는 폴더를 선택하고 사용할 수 있는 코딩 도구를 확인하세요. AI의 도움이 필요하면 설정을 마친 도구를 골라 작업을 보내세요. 제공사에 따라 별도 계정, 인터넷 연결 또는 구독이 필요할 수 있습니다.</p></section>
+<section><h2>스토어 버전에서 도구가 보이지 않을 때</h2><p>Mac App Store의 샌드박스는 폴더와 실행 파일에 대한 접근을 제한합니다. 시스템의 폴더 선택 창에서 프로젝트를 다시 선택하세요. 홈 폴더에 설치한 일부 CLI는 접근이 제한될 수 있습니다. Git 기능에는 정상적으로 작동하는 Xcode 또는 Command Line Tools가 필요합니다. macOS 보안 설정은 켜 두세요.</p></section>
+<section><h2>변경 사항 비교 및 병합</h2><p>커밋이 하나 이상 있는 Git 프로젝트를 여세요. 사용 가능한 도구 두 개에 각각 작업을 맡기고 비교 화면에서 코드 줄에 의견을 남기세요. 문제가 해결될 때까지 검토와 수정을 반복할 수 있습니다. 병합 시점은 직접 결정합니다.</p></section>
+<section><h2>문제 신고</h2><p>앱과 운영체제 버전, 프로세서 종류, 도구 이름, 재현 단계, 예상 결과와 실제 결과를 알려 주세요. 개인을 식별할 수 있는 경로, 계정 정보, 비공개 코드와 비밀 정보는 지워 주세요. 보안 문제는 아래의 비공개 신고 링크를 이용하세요.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">이슈 제보 (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">토론 참여 ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">보안 문제 비공개 제보 ↗</a>
+<a href="../?lang=ko-KR">← Bandy 홈</a>
+</footer>
+</article>
+
+<article lang="de-DE" id="de-DE" data-language="Sprache">
+<div class="hero">
+<a class="other" href="../privacy/?lang=de-DE">Datenschutzerklärung ↗</a>
+<h1>Hilfe und Support</h1>
+<time datetime="2026-12-24">Aktualisiert am 24. Dezember 2026</time>
+<p>Öffne dein erstes Projekt, vergleiche Änderungen oder wende dich bei Fragen an BandyAgents.</p>
+<p>Support per E-Mail <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Ein Projekt öffnen</h2><p>Wähle einen Ordner, in dem du arbeiten darfst, und prüfe die verfügbaren Coding-Tools. Wähle für eine KI-Aufgabe ein eingerichtetes Tool und sende deinen Auftrag. Je nach Anbieter brauchst du ein Konto, eine Internetverbindung oder ein Abo.</p></section>
+<section><h2>In der Store-Version fehlt ein Tool</h2><p>Die Sandbox des Mac App Store schränkt den Zugriff auf Ordner und Programme ein. Wähle den Projektordner erneut im Systemdialog aus. Manche im Benutzerordner installierten CLI-Tools sind möglicherweise nicht erreichbar. Git-Funktionen setzen eine funktionierende Installation von Xcode oder den Command Line Tools voraus. Lass die Sicherheitsfunktionen von macOS aktiviert.</p></section>
+<section><h2>Änderungen vergleichen und zusammenführen</h2><p>Öffne ein Git-Projekt mit mindestens einem Commit. Lass zwei verfügbare Tools getrennt arbeiten. Öffne den Vergleich und kommentiere einzelne Zeilen. Prüfung und Korrektur können sich wiederholen, bis die Probleme behoben sind. Du entscheidest, wann die Änderungen zusammengeführt werden.</p></section>
+<section><h2>Ein Problem melden</h2><p>Nenne App- und Betriebssystemversion, Prozessortyp, Tool, Schritte zum Nachstellen sowie das erwartete und tatsächliche Ergebnis. Entferne persönliche Pfade, Kontodaten, privaten Code und Geheimnisse. Nutze für Sicherheitsprobleme den Link zur vertraulichen Meldung.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Problem melden (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Mitdiskutieren ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Sicherheitsproblem vertraulich melden ↗</a>
+<a href="../?lang=de-DE">← Zur Bandy-Startseite</a>
+</footer>
+</article>
+
+<article lang="es-ES" id="es-ES" data-language="Idioma">
+<div class="hero">
+<a class="other" href="../privacy/?lang=es-ES">Política de privacidad ↗</a>
+<h1>Ayuda y soporte</h1>
+<time datetime="2026-12-24">Actualizado el 24 de diciembre de 2026</time>
+<p>Abre tu primer proyecto, compara cambios o ponte en contacto con BandyAgents para obtener ayuda.</p>
+<p>Correo de soporte <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Abrir un proyecto</h2><p>Elige una carpeta en la que tengas autorización para trabajar y comprueba las herramientas disponibles. Para usar la IA, selecciona una herramienta configurada y envíale una tarea. El proveedor puede exigir una cuenta, conexión a internet o una suscripción.</p></section>
+<section><h2>Falta una herramienta en la edición de la tienda</h2><p>El entorno aislado del Mac App Store limita el acceso a carpetas y ejecutables. Vuelve a elegir la carpeta del proyecto en el selector del sistema. Puede que no se pueda acceder a algunas herramientas de línea de comandos instaladas en tu carpeta personal. Las funciones de Git necesitan una instalación operativa de Xcode o de las Command Line Tools. Mantén activadas las protecciones de macOS.</p></section>
+<section><h2>Comparar e integrar cambios</h2><p>Abre un proyecto de Git con al menos un commit. Pide a dos herramientas disponibles que trabajen por separado. Abre la comparación y comenta líneas concretas. El ciclo de revisión y corrección puede continuar hasta resolver los problemas. Tú decides cuándo integrar los cambios.</p></section>
+<section><h2>Informar de un problema</h2><p>Indica las versiones de la aplicación y del sistema operativo, el tipo de procesador, la herramienta, los pasos para reproducir el problema, el resultado esperado y el obtenido. Elimina rutas que te identifiquen, datos de cuentas, código privado y secretos. Para problemas de seguridad, usa el enlace de comunicación privada.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Informar de un problema (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Participar en el debate ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Informar de un problema de seguridad en privado ↗</a>
+<a href="../?lang=es-ES">← Inicio de Bandy</a>
+</footer>
+</article>
+
+<article lang="fr-FR" id="fr-FR" data-language="Langue">
+<div class="hero">
+<a class="other" href="../privacy/?lang=fr-FR">Politique de confidentialité ↗</a>
+<h1>Aide et assistance</h1>
+<time datetime="2026-12-24">Mise à jour le 24 décembre 2026</time>
+<p>Ouvrez votre premier projet, comparez les modifications ou contactez BandyAgents pour obtenir de l’aide.</p>
+<p>Assistance par e-mail <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Ouvrir un projet</h2><p>Choisissez un dossier dans lequel vous avez le droit de travailler et vérifiez les outils disponibles. Pour solliciter une IA, sélectionnez un outil configuré et envoyez-lui une tâche. Le fournisseur peut exiger un compte, une connexion à Internet ou un abonnement.</p></section>
+<section><h2>Un outil manque dans la version du Mac App Store</h2><p>Le bac à sable du Mac App Store limite l’accès aux dossiers et aux exécutables. Sélectionnez à nouveau le dossier du projet dans la boîte de dialogue du système. Certains outils en ligne de commande installés dans votre dossier personnel peuvent être inaccessibles. Les fonctions Git nécessitent une installation fonctionnelle de Xcode ou des Command Line Tools. Laissez les protections de macOS activées.</p></section>
+<section><h2>Comparer et fusionner les modifications</h2><p>Ouvrez un projet Git comportant au moins un commit. Demandez à deux outils disponibles de travailler séparément, ouvrez la comparaison et commentez les lignes concernées. Les cycles de revue et de correction peuvent se poursuivre jusqu’à la résolution des problèmes. Vous décidez du moment de la fusion.</p></section>
+<section><h2>Signaler un problème</h2><p>Précisez les versions de l’application et du système, le type de processeur, le nom de l’outil, les étapes pour reproduire le problème et les résultats attendus et obtenus. Supprimez les chemins qui vous identifient, les données de compte, le code privé et les secrets. Pour les problèmes de sécurité, utilisez le lien de signalement privé.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Signaler un problème (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Rejoindre la discussion ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Signaler un problème de sécurité en privé ↗</a>
+<a href="../?lang=fr-FR">← Accueil de Bandy</a>
+</footer>
+</article>
+
+<article lang="pt-BR" id="pt-BR" data-language="Idioma">
+<div class="hero">
+<a class="other" href="../privacy/?lang=pt-BR">Política de privacidade ↗</a>
+<h1>Ajuda e suporte</h1>
+<time datetime="2026-12-24">Atualizado em 24 de dezembro de 2026</time>
+<p>Abra seu primeiro projeto, compare alterações ou fale com a equipe BandyAgents se precisar de ajuda.</p>
+<p>E-mail de suporte <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Abrir um projeto</h2><p>Escolha uma pasta em que você tenha autorização para trabalhar e confira as ferramentas de programação disponíveis. Para usar IA, selecione uma ferramenta configurada e envie uma tarefa. O provedor pode exigir conta, conexão com a internet ou assinatura.</p></section>
+<section><h2>Uma ferramenta não aparece na versão da loja</h2><p>O ambiente isolado da Mac App Store restringe o acesso a pastas e executáveis. Selecione novamente a pasta do projeto na janela do sistema. Algumas ferramentas de linha de comando instaladas na sua pasta pessoal podem ficar inacessíveis. Os recursos do Git precisam do Xcode ou das Command Line Tools em funcionamento. Mantenha as proteções do macOS ativadas.</p></section>
+<section><h2>Comparar e mesclar alterações</h2><p>Abra um projeto Git que já tenha pelo menos um commit. Peça a duas ferramentas disponíveis que trabalhem separadamente. Abra a comparação e comente as linhas de interesse. A revisão e a correção podem se repetir até a solução dos problemas. Você decide quando mesclar as alterações.</p></section>
+<section><h2>Relatar um problema</h2><p>Informe as versões do aplicativo e do sistema operacional, o tipo de processador, o nome da ferramenta, os passos para reproduzir o problema e os resultados esperado e obtido. Retire caminhos que identifiquem você, dados de contas, código privado e segredos. Para problemas de segurança, use o link de relato privado.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Relatar um problema (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Participar da discussão ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Relatar um problema de segurança em particular ↗</a>
+<a href="../?lang=pt-BR">← Página inicial do Bandy</a>
+</footer>
+</article>
+
+<article lang="ru-RU" id="ru-RU" data-language="Язык">
+<div class="hero">
+<a class="other" href="../privacy/?lang=ru-RU">Политика конфиденциальности ↗</a>
+<h1>Помощь и поддержка</h1>
+<time datetime="2026-12-24">Обновлено 24 декабря 2026 г.</time>
+<p>Откройте первый проект, сравните изменения или обратитесь за помощью к команде BandyAgents.</p>
+<p>Почта поддержки <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Как открыть проект</h2><p>Выберите папку, в которой вам разрешено работать, и проверьте список доступных инструментов разработки. Чтобы воспользоваться ИИ, выберите настроенный инструмент и отправьте задачу. Провайдер может потребовать учётную запись, доступ к интернету или подписку.</p></section>
+<section><h2>Версия из магазина не видит инструмент</h2><p>Песочница Mac App Store ограничивает доступ к папкам и исполняемым файлам. Ещё раз выберите папку проекта в системном диалоге. Некоторые утилиты командной строки из домашней папки могут оказаться недоступны. Для работы с Git необходима исправная установка Xcode или Command Line Tools. Не отключайте защиту macOS.</p></section>
+<section><h2>Сравнение и слияние изменений</h2><p>Откройте проект Git хотя бы с одним коммитом. Поручите двум доступным инструментам работать независимо, откройте сравнение и оставьте комментарии к нужным строкам. Проверки и исправления могут продолжаться до устранения замечаний. Момент слияния выбираете вы.</p></section>
+<section><h2>Как сообщить о проблеме</h2><p>Укажите версии приложения и операционной системы, тип процессора, название инструмента, шаги для воспроизведения, ожидаемый и фактический результат. Удалите пути с личными данными, сведения об учётных записях, закрытый код и секреты. О проблемах безопасности сообщайте по ссылке для конфиденциальных обращений.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Сообщить о проблеме (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Обсудить на GitHub ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Сообщить о проблеме безопасности конфиденциально ↗</a>
+<a href="../?lang=ru-RU">← Главная страница Bandy</a>
 </footer>
 </article>
 </main>

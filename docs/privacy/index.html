@@ -6,16 +6,22 @@
 <meta name="referrer" content="no-referrer">
 <title>Bandy · 隐私政策</title>
 <link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../information.css">
-<script src="../information.js"></script>
+<link rel="stylesheet" href="../languages.css?v=20261231-10">
+<link rel="stylesheet" href="../information.css?v=20261231-10">
+<script src="../languages.js?v=20261231-10" defer></script>
+<script src="../information.js?v=20261231-10" defer></script>
 </head>
 <body>
 <main>
-<article lang="zh-CN" id="zh-CN">
 <header>
-<a class="brand" href="../?lang=zh-CN" title="返回官网"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
-<nav aria-label="Language"><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN" aria-current="page">简体中文</a><a href="?lang=zh-TW" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="?lang=en-US" hreflang="en-US" lang="en-US">English</a><a href="?lang=ja-JP" hreflang="ja-JP" lang="ja-JP">日本語</a></nav>
+<a class="brand" href="../"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
+<div class="language-picker">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>
+  <select id="lang-select" aria-label="语言"></select>
+</div>
+<noscript><nav><a href="#zh-CN" lang="zh-CN" hreflang="zh-CN">简体中文</a> · <a href="#zh-TW" lang="zh-TW" hreflang="zh-TW">繁體中文</a> · <a href="#en-US" lang="en-US" hreflang="en-US">English</a> · <a href="#ja-JP" lang="ja-JP" hreflang="ja-JP">日本語</a> · <a href="#ko-KR" lang="ko-KR" hreflang="ko-KR">한국어</a> · <a href="#de-DE" lang="de-DE" hreflang="de-DE">Deutsch</a> · <a href="#es-ES" lang="es-ES" hreflang="es-ES">Español</a> · <a href="#fr-FR" lang="fr-FR" hreflang="fr-FR">Français</a> · <a href="#pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="#ru-RU" lang="ru-RU" hreflang="ru-RU">Русский</a></nav></noscript>
 </header>
+<article lang="zh-CN" id="zh-CN" data-language="语言">
 <div class="hero">
 <a class="other" href="../support/?lang=zh-CN">使用与支持 ↗</a>
 <h1>隐私政策</h1>
@@ -37,11 +43,8 @@
 <a href="../?lang=zh-CN">← 返回官网</a>
 </footer>
 </article>
-<article lang="zh-TW" id="zh-TW">
-<header>
-<a class="brand" href="../?lang=zh-TW" title="回到官網"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
-<nav aria-label="Language"><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="?lang=zh-TW" hreflang="zh-TW" lang="zh-TW" aria-current="page">繁體中文</a><a href="?lang=en-US" hreflang="en-US" lang="en-US">English</a><a href="?lang=ja-JP" hreflang="ja-JP" lang="ja-JP">日本語</a></nav>
-</header>
+
+<article lang="zh-TW" id="zh-TW" data-language="語言">
 <div class="hero">
 <a class="other" href="../support/?lang=zh-TW">使用與支援 ↗</a>
 <h1>隱私權政策</h1>
@@ -63,11 +66,8 @@
 <a href="../?lang=zh-TW">← 回到官網</a>
 </footer>
 </article>
-<article lang="en-US" id="en-US">
-<header>
-<a class="brand" href="../?lang=en-US" title="Bandy home"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
-<nav aria-label="Language"><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="?lang=zh-TW" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="?lang=en-US" hreflang="en-US" lang="en-US" aria-current="page">English</a><a href="?lang=ja-JP" hreflang="ja-JP" lang="ja-JP">日本語</a></nav>
-</header>
+
+<article lang="en-US" id="en-US" data-language="Language">
 <div class="hero">
 <a class="other" href="../support/?lang=en-US">Help and Support ↗</a>
 <h1>Privacy Policy</h1>
@@ -89,11 +89,8 @@
 <a href="../?lang=en-US">← Bandy home</a>
 </footer>
 </article>
-<article lang="ja-JP" id="ja-JP">
-<header>
-<a class="brand" href="../?lang=ja-JP" title="公式サイトに戻る"><img src="../icon.png" alt="" width="38" height="38"> Bandy</a>
-<nav aria-label="Language"><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="?lang=zh-TW" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a href="?lang=en-US" hreflang="en-US" lang="en-US">English</a><a href="?lang=ja-JP" hreflang="ja-JP" lang="ja-JP" aria-current="page">日本語</a></nav>
-</header>
+
+<article lang="ja-JP" id="ja-JP" data-language="言語">
 <div class="hero">
 <a class="other" href="../support/?lang=ja-JP">使い方とサポート ↗</a>
 <h1>プライバシーポリシー</h1>
@@ -113,6 +110,144 @@
 <a href="https://github.com/BandyAgents/bandy/discussions">ディスカッションに参加 ↗</a>
 <a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">セキュリティの問題を非公開で報告 ↗</a>
 <a href="../?lang=ja-JP">← 公式サイトに戻る</a>
+</footer>
+</article>
+
+<article lang="ko-KR" id="ko-KR" data-language="언어">
+<div class="hero">
+<a class="other" href="../support/?lang=ko-KR">도움말 및 지원 ↗</a>
+<h1>개인정보 처리방침</h1>
+<time datetime="2026-12-30">2026년 12월 30일 업데이트</time>
+<p>Bandy는 사용자 기기에서 프로젝트와 작업을 관리합니다. AI를 사용할 때 선택한 코딩 도구가 설정된 서비스로 정보를 전송할 수 있습니다.</p>
+<p>개인정보 문의 및 삭제 요청 <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>적용 범위</h2><p>이 방침은 BandyAgents가 배포하는 Bandy 데스크톱 앱에 적용됩니다. Bandy 계정을 만들거나 AI 작업을 시작하지 않아도 로컬 프로젝트를 열 수 있습니다.</p></section>
+<section><h2>기기에 저장되는 정보</h2><p>프로젝트를 다시 열고 작업을 이어 갈 수 있도록 앱은 프로젝트 경로, 작업, 대화, 승인 기록, 환경 설정과 로그를 로컬에 저장합니다. 사용하는 기능에 따라 프로젝트에 .agent-hub 폴더, 첨부 파일, 변경 기록과 Git 작업 트리가 생길 수 있습니다. Mac App Store 버전은 폴더 접근 권한을 앱 컨테이너에 저장합니다.</p></section>
+<section><h2>AI 도구가 받을 수 있는 정보</h2><p>Bandy는 사용할 수 있는 로컬 도구를 확인합니다. 작업을 시작하면 선택한 도구와 설정된 제공사가 지시 사항, 대화, 인계 내용, 코드, 파일, 경로와 명령 출력을 받을 수 있습니다. 여기에는 개인정보가 포함될 수 있습니다. 검토, 인계와 재시도 과정에서 이 내용을 다시 사용할 수 있습니다. 권한이 있는 프로젝트만 공유하고, 도구의 제공사, 모델, 계정 권한과 개인정보 처리방침을 확인하세요.</p></section>
+<section><h2>사용자의 선택</h2><p>Mac App Store 버전은 각 프로젝트에서 도구를 처음 사용하기 전에 권한을 요청합니다. 거부할 수 있습니다. 권한은 앱을 종료할 때까지 해당 프로젝트와 도구에만 적용됩니다. 앱 메뉴의 개인정보 및 AI 접근 항목에서 권한을 취소하고 작업을 중지하며 저장된 폴더 접근 권한을 지우고 종료할 수 있습니다. 직접 다운로드한 버전에서는 작업 공간에서 작업을 중지하고 앱을 종료한 다음 해당 도구에서 계정 접근 권한을 취소하세요.</p></section>
+<section><h2>보관 및 삭제</h2><p>작업을 이어 갈 수 있도록 로컬 기록을 유지합니다. 불필요한 앱 데이터나 프로젝트 기록을 삭제하기 전에 프로젝트를 백업하고 Bandy를 종료하세요. 스토어 버전에서는 개인정보 메뉴를 통해 Finder에서 데이터 위치를 확인할 수 있습니다. 앱을 삭제해도 프로젝트 파일이나 다른 도구의 기록은 남을 수 있습니다. 이미 전송한 데이터의 보관과 삭제에는 각 제공사의 정책이 적용됩니다. 삭제하려면 해당 제공사에 문의하세요.</p></section>
+<section><h2>피드백과 문의</h2><p>내보낸 진단 파일은 로컬에 저장됩니다. 공유하기 전에 민감한 정보를 확인하고 삭제하세요. GitHub 이슈와 토론은 일반적으로 공개됩니다. 비공개 코드, 전체 로그, 비밀 정보나 개인정보를 공개 게시물에 포함하지 마세요. 데이터 처리에 대한 문의나 삭제 요청은 이 페이지의 연락처를 통해 BandyAgents에 전달할 수 있습니다.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">이슈 제보 (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">토론 참여 ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">보안 문제 비공개 제보 ↗</a>
+<a href="../?lang=ko-KR">← Bandy 홈</a>
+</footer>
+</article>
+
+<article lang="de-DE" id="de-DE" data-language="Sprache">
+<div class="hero">
+<a class="other" href="../support/?lang=de-DE">Hilfe und Support ↗</a>
+<h1>Datenschutzerklärung</h1>
+<time datetime="2026-12-30">Aktualisiert am 30. Dezember 2026</time>
+<p>Bandy verwaltet Projekte und Aufgaben auf deinem Gerät. Bei der Nutzung von KI kann dein Coding-Tool Informationen an den eingerichteten Dienst senden.</p>
+<p>Datenschutzfragen und Löschanfragen <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Geltungsbereich</h2><p>Diese Erklärung gilt für die von BandyAgents veröffentlichte Desktop-App Bandy. Du kannst lokale Projekte öffnen, ohne ein Bandy-Konto einzurichten oder eine KI-Aufgabe zu starten.</p></section>
+<section><h2>Was auf deinem Gerät bleibt</h2><p>Damit du Projekte erneut öffnen und weiterarbeiten kannst, speichert die App Projektpfade, Aufgaben, Unterhaltungen, Freigabeverlauf, Einstellungen und Protokolle lokal. Je nach Funktion können im Projekt auch ein Ordner namens .agent-hub, Anhänge, Änderungsprotokolle und Git-Worktrees liegen. Die Version aus dem Mac App Store speichert Ordnerfreigaben im App-Container.</p></section>
+<section><h2>Welche Informationen KI-Tools erhalten können</h2><p>Bandy prüft, welche Tools lokal verfügbar sind. Beim Start einer Aufgabe können das ausgewählte Tool und der konfigurierte Anbieter Anweisungen, Unterhaltungen, Übergaben, Code, Dateien, Pfade und Befehlsausgaben erhalten. Diese können personenbezogene Daten enthalten. Bei Reviews, Übergaben und erneuten Versuchen können dieselben Inhalte wiederverwendet werden. Teile nur Projekte, für die du berechtigt bist. Prüfe Anbieter, Modell, Kontoberechtigungen und Datenschutzbestimmungen des Tools.</p></section>
+<section><h2>Deine Wahlmöglichkeiten</h2><p>Die Version aus dem Mac App Store fragt vor der ersten Verwendung eines Tools in einem Projekt nach deiner Erlaubnis. Du kannst ablehnen. Die Freigabe gilt für dieses Projekt und dieses Tool, bis du die App beendest. Im App-Menü unter Datenschutz und KI-Zugriff kannst du Berechtigungen widerrufen, Aufgaben stoppen, gespeicherte Ordnerfreigaben löschen und die App beenden. Bei der direkt heruntergeladenen Version stoppst du Aufgaben im Arbeitsbereich, beendest die App und widerrufst den Kontozugriff im jeweiligen Tool.</p></section>
+<section><h2>Aufbewahrung und Löschung</h2><p>Lokale Einträge bleiben erhalten, damit du später weiterarbeiten kannst. Sichere deine Projekte und beende Bandy, bevor du nicht mehr benötigte App-Daten oder Projekteinträge entfernst. In der Store-Version kannst du den Speicherort über das Datenschutzmenü im Finder öffnen. Projektdateien und Aufzeichnungen anderer Tools können nach der Deinstallation erhalten bleiben. Für bereits übermittelte Daten gelten die Regeln des jeweiligen Anbieters zur Aufbewahrung und Löschung. Wende dich für eine Löschung an den Anbieter.</p></section>
+<section><h2>Rückmeldungen und Kontakt</h2><p>Exportierte Diagnosedateien werden lokal gespeichert. Prüfe sie vor der Weitergabe und entferne vertrauliche Inhalte. GitHub-Issues und Diskussionen sind in der Regel öffentlich. Veröffentliche dort keinen privaten Code, keine vollständigen Protokolle, Geheimnisse oder persönlichen Angaben. Wende dich über die Kontaktmöglichkeiten auf dieser Seite an BandyAgents, wenn du Fragen zur Datenverarbeitung hast oder eine Löschung beantragen möchtest.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Problem melden (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Mitdiskutieren ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Sicherheitsproblem vertraulich melden ↗</a>
+<a href="../?lang=de-DE">← Zur Bandy-Startseite</a>
+</footer>
+</article>
+
+<article lang="es-ES" id="es-ES" data-language="Idioma">
+<div class="hero">
+<a class="other" href="../support/?lang=es-ES">Ayuda y soporte ↗</a>
+<h1>Política de privacidad</h1>
+<time datetime="2026-12-30">Actualizada el 30 de diciembre de 2026</time>
+<p>Bandy gestiona los proyectos y las tareas en tu equipo. Cuando utilizas la IA, la herramienta de programación puede enviar información al servicio que tiene configurado.</p>
+<p>Consultas de privacidad y solicitudes de eliminación <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Ámbito de aplicación</h2><p>Esta política se aplica a la aplicación de escritorio Bandy publicada por BandyAgents. Puedes abrir proyectos locales sin crear una cuenta de Bandy ni iniciar una tarea de IA.</p></section>
+<section><h2>Qué se guarda en tu equipo</h2><p>Para que puedas volver a abrir los proyectos y retomar el trabajo, la aplicación guarda localmente las rutas de los proyectos, tareas, conversaciones, historial de aprobaciones, preferencias y registros. Según las funciones que uses, los proyectos también pueden contener una carpeta .agent-hub, adjuntos, registros de cambios y árboles de trabajo de Git. La edición del Mac App Store guarda los permisos de acceso a carpetas en el contenedor de la aplicación.</p></section>
+<section><h2>Qué pueden recibir las herramientas de IA</h2><p>Bandy comprueba qué herramientas están disponibles localmente. Cuando inicias una tarea, la herramienta que eliges y el proveedor configurado pueden recibir instrucciones, conversaciones, traspasos de tareas, código, archivos, rutas y resultados de comandos. El contenido puede incluir datos personales y reutilizarse en revisiones, traspasos y reintentos. Comparte solo los proyectos para los que tengas autorización. Comprueba el proveedor, el modelo, los permisos de la cuenta y las condiciones de privacidad de la herramienta.</p></section>
+<section><h2>Tus opciones</h2><p>La edición del Mac App Store pide permiso antes de usar cada herramienta por primera vez en un proyecto. Puedes denegarlo. El permiso se limita a ese proyecto y esa herramienta hasta que cierres la aplicación. En el menú de privacidad y acceso a la IA puedes revocar el permiso, detener las tareas, borrar los permisos de carpeta guardados y salir. En la edición de descarga directa, detén las tareas en el espacio de trabajo, cierra la aplicación y revoca el acceso a tu cuenta en la herramienta correspondiente.</p></section>
+<section><h2>Conservación y eliminación</h2><p>Los registros locales se conservan para que puedas retomar el trabajo. Haz una copia de seguridad de los proyectos y cierra Bandy antes de eliminar datos de la aplicación o registros de los proyectos que ya no necesites. En la edición de la tienda, el menú de privacidad permite ver la ubicación de los datos en Finder. Los archivos del proyecto y los registros de otras herramientas pueden permanecer tras la desinstalación. Cada proveedor establece sus propias reglas de conservación y eliminación. Dirígete a él para solicitar que elimine datos ya enviados.</p></section>
+<section><h2>Comentarios y contacto</h2><p>Los diagnósticos exportados se guardan localmente. Revísalos y elimina los datos sensibles antes de compartirlos. Las incidencias y los debates de GitHub suelen ser públicos. No publiques código privado, registros completos, secretos ni datos personales. Puedes ponerte en contacto con BandyAgents a través de esta página para consultar el tratamiento de datos o solicitar su eliminación.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Informar de un problema (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Participar en el debate ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Informar de un problema de seguridad en privado ↗</a>
+<a href="../?lang=es-ES">← Inicio de Bandy</a>
+</footer>
+</article>
+
+<article lang="fr-FR" id="fr-FR" data-language="Langue">
+<div class="hero">
+<a class="other" href="../support/?lang=fr-FR">Aide et assistance ↗</a>
+<h1>Politique de confidentialité</h1>
+<time datetime="2026-12-30">Mise à jour le 30 décembre 2026</time>
+<p>Bandy gère vos projets et vos tâches sur votre appareil. Lorsque vous utilisez une IA, votre outil de programmation peut transmettre des informations au service configuré.</p>
+<p>Questions de confidentialité et demandes de suppression <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Champ d’application</h2><p>Cette politique concerne l’application de bureau Bandy publiée par BandyAgents. Vous pouvez ouvrir des projets locaux sans créer de compte Bandy ni lancer de tâche d’IA.</p></section>
+<section><h2>Données conservées sur votre appareil</h2><p>Pour rouvrir vos projets et reprendre votre travail, l’application enregistre localement les chemins des projets, les tâches, les conversations, l’historique des validations, les préférences et les journaux. Selon les fonctions utilisées, vos projets peuvent aussi contenir un dossier .agent-hub, des pièces jointes, un historique des modifications et des arbres de travail Git. La version du Mac App Store enregistre les autorisations d’accès aux dossiers dans le conteneur de l’application.</p></section>
+<section><h2>Données que les outils d’IA peuvent recevoir</h2><p>Bandy vérifie les outils disponibles localement. Au lancement d’une tâche, l’outil choisi et le fournisseur configuré peuvent recevoir des instructions, des conversations, des éléments de passation, du code, des fichiers, des chemins et des sorties de commandes. Ces contenus peuvent comporter des données personnelles et être réutilisés lors de revues, de passages de relais ou de nouvelles tentatives. Ne partagez que les projets pour lesquels vous avez une autorisation. Vérifiez le fournisseur, le modèle, les permissions du compte et les règles de confidentialité de l’outil.</p></section>
+<section><h2>Vos choix</h2><p>La version du Mac App Store vous demande votre accord avant la première utilisation d’un outil dans un projet. Vous pouvez refuser. L’autorisation vaut uniquement pour ce projet et cet outil jusqu’à la fermeture de l’application. Dans le menu de confidentialité et d’accès à l’IA, vous pouvez révoquer l’autorisation, arrêter les tâches, effacer les autorisations de dossier enregistrées et quitter l’application. Avec la version téléchargée directement, arrêtez les tâches dans l’espace de travail, quittez l’application et révoquez l’accès au compte dans l’outil concerné.</p></section>
+<section><h2>Conservation et suppression</h2><p>Les enregistrements locaux permettent de reprendre le travail. Sauvegardez vos projets et quittez Bandy avant d’effacer les données de l’application ou les enregistrements de projet devenus inutiles. Dans la version du Mac App Store, le menu de confidentialité permet d’afficher l’emplacement des données dans le Finder. Les fichiers de projet et les données d’autres outils peuvent subsister après la désinstallation. Chaque fournisseur fixe ses règles de conservation et de suppression. Adressez-vous à lui pour demander la suppression de données déjà transmises.</p></section>
+<section><h2>Retours et contact</h2><p>Les diagnostics exportés sont enregistrés localement. Relisez-les et retirez les informations sensibles avant de les partager. Les signalements et les discussions sur GitHub sont généralement publics. N’y publiez ni code privé, ni journaux complets, ni secrets, ni renseignements personnels. Utilisez les coordonnées de cette page pour interroger BandyAgents sur le traitement de vos données ou en demander la suppression.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Signaler un problème (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Rejoindre la discussion ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Signaler un problème de sécurité en privé ↗</a>
+<a href="../?lang=fr-FR">← Accueil de Bandy</a>
+</footer>
+</article>
+
+<article lang="pt-BR" id="pt-BR" data-language="Idioma">
+<div class="hero">
+<a class="other" href="../support/?lang=pt-BR">Ajuda e suporte ↗</a>
+<h1>Política de privacidade</h1>
+<time datetime="2026-12-30">Atualizada em 30 de dezembro de 2026</time>
+<p>O Bandy gerencia projetos e tarefas no seu dispositivo. Quando você usa IA, a ferramenta de programação pode enviar informações ao serviço configurado.</p>
+<p>Dúvidas sobre privacidade e pedidos de exclusão <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Abrangência</h2><p>Esta política se aplica ao aplicativo Bandy para computador, publicado pela equipe BandyAgents. Você pode abrir projetos locais sem criar uma conta do Bandy nem iniciar uma tarefa de IA.</p></section>
+<section><h2>O que fica no seu dispositivo</h2><p>Para reabrir projetos e retomar o trabalho, o aplicativo salva localmente caminhos de projetos, tarefas, conversas, histórico de aprovações, preferências e registros. Dependendo dos recursos usados, os projetos também podem conter uma pasta .agent-hub, anexos, histórico de alterações e árvores de trabalho do Git. A versão da Mac App Store guarda as permissões de acesso a pastas no contêiner do aplicativo.</p></section>
+<section><h2>O que as ferramentas de IA podem receber</h2><p>O Bandy verifica quais ferramentas estão disponíveis localmente. Quando você inicia uma tarefa, a ferramenta escolhida e o provedor configurado podem receber instruções, conversas, repasses de tarefas, código, arquivos, caminhos e saídas de comandos. Esses conteúdos podem incluir dados pessoais e ser reutilizados em revisões, repasses e novas tentativas. Compartilhe apenas projetos para os quais tenha autorização. Confira o provedor, o modelo, as permissões da conta e os termos de privacidade da ferramenta.</p></section>
+<section><h2>Suas opções</h2><p>A versão da Mac App Store pede permissão antes do primeiro uso de cada ferramenta em um projeto. Você pode recusar. A permissão vale apenas para esse projeto e essa ferramenta até o encerramento do aplicativo. No menu de privacidade e acesso à IA, você pode revogar a permissão, interromper tarefas, limpar as autorizações de pastas salvas e sair. Na versão baixada diretamente, interrompa as tarefas no espaço de trabalho, encerre o aplicativo e revogue o acesso à conta na ferramenta correspondente.</p></section>
+<section><h2>Retenção e exclusão</h2><p>Os registros locais ficam disponíveis para você retomar o trabalho. Faça backup dos projetos e feche o Bandy antes de remover dados do aplicativo ou registros dos projetos que não sejam mais necessários. Na versão da loja, o menu de privacidade permite ver a localização dos dados no Finder. A desinstalação pode deixar arquivos de projetos e registros de outras ferramentas no dispositivo. Cada provedor define suas regras de retenção e exclusão. Entre em contato com ele para solicitar a exclusão dos dados já enviados.</p></section>
+<section><h2>Comentários e contato</h2><p>Os diagnósticos exportados ficam salvos localmente. Revise-os e retire informações sensíveis antes de compartilhar. Os relatos e as discussões no GitHub geralmente são públicos. Não publique código privado, registros completos, segredos ou dados pessoais. Use os contatos desta página para falar com a equipe BandyAgents sobre o tratamento de dados ou solicitar uma exclusão.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Relatar um problema (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Participar da discussão ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Relatar um problema de segurança em particular ↗</a>
+<a href="../?lang=pt-BR">← Página inicial do Bandy</a>
+</footer>
+</article>
+
+<article lang="ru-RU" id="ru-RU" data-language="Язык">
+<div class="hero">
+<a class="other" href="../support/?lang=ru-RU">Помощь и поддержка ↗</a>
+<h1>Политика конфиденциальности</h1>
+<time datetime="2026-12-30">Обновлено 30 декабря 2026 г.</time>
+<p>Bandy управляет проектами и задачами на вашем устройстве. При использовании ИИ ваш инструмент разработки может передавать сведения в настроенный сервис.</p>
+<p>Вопросы о конфиденциальности и запросы на удаление <a href="mailto:bandyagents@gmail.com">bandyagents@gmail.com</a></p>
+</div>
+<section><h2>Область действия</h2><p>Политика распространяется на настольное приложение Bandy, выпущенное командой BandyAgents. Открывать локальные проекты можно без учётной записи Bandy и без запуска задач ИИ.</p></section>
+<section><h2>Что остаётся на устройстве</h2><p>Чтобы вы могли снова открыть проект и продолжить работу, приложение хранит локально пути к проектам, задачи, переписку, историю согласований, настройки и журналы. В зависимости от используемых функций в проектах также могут находиться папка .agent-hub, вложения, история изменений и рабочие деревья Git. Версия из Mac App Store хранит разрешения на доступ к папкам в контейнере приложения.</p></section>
+<section><h2>Что могут получить инструменты ИИ</h2><p>Bandy проверяет доступность локальных инструментов. При запуске задачи выбранный инструмент и настроенный провайдер могут получить инструкции, переписку, сведения о передаче задач, код, файлы, пути и вывод команд. Среди них могут быть персональные данные. При проверках, передаче задач и повторных попытках эти сведения могут использоваться снова. Делитесь проектами только при наличии разрешения. Проверьте провайдера, модель, права учётной записи и условия конфиденциальности инструмента.</p></section>
+<section><h2>Ваш выбор</h2><p>Версия из Mac App Store запрашивает разрешение перед первым использованием каждого инструмента в проекте. Вы можете отказаться. Разрешение действует только для этого проекта и инструмента до выхода из приложения. В меню конфиденциальности и доступа к ИИ можно отозвать разрешение, остановить задачи, удалить сохранённые разрешения на доступ к папкам и выйти. В версии, загруженной с сайта, остановите задачи в рабочей области, закройте приложение и отзовите доступ к учётной записи в соответствующем инструменте.</p></section>
+<section><h2>Хранение и удаление</h2><p>Локальные записи сохраняются, чтобы вы могли продолжить работу. Перед удалением ненужных данных приложения или записей проекта сделайте резервную копию проектов и закройте Bandy. В версии из магазина меню конфиденциальности позволяет открыть расположение данных в Finder. После удаления приложения файлы проектов и записи других инструментов могут остаться. У каждого провайдера свои правила хранения и удаления данных. Чтобы удалить ранее переданные данные, обратитесь к провайдеру.</p></section>
+<section><h2>Обратная связь и контакты</h2><p>Экспортированные диагностические файлы сохраняются локально. Перед отправкой проверьте их и удалите конфиденциальные сведения. Обсуждения и сообщения о проблемах на GitHub обычно общедоступны. Не публикуйте закрытый код, полные журналы, секреты и персональные данные. По вопросам обработки данных и для запроса на удаление свяжитесь с BandyAgents по контактам на этой странице.</p></section>
+
+<footer>
+<a href="https://github.com/BandyAgents/bandy/issues/new/choose">Сообщить о проблеме (GitHub) ↗</a>
+<a href="https://github.com/BandyAgents/bandy/discussions">Обсудить на GitHub ↗</a>
+<a href="https://github.com/BandyAgents/bandy/blob/main/SECURITY.md">Сообщить о проблеме безопасности конфиденциально ↗</a>
+<a href="../?lang=ru-RU">← Главная страница Bandy</a>
 </footer>
 </article>
 </main>

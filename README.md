@@ -1,4 +1,4 @@
-**简体中文** · [繁體中文](./README.zh-TW.md) · [English](./README.en.md) · [日本語](./README.ja.md)
+**简体中文** · [繁體中文](./README.zh-TW.md) · [English](./README.en.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md)
 
 # 多 Agent 时代，一个 Bandy 就够了
 
@@ -81,7 +81,7 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 **[国内镜像 · 百度网盘下载 v0.3.0-beta.1](https://pan.baidu.com/s/1VknLuKzG1jlQgVEp8S0jCg?pwd=pcf6)** · 提取码 `pcf6` · 下载需登录百度账号。网盘提供两款 Mac DMG、Windows x64 EXE 和对应的 `SHA256SUMS.txt`。
 
-安装后，先在常用的编程工具里完成授权，再打开 Bandy，点击「新建项目群」。上面用 Codex 和 Antigravity 举例，你也可以换成自己的组合。界面支持简体中文、繁體中文、English 和日本語。
+安装后，先在常用的编程工具里完成授权，再打开 Bandy，点击「新建项目群」。上面用 Codex 和 Antigravity 举例，你也可以换成自己的组合。可在 **设置 → 语言** 里选择 10 种界面语言，也可以跟随系统。
 
 <br>
 
@@ -105,7 +105,7 @@ Bandy 把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进�
 
 有 Git 检查点的任务可以回滚。先打开回滚预览，逐个文件查看哪些能恢复、哪些本地改动会受保护，再决定是否回滚。
 
-也可以事先限制助手的操作，只让它审查代码或先提交计划。支持交互审批的工具提供严格审阅、平衡模式、高自治和全自动四档，默认采用平衡模式。
+也可以先要求只读审查或提交计划。支持逐步审批的工具默认使用**高自治**，还可以选择严格审阅、平衡模式或全自动。其他工具默认使用平衡模式，由工具自身的设置决定审批。
 
 ### 5. 多项目的审批在哪里看？
 
@@ -145,4 +145,4 @@ Bandy（班底）由 **BandyAgents** 维护（GitHub：[BandyAgents/bandy](https
 
 ---
 
-[繁體中文](./README.zh-TW.md) · [English](./README.en.md) · [日本語](./README.ja.md)
+**简体中文** · [繁體中文](./README.zh-TW.md) · [English](./README.en.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md)

@@ -1,0 +1,139 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.100
+Noch Bote für deine KI-Agenten?
+
+00:00:02.700 --> 00:00:07.500
+Bandy unterstützt über 20 Coding-Agenten.
+
+00:00:07.800 --> 00:00:09.500
+Heute im Chat
+Codex und Antigravity
+
+00:00:09.800 --> 00:00:11.867
+Projektimport
+
+00:00:12.033 --> 00:00:16.800
+Bandy findet drei Projekte im Chatverlauf.
+Ein Klick legt für jedes eine Gruppe an.
+
+00:00:17.000 --> 00:00:19.033
+Review und Korrektur
+
+00:00:19.200 --> 00:00:22.900
+Warum kostet die Bestellung mit Gutschein
+110 ¥ statt 100 ¥?
+
+00:00:22.900 --> 00:00:26.400
+Ich starte ein Review mit Korrektur
+für den Patch von Codex.
+
+00:00:26.400 --> 00:00:29.300
+Antigravity prüft den Code.
+Codex korrigiert ihn.
+
+00:00:29.300 --> 00:00:31.400
+Beide teilen sich einen
+isolierten Git-Worktree.
+
+00:00:31.400 --> 00:00:33.900
+Der Rabatt hat eine Obergrenze,
+aber keine Untergrenze.
+
+00:00:33.900 --> 00:00:35.900
+Kein Test erkennt den Preisanstieg.
+
+00:00:35.900 --> 00:00:39.400
+Codex ergänzt einen Regressionstest
+und setzt das Minimum auf 0 %.
+
+00:00:39.400 --> 00:00:42.300
+Alle acht Tests bestehen.
+Antigravity prüft die Korrektur erneut.
+
+00:00:42.300 --> 00:00:44.800
+Antigravity stimmt zu.
+Ich prüfe den letzten Diff.
+
+00:00:44.800 --> 00:00:46.400
+Ich merge den Patch in main.
+
+00:00:46.400 --> 00:00:49.200
+Der Preis bleibt bei 100 ¥.
+
+00:00:49.400 --> 00:00:51.033
+Parallelvergleich
+
+00:00:51.200 --> 00:00:55.000
+Was, wenn beide Agenten gleichzeitig
+dieselbe Aufgabe lösen?
+
+00:00:55.000 --> 00:00:57.467
+Jeder hat seinen eigenen Git-Worktree.
+
+00:00:57.467 --> 00:00:59.067
+Beide bestehen ihre Tests.
+
+00:00:59.067 --> 00:01:01.800
+Derselbe Warenkorb.
+Warum kostet einer 110 ¥?
+
+00:01:02.000 --> 00:01:03.833
+Zeilenkommentare
+
+00:01:04.000 --> 00:01:06.733
+Ich gebe Codex zwei Hinweise
+direkt an einer Codezeile.
+
+00:01:06.733 --> 00:01:08.933
+Bandy übermittelt die Zeilennummer.
+
+00:01:08.933 --> 00:01:11.267
+10 Sekunden Timeout
+und ein Ablauftest.
+
+00:01:11.267 --> 00:01:14.500
+Ich übernehme die Korrektur von Codex
+und räume die Worktrees auf.
+
+00:01:14.500 --> 00:01:16.800
+Laut Vorschau bleiben meine Notizen.
+
+00:01:17.000 --> 00:01:18.600
+Freigaben und Übergaben
+
+00:01:18.767 --> 00:01:22.100
+Codex soll Verbesserungen
+für die Statusseite planen.
+
+00:01:22.100 --> 00:01:25.667
+Zurück im Checkout-Projekt
+bleibt die Freigabe auf „Ausgewogen“.
+
+00:01:25.667 --> 00:01:28.633
+Mit ⌘I springe ich zum Plan,
+der auf Freigabe wartet.
+
+00:01:28.633 --> 00:01:31.433
+Codex schlägt im Posteingang
+eine Übergabe vor.
+
+00:01:31.433 --> 00:01:34.067
+Ich erlaube Antigravity ein Review
+mit reinem Lesezugriff.
+
+00:01:34.067 --> 00:01:37.200
+Negative Rabatte erhöhen den Preis nicht.
+Der Ablauftest besteht.
+
+00:01:37.500 --> 00:01:40.200
+Lokal auf deinem Gerät.
+Ohne Anmeldung. Dauerhaft kostenlos.
+
+00:01:40.200 --> 00:01:43.200
+Nutze dein vorhandenes KI-Abo.
+Bandy nimmt keine Provision.
+
+00:01:43.500 --> 00:01:45.600
+Viele KI-Agenten.
+Ein Bandy genügt.

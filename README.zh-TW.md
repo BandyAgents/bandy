@@ -1,4 +1,4 @@
-[简体中文](./README.md) · **繁體中文** · [English](./README.en.md) · [日本語](./README.ja.md)
+[简体中文](./README.md) · **繁體中文** · [English](./README.en.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md)
 
 # 多 Agent 時代，一個 Bandy 就夠了
 
@@ -79,7 +79,7 @@ Antigravity 發現折扣率只設了上限。Codex 把下限設為 0，並補上
 
 安裝前，請比對檔案的 SHA-256 與 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/SHA256SUMS.txt) 中的同名項目。[查看驗證方式](https://www.bandyagents.com/?lang=zh-TW#checksums) · [查看 v0.3.0-beta.1 更新說明](./release-notes/v0.3.0-beta.1.md)
 
-安裝後，先在常用的程式設計工具中完成授權，再開啟 Bandy，點選「新增專案群組」。上面以 Codex 和 Antigravity 為例，也可以換成你慣用的組合。介面支援簡體中文、繁體中文、English 和日本語。
+安裝後，先在常用的程式設計工具中完成授權，再開啟 Bandy，點選「新增專案群組」。上面以 Codex 和 Antigravity 為例，也可以換成你慣用的組合。可在 **設定 → 語言** 選擇 10 種介面語言，也可以跟隨系統。
 
 <br>
 
@@ -103,7 +103,7 @@ Bandy 是一款桌面應用程式，讓多位 AI 助手在同一個專案群組�
 
 有 Git 檢查點的任務可以還原。先開啟還原預覽，逐一確認哪些檔案能還原、哪些本機修改會受到保護，再決定是否執行。
 
-你也可以事先限制助手的權限，只讓它審查程式碼，或要求先提出方案。支援互動式審批的工具提供「嚴格審閱」、「平衡模式」、「高自治」和「全自動」四種設定，預設為「平衡模式」。
+你也可以先要求唯讀審查或提出計畫。支援逐步核准的工具預設使用**高自治**，也可以選擇嚴格審閱、平衡模式或全自動。其他工具預設使用平衡模式，由工具本身的設定決定核准方式。
 
 ### 5. 在哪裡查看多個專案的核准請求？
 
@@ -143,4 +143,4 @@ Bandy（班底）由 **BandyAgents** 維護（GitHub：[BandyAgents/bandy](https
 
 ---
 
-[简体中文](./README.md) · [English](./README.en.md) · [日本語](./README.ja.md)
+[简体中文](./README.md) · **繁體中文** · [English](./README.en.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md)

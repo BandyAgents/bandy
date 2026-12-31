@@ -1,4 +1,4 @@
-[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · [English](./README.en.md) · **日本語**
+[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · [English](./README.en.md) · **日本語** · [한국어](./README.ko.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md)
 
 # マルチエージェント時代は、Bandy ひとつで。
 
@@ -79,7 +79,7 @@ Codex にステータスページの改修計画を依頼したら、決済プ�
 
 インストール前に、ファイルの SHA-256 を [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/SHA256SUMS.txt) の同名ファイルの値と照合してください。[確認手順](https://www.bandyagents.com/?lang=ja-JP#checksums) · [v0.3.0-beta.1 リリースノート](./release-notes/v0.3.0-beta.1.md)
 
-インストール後、使いたいツールの認証を済ませて、Bandy の「新規プロジェクトグループ」を選びます。ここでは Codex と Antigravity を例にしましたが、普段お使いのツールを組み合わせられます。表示言語は日本語、English、简体中文、繁體中文に対応しています。
+インストール後、使いたいツールの認証を済ませて、Bandy の「新規プロジェクトグループ」を選びます。ここでは Codex と Antigravity を例にしましたが、普段お使いのツールを組み合わせられます。**設定 → 言語** で 10 言語から選択できます。システムの言語に合わせることもできます。
 
 <br>
 
@@ -103,7 +103,7 @@ Bandy は端末上で動作します。クラウドモデルの利用にはイ�
 
 Git のチェックポイントがあるタスクでは、ロールバックのプレビューで、復元できるファイルと保護されるローカルの変更を確認してから、元に戻すかどうかを決められます。
 
-編集を許可する前に、読み取り専用でレビューを依頼したり、まず計画を出してもらったりできます。対話形式の承認に対応するツールでは「厳格レビュー」「バランス」「高自律」「全自動」の 4 段階から選べます。初期設定は「バランス」です。
+編集を許可する前に、読み取り専用でのレビューや作業計画を依頼できます。操作ごとの承認に対応するツールでは、初期設定は**高自律**です。厳格レビュー、バランス、全自動にも切り替えられます。その他のツールではバランスが適用され、各ツールの承認設定に従います。
 
 ### 5. 承認待ちの依頼をまとめて確認できますか？
 
@@ -143,4 +143,4 @@ Bandy は **BandyAgents** が開発・保守しています（GitHub: [BandyAgen
 
 ---
 
-[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · [English](./README.en.md)
+[简体中文](./README.md) · [繁體中文](./README.zh-TW.md) · [English](./README.en.md) · **日本語** · [한국어](./README.ko.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.pt-BR.md) · [Русский](./README.ru.md)

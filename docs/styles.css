@@ -28,6 +28,7 @@
 :lang(zh-TW) { --locale: "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC" }
 :lang(ja) { --locale: "Hiragino Sans", "Yu Gothic UI", "Noto Sans CJK JP" }
 :lang(en) { --locale: Arial }
+:lang(ko) { --locale: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif }
 * { box-sizing: border-box }
 [hidden], html:not(.ready) .enhanced, .symbols { display: none !important }
 body, h1, h2, h3, p, dl, dd, ol { margin: 0 }
@@ -56,7 +57,7 @@ h3 { font-size: 1.16rem }
   background: rgb(11 10 17 / 90%); backdrop-filter: blur(22px);
   border-bottom: 1px solid var(--border);
 }
-.bar-inner, .brand, .sections, .languages, .github, .release, .ctas, .btn, .inline, .frame, .frame a, .dots, .end, footer {
+.bar-inner, .brand, .sections, .github, .release, .ctas, .btn, .inline, .frame, .frame a, .dots, .end, footer {
   display: flex; align-items: center;
 }
 .bar-inner { min-height: var(--bar-height); gap: clamp(16px, 2.5vw, 40px); white-space: nowrap }
@@ -65,13 +66,7 @@ h3 { font-size: 1.16rem }
 .sections { gap: clamp(16px, 2.25vw, 34px); margin-inline: auto; font-size: .92rem; font-weight: 500 }
 .sections a { padding-block: 8px; color: var(--text-secondary) }
 .sections a:hover, .frame a:hover { color: var(--accent) }
-.languages { padding: 3px; border-radius: 30px; border: 1px solid var(--border); background: #ffffff04; gap: 2px; margin-left: auto }
-.languages button {
-  padding: 6px 10px; color: var(--text-secondary); font: 500 .8rem/1.55 var(--ui),var(--locale,sans-serif),sans-serif;
-  border-radius: 24px;
-}
-.languages button:hover { background: #ffffff0d }
-.languages [aria-pressed=true] { background: var(--surface-active); box-shadow: inset 0 0 0 1px #bc94ff29; color: #ecdcff; font-weight: 600 }
+.bar .language-picker { margin-left: auto }
 .github { gap: 8px; font-size: .94rem; font-weight: 600; color: var(--text) }
 .github svg { width: 21px; height: 21px }
 .github:hover { color: var(--accent) }
@@ -94,13 +89,13 @@ h3 { font-size: 1.16rem }
 .release { display: inline-flex; flex-wrap: wrap; gap: 6px 9px; font-size: .8rem; color: #dfceff; font-weight: 550 }
 #version { font-size: .79rem }
 .status-note { color: var(--text-secondary); padding-left: 12px; margin-left: 3px; border-left: 1px solid #ffffff3a; font-weight: 450 }
-.status-note:lang(ja), .status-note:lang(en) { display: none }
+.status-note:not(:lang(zh)) { display: none }
 .dot { height: 7px; width: 7px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 0 5px #bc94ff14, 0 0 15px var(--accent-glow); margin: 0 4px }
 .live .dot { background: var(--success) }
 h1 { margin: 23px 0 26px; font-size: clamp(2.35rem, 3.7vw, 3.5rem); letter-spacing: -.05em; line-height: 1.2 }
 h1 span { display: block }
 h1 span:last-child { color: var(--accent); background: linear-gradient(98deg, #e7d7ff, #b38aff 73%); background-clip: text; -webkit-text-fill-color: transparent }
-h1:lang(en) { font-size: clamp(2rem, 3.42vw, 3.24rem); line-height: 1.1 }
+h1:not(:lang(zh), :lang(ja)) { font-size: clamp(2rem, 3.42vw, 3.24rem); line-height: 1.1 }
 h1:lang(ja) { font-size: clamp(1.9rem, 2.68vw, 2.56rem); line-height: 1.3; line-break: strict }
 .lede, .promise { font-size: clamp(1rem, 1.22vw, 1.13rem); line-height: 1.75 }
 .promise { color: var(--text); margin-top: 10px; text-wrap: balance }
@@ -149,7 +144,7 @@ h1:lang(ja) { font-size: clamp(1.9rem, 2.68vw, 2.56rem); line-height: 1.3; line-
   box-shadow: 0 25px 75px #03010d80, 0 0 90px #8b5cf61f, 0 0 0 6px #bc94ff08;
 }
 .frame { position: relative; height: 46px; padding: 0 17px; gap: 16px; font-size: .8rem; color: var(--text-secondary) }
-.frame a { margin-left: auto; gap: 4px; color: var(--text-secondary) }
+.frame a { min-width: 0; line-height: 1.22; justify-content: end; text-align: right; margin-left: auto; gap: 4px; color: var(--text-secondary) }
 .dots { gap: 6px }
 .dots i { width: 9px; height: 9px; background: #ff827a; border-radius: 50% }
 .dots i:nth-child(2) { background: #f2c063 }
@@ -172,22 +167,39 @@ html.ready #cover-play:not([hidden]) + .film-name { display: none }
 #cover-play:focus-visible #demo-cover { outline: 3px solid var(--accent); outline-offset: -3px }
 .chapters { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); padding: 0 10px 9px; gap: 2px }
 .chapters button {
+  min-width: 0; hyphens: auto; overflow-wrap: anywhere;
   text-align: left; display: flex; flex-direction: column; align-items: start; gap: 5px; padding: 13px 10px 10px;
   font-size: .87rem; line-height: 1.35; color: var(--text-secondary); font-weight: 550;
   border-top: 2px solid transparent; border-radius: 0 0 9px 9px;
 }
-.chapters button:lang(en), .chapters button:lang(ja) { font-size: .8rem; text-wrap: balance }
+.chapters button:not(:lang(zh)) { font-size: .8rem; text-wrap: balance }
 .time, .num { color: var(--accent); font-size: .81rem; font-weight: 570 }
 .chapters button:hover, .chapters button[aria-current] {
   border-top-color: var(--accent); background: linear-gradient(#37244f, transparent); color: white;
 }
 .chapters button[aria-current] .time { color: #e9d7ff }
 
+/* Keep longer translations legible in the desktop grid. */
+#steps button span, h1, h2, h3, .film-name, .frame a, #questions summary { overflow-wrap: anywhere; hyphens: auto }
+#steps button span:not(.num), .inline a { min-width: 0; overflow-wrap: anywhere }
+#steps button, .end a { max-width: 100% }
+#steps button .badge { flex-shrink: 0 }
+#steps button:not(:lang(zh), :lang(ja)) { font-size: .95rem; gap: 10px }
+.end .btn { white-space: normal; text-align: center }
+.film-name { line-height: 1.24 }
+@media (max-width: 1100px) {
+  .bar .sections { display: none }
+}
+@media (max-width: 520px) {
+  .frame .dots { display: none }
+  .bar .language-picker select { min-width: 0 }
+}
+
 /* Workflow tabs, documentation and footer */
 .section { padding-block: clamp(58px, 6.3vw, 96px); border-top: 1px solid var(--border) }
 .section h2 { margin-bottom: clamp(25px, 3vw, 40px) }
 .flows { display: grid; gap: clamp(20px, 3vw, 50px); grid-template-columns: 28% 1fr; align-items: start }
-#steps { display: grid; gap: 7px }
+#steps { min-width: 0; display: grid; gap: 7px }
 #steps button {
   display: flex; align-items: center; text-align: left; gap: 16px; line-height: 1.35;
   color: var(--text-secondary); font-size: 1.04rem; font-weight: 560;
@@ -266,7 +278,6 @@ footer p { width: 100%; font-size: .82rem }
   .hero { gap: 32px; grid-template-columns: minmax(0, 41fr) minmax(0, 59fr) }
   .chapters button { padding-inline: 6px }
   .btn { padding-inline: 14px; font-size: .89rem }
-  .languages button { padding-inline: 8px }
   .sections { gap: 18px }
   #steps button { gap: 11px; padding-inline: 12px }
 }
@@ -286,7 +297,7 @@ footer p { width: 100%; font-size: .82rem }
   .pitch { text-align: center }
   .pitch .ctas { justify-content: center; margin-top: 24px }
   .pitch p { max-width: 620px; margin-inline: auto; text-wrap: balance }
-  h1, h1:lang(en) { font-size: clamp(2.6rem, 6.4vw, 3.35rem); margin: 16px 0 20px }
+  h1, h1:not(:lang(zh), :lang(ja)) { font-size: clamp(2.6rem, 6.4vw, 3.35rem); margin: 16px 0 20px }
   h1:lang(ja) { font-size: clamp(2rem, 4.7vw, 2.9rem) }
   .frame { height: 42px }
   .chapters button { padding-inline: 9px }
@@ -301,14 +312,12 @@ footer p { width: 100%; font-size: .82rem }
   .end { align-items: start; flex-direction: column }
 }
 @media (max-width: 720px) {
-  :root { --bar-height: 102px }
+  :root { --bar-height: 66px }
   .status-note { display: none }
-  .bar-inner { display: grid; grid-template-columns: 1fr auto; gap: 8px; padding-block: 10px }
+  .bar-inner { gap: 12px; padding-block: 10px }
   .brand { font-size: 1.14rem }
   .brand img { width: 30px; height: 30px }
-  .github { grid-area: 1 / 2 }
-  .languages { grid-column: 1 / -1; width: 100% }
-  .languages button { flex: 1; padding-inline: 2px; min-height: 32px }
+  .github { justify-content: center; min-height: 40px; min-width: 32px }
   .hero { padding-block: 42px 55px; gap: 30px }
   .stage { border-radius: 14px }
   .frame { font-size: .76rem; height: 39px; padding-inline: 12px; gap: 10px }
@@ -327,11 +336,13 @@ footer p { width: 100%; font-size: .82rem }
   #checksums { text-align: left }
 }
 @media (max-width: 520px) {
+  .github span { display: none }
+  .bar .language-picker { min-width: 0; flex-shrink: 1 }
   .wrap { width: calc(100% - 36px) }
   .ecosystem h2 { max-width: 12em; font-size: 1.6rem }
   .intro { background: radial-gradient(ellipse 110% 56% at 50% 30%, var(--bg-halo), transparent) }
   h1 { font-size: clamp(1.95rem, 9vw, 2.65rem); line-height: 1.24 }
-  h1:lang(en) { font-size: clamp(1.6rem, 7.8vw, 2.36rem) }
+  h1:not(:lang(zh), :lang(ja)) { font-size: clamp(1.6rem, 7.8vw, 2.36rem) }
   h1:lang(ja) { font-size: clamp(1.34rem, 6.15vw, 2rem) }
   .lede, .promise { font-size: .96rem; line-height: 1.65 }
   .ctas { gap: 10px }
@@ -339,7 +350,7 @@ footer p { width: 100%; font-size: .82rem }
   .platforms { margin-top: 14px; font-size: .76rem }
   .frame { gap: 7px; padding-inline: 10px; font-size: .7rem }
   .chapters { display: flex; flex-direction: column; gap: 1px; padding: 6px 11px }
-  .chapters button, .chapters button:lang(en), .chapters button:lang(ja) {
+  .chapters button, .chapters button:not(:lang(zh)) {
     min-height: 44px; align-items: center; flex-direction: row; gap: 16px; font-size: .89rem; border-radius: 6px;
     padding: 10px; border-top: none; border-left: 2px solid transparent;
   }
@@ -361,8 +372,11 @@ footer p { width: 100%; font-size: .82rem }
 }
 @media (max-width: 389px) {
   .dots { display: none }
+  .bar-inner { gap: 6px }
+  .brand { font-size: 1.02rem; gap: 6px }
+  .bar .language-picker svg { display: none }
+  .bar .language-picker select { padding-left: 10px }
   .pitch .btn { width: 100% }
-  .languages button { font-size: .74rem }
 }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto }
