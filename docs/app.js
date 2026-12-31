@@ -346,7 +346,8 @@ const RELEASE_CONFIG = {
     const canonical = $('link[rel="alternate"][hreflang="' + lang + '"]');
     if (canonical) $('link[rel="canonical"]').href = canonical.href;
     $('meta[name=description]').content = copy.sub + ' ' + copy.promise;
-    $('#guide').href = locale === 'zh-CN' ? repo : repo + '/blob/main/' + copy.media.readme;
+    const guide = locale === 'zh-CN' ? repo : repo + '/blob/main/' + copy.media.readme;
+    $('#guide').href = $('.github').href = guide;
     $('#privacy-link').href = './privacy/?lang=' + locale;
     $('#support-link').href = './support/?lang=' + locale;
     languageSelect.value = lang;
