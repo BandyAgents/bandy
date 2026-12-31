@@ -69,17 +69,17 @@ Antigravity 发现折扣率只设了上限。Codex 把下限设为 0，补上回
 
 ## 开始使用
 
-**[v0.2.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.2.0-beta.1) · 公测版（Wave 4），仅供测试。** 本版新增**圆桌会议 & 头脑风暴（`/council`、`/brainstorm`）**、**左侧「额度总览」面板与 429 自动降级**、**桌面待办系统提醒**及**输入框上方审修进度常驻条**。Apple 芯片版和 Intel 版均已使用 Developer ID 签名并通过 Apple 公证。Windows EXE 未签名，可能触发 SmartScreen 提示。请在独立环境中测试。若系统拦截、校验值不符或来源存疑，请停止安装。
+**[v0.3.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.3.0-beta.1) · 公测版（Wave 5），仅供测试。** 把报错截图或设计稿贴进项目群，发给支持读图的助手。每条消息最多 5 张，发送前可以预览，发送后可以点开大图。本版还改进了长回复和审修闭环，界面支持 10 种语言。Apple 芯片版和 Intel 版均已使用 Developer ID 签名并通过 Apple 公证。Windows EXE 未签名，可能触发 SmartScreen 提示。请在独立环境中测试。若系统拦截、校验值不符或来源存疑，请停止安装。
 
 | 平台 | 下载安装包 | 验证范围 |
 | --- | --- | --- |
-| macOS 13+ · Apple 芯片 | [Bandy-0.2.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-arm64.dmg) | 已完成 Developer ID 签名与 Apple 公证；本机通过 Wave 4 启动、原生额度模块及 ASAR/Fuses 校验 |
-| macOS 13+ · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | 已完成 Developer ID 签名与 Apple 公证；已挂载并通过 Gatekeeper 校验，未在 Intel Mac 上运行 |
-| Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | 已解包校验内层 x64 PE 载荷与更新钩子，未在 Windows 上安装或运行 |
+| macOS 13+ · Apple 芯片 | [Bandy-0.3.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-0.3.0-beta.1-mac-arm64.dmg) | 已签名并通过 Apple 公证。已在 Apple 芯片 Mac 实测启动、版本号、Wave 5 和本地图片消息 |
+| macOS 13+ · Intel | [Bandy-0.3.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-0.3.0-beta.1-mac-x64.dmg) | 已签名并通过 Apple 公证。已核验架构、载荷、公证票据和 Gatekeeper，未在 Intel Mac 上运行 |
+| Windows · x64 | [Bandy-Setup-0.3.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-Setup-0.3.0-beta.1-x64.exe) | 未签名。已解包核对 x64 程序和原生模块，未在 Windows 上安装或运行 |
 
-安装前，请将文件的 SHA-256 与 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) 中的同名条目核对。[查看校验方法](https://www.bandyagents.com/?lang=zh-CN#checksums) · [查看 v0.2.0-beta.1 完整更新说明](./release-notes/v0.2.0-beta.1.md)
+安装前，请将文件的 SHA-256 与 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/SHA256SUMS.txt) 中的同名条目核对。[查看校验方法](https://www.bandyagents.com/?lang=zh-CN#checksums) · [查看 v0.3.0-beta.1 完整更新说明](./release-notes/v0.3.0-beta.1.md)
 
-**[国内镜像 · 百度网盘下载](https://pan.baidu.com/s/10rpOYdyChNIYgrqoPpHLlA?pwd=br3y)** · 提取码 `br3y` · 需登录百度账号（下载后请核对文件名与对应版本 `SHA256SUMS.txt`）
+**[国内镜像 · 百度网盘下载 v0.3.0-beta.1](https://pan.baidu.com/s/1VknLuKzG1jlQgVEp8S0jCg?pwd=pcf6)** · 提取码 `pcf6` · 下载需登录百度账号。网盘提供两款 Mac DMG、Windows x64 EXE 和对应的 `SHA256SUMS.txt`。
 
 安装后，先在常用的编程工具里完成授权，再打开 Bandy，点击「新建项目群」。上面用 Codex 和 Antigravity 举例，你也可以换成自己的组合。界面支持简体中文、繁體中文、English 和日本語。
 
@@ -117,7 +117,7 @@ Bandy 无需注册或登录，永久免费，不收抽成。你可以继续用�
 
 ### 7. 代码和密钥会离开电脑吗？
 
-使用云端模型时，AI 工具可能会把提示词和相关代码发送给服务商。用 API 密钥接入时，工具会用它向你配置的服务验证身份。
+使用云端模型时，AI 工具可能会把提示词、所附图片和相关代码发送给服务商。用 API 密钥接入时，工具会用它向你配置的服务验证身份。
 
 Bandy 在本机管理项目和任务，聊天记录与任务结果保存在本机的 SQLite 数据库中。项目相关文件保存在 `.agent-hub/` 目录下。
 
@@ -128,13 +128,14 @@ Bandy 在本机管理项目和任务，聊天记录与任务结果保存在本�
 | 阶段 | 计划功能 | 使用场景 |
 | :---: | --- | --- |
 | W4 *(已发布 · v0.2)* | **圆桌/脑暴与额度总览** | 拉多位助手只读讨论收敛方案，统一查看多源剩余额度并在 429 限流时自动切备用。 |
-| W5 | **项目共享记忆** | 把关键决策存为项目记忆，换助手时自动附上近期进展。 |
-| W6 | **设计预览与消息审批** | 在预览里点选页面元素，让助手修改。通过飞书、钉钉、Slack 或 Telegram 接收通知、处理审批。 |
-| W7 | **CLI 与 MCP 接入** | 从终端或 MCP 客户端检索项目记忆、查看代码差异、交接任务。 |
-| W8 | **手机遥控** | 扫码连接电脑，在手机上查看实时输出、批准操作或分配任务。 |
-| W9 | **跨设备协作与 Linux** | 通过 SSH 把任务交给远程开发机，在本机审查改动。提供 Linux 安装包。 |
+| W5 *(已发布 · v0.3)* | **图片消息与审修闭环** | 粘贴、拖入或选择图片，每条消息最多 5 张。支持读图的助手可以对照原图审查和修改，长回复也更易读。 |
+| W6 | **项目共享记忆与后台值守** | 把关键决策存为项目共享记忆，换助手时自动附上近期进展，并提供可选的后台值守草案收件箱。 |
+| W7 | **设计预览与消息审批** | 在预览里点选页面元素，让助手修改。通过飞书、钉钉、Slack 或 Telegram 接收通知、处理审批。 |
+| W8 | **CLI 与 MCP 接入** | 从终端或 MCP 客户端检索项目记忆、查看代码差异、交接任务。 |
+| W9 | **手机遥控** | 扫码连接电脑，在手机上查看实时输出、批准操作或分配任务。 |
+| W10 | **跨设备协作与 Linux** | 通过 SSH 把任务交给远程开发机，在本机审查改动。提供 Linux 安装包。 |
 
-W4 至 W9 表示计划发布顺序，具体功能和时间以[发布公告](https://github.com/BandyAgents/bandy/releases)为准。
+W4 和 W5 已发布。后续功能和时间以[发布公告](https://github.com/BandyAgents/bandy/releases)为准。
 
 <br>
 

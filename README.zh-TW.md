@@ -69,15 +69,15 @@ Antigravity 發現折扣率只設了上限。Codex 把下限設為 0，並補上
 
 ## 開始使用
 
-**[v0.2.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.2.0-beta.1) · 公測版（Wave 4），僅供測試。** 本版新增**圓桌會議與腦力激盪（`/council`、`/brainstorm`）**、**左側「額度總覽」面板與 429 自動切換備用**、**桌面待辦系統通知**及**輸入框上方審修進度常駐列**。Apple 晶片版和 Intel 版皆已使用 Developer ID 簽署並通過 Apple 公證。Windows EXE 尚未簽署，可能觸發 SmartScreen 警告。請在獨立環境中測試。若系統攔截、雜湊值不符或來源不明，請停止安裝。
+**[v0.3.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.3.0-beta.1) · 公測版（Wave 5），僅供測試。** 將錯誤畫面的截圖或設計稿貼到專案群組，傳給支援讀圖的助手。每則訊息最多 5 張，傳送前可以預覽，傳送後可以點開大圖。這一版也改善了長篇回覆和審修流程，介面支援 10 種語言。Apple 晶片版和 Intel 版皆已使用 Developer ID 簽署並通過 Apple 公證。Windows EXE 尚未簽署，可能觸發 SmartScreen 警告。請在獨立環境中測試。若系統攔截、雜湊值不符或來源不明，請停止安裝。
 
 | 平台 | 下載安裝檔 | 驗證範圍 |
 | --- | --- | --- |
-| macOS 13+ · Apple 晶片 | [Bandy-0.2.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-arm64.dmg) | 已完成 Developer ID 簽署與 Apple 公證；本機通過 Wave 4 啟動、原生額度模組及 ASAR/Fuses 驗證 |
-| macOS 13+ · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | 已完成 Developer ID 簽署與 Apple 公證；已掛載並通過 Gatekeeper 檢查，未在 Intel Mac 上執行 |
-| Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | 已解壓縮檢查內層 x64 PE 載荷與更新鉤子，未在 Windows 上安裝或執行 |
+| macOS 13+ · Apple 晶片 | [Bandy-0.3.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-0.3.0-beta.1-mac-arm64.dmg) | 已簽署並通過 Apple 公證。已在 Apple 晶片 Mac 上實測啟動、版本、Wave 5 和本機圖片訊息 |
+| macOS 13+ · Intel | [Bandy-0.3.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-0.3.0-beta.1-mac-x64.dmg) | 已簽署並通過 Apple 公證。已驗證架構、套件內容、公證票證和 Gatekeeper，未在 Intel Mac 上執行 |
+| Windows · x64 | [Bandy-Setup-0.3.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-Setup-0.3.0-beta.1-x64.exe) | 尚未簽署。已解壓縮檢查 x64 程式和原生模組，未在 Windows 上安裝或執行 |
 
-安裝前，請比對檔案的 SHA-256 與 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) 中的同名項目。[查看驗證方式](https://www.bandyagents.com/?lang=zh-TW#checksums) · [查看 v0.2.0-beta.1 更新說明](./release-notes/v0.2.0-beta.1.md)
+安裝前，請比對檔案的 SHA-256 與 [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/SHA256SUMS.txt) 中的同名項目。[查看驗證方式](https://www.bandyagents.com/?lang=zh-TW#checksums) · [查看 v0.3.0-beta.1 更新說明](./release-notes/v0.3.0-beta.1.md)
 
 安裝後，先在常用的程式設計工具中完成授權，再開啟 Bandy，點選「新增專案群組」。上面以 Codex 和 Antigravity 為例，也可以換成你慣用的組合。介面支援簡體中文、繁體中文、English 和日本語。
 
@@ -115,7 +115,7 @@ Bandy 免註冊、免登入，永久免費，也不收抽成。你可以沿用�
 
 ### 7. 程式碼和金鑰會離開我的電腦嗎？
 
-使用雲端模型時，AI 工具可能會將提示詞和相關程式碼傳送給服務供應商。如果透過 API 金鑰連線，工具會使用金鑰向你指定的服務驗證身分。
+使用雲端模型時，AI 工具可能會將提示詞、附加的圖片和相關程式碼傳送給服務供應商。如果透過 API 金鑰連線，工具會使用金鑰向你指定的服務驗證身分。
 
 Bandy 在本機管理專案和任務，將對話紀錄與任務結果儲存在本機的 SQLite 資料庫中。專案相關檔案則存放在 `.agent-hub/` 目錄下。
 
@@ -126,13 +126,14 @@ Bandy 在本機管理專案和任務，將對話紀錄與任務結果儲存在�
 | 階段 | 預計推出的功能 | 使用情境 |
 | :---: | --- | --- |
 | W4 *(已發布 · v0.2)* | **圓桌/腦暴與額度總覽** | 邀請多位助手唯讀討論收斂方案，統一查看多源剩餘額度並在 429 限流時自動切換備用。 |
-| W5 | **專案共享記憶** | 將重要決策存為專案記憶，換助手時自動附上近期進度。 |
-| W6 | **設計預覽與訊息審批** | 在預覽畫面點選網頁元素，請助手修改。透過飛書、釘釘、Slack 或 Telegram 接收通知、核准操作。 |
-| W7 | **CLI 與 MCP 整合** | 從終端機或 MCP 用戶端搜尋專案記憶、查看程式碼差異或交接任務。 |
-| W8 | **手機遙控** | 掃描 QR Code 連接電腦，在手機上查看即時輸出、核准操作或分派任務。 |
-| W9 | **跨裝置協作與 Linux** | 透過 SSH 將任務交給遠端開發機，在本機審查變更。提供 Linux 安裝檔。 |
+| W5 *(已發布 · v0.3)* | **圖片訊息與程式碼審查** | 貼上、拖曳或選取圖片，每則訊息最多 5 張。支援讀圖的助手可以對照原圖審查與修改，長篇回覆也更容易閱讀。 |
+| W6 | **專案共享記憶與背景值守** | 將重要決策存為專案記憶，換助手時自動附上近期進度，並提供可選的背景值守草案收件匣。 |
+| W7 | **設計預覽與訊息審批** | 在預覽畫面點選網頁元素，請助手修改。透過飛書、釘釘、Slack 或 Telegram 接收通知、核准操作。 |
+| W8 | **CLI 與 MCP 整合** | 從終端機或 MCP 用戶端搜尋專案記憶、查看程式碼差異或交接任務。 |
+| W9 | **手機遙控** | 掃描 QR Code 連接電腦，在手機上查看即時輸出、核准操作或分派任務。 |
+| W10 | **跨裝置協作與 Linux** | 透過 SSH 將任務交給遠端開發機，在本機審查變更。提供 Linux 安裝檔。 |
 
-W4 至 W9 代表預計推出的順序，實際功能和時程以[發布公告](https://github.com/BandyAgents/bandy/releases)為準。
+W4 和 W5 已發布。後續功能與時程以[發布公告](https://github.com/BandyAgents/bandy/releases)為準。
 
 <br>
 

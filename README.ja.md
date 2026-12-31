@@ -69,15 +69,15 @@ Codex にステータスページの改修計画を依頼したら、決済プ�
 
 ## 利用を始めるには
 
-**[v0.2.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.2.0-beta.1) · テスト用のベータ版（Wave 4）です。** **円卓会議・ブレインストーミング（`/council`・`/brainstorm`）**、**利用枠一覧パネルと 429 自動切替**、**デスクトップ通知（Dock / タスクバー）**、**常時表示のレビュー進捗バー**を追加しました。Apple シリコン版と Intel 版はどちらも Developer ID で署名し、Apple の公証を受けています。Windows 版の EXE は未署名のため、SmartScreen の警告が表示される場合があります。独立した環境でテストしてください。OS によるブロック、ハッシュ値の不一致、配布元への疑問がある場合は、インストールを中止してください。
+**[v0.3.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.3.0-beta.1) · テスト用のベータ版（Wave 5）です。** エラー画面のスクリーンショットやデザイン案をチャットに貼り付けて、画像対応の AI に送信できます。1 件につき最大 5 枚まで添付でき、送信前にプレビュー、送信後に拡大表示ができます。長い回答の表示とレビューの流れも改善しました。画面表示は 10 言語に対応しています。Apple シリコン版と Intel 版はどちらも Developer ID で署名し、Apple の公証を受けています。Windows 版の EXE は未署名のため、SmartScreen の警告が表示される場合があります。独立した環境でテストしてください。OS によるブロック、ハッシュ値の不一致、配布元への疑問がある場合は、インストールを中止してください。
 
 | 環境 | ダウンロード | 確認した範囲 |
 | --- | --- | --- |
-| macOS 13 以降 · Apple シリコン | [Bandy-0.2.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-arm64.dmg) | Developer ID 署名・Apple 公証済み。実機で Wave 4 起動、ネイティブ利用枠モジュール、ASAR/Fuses を確認 |
-| macOS 13 以降 · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | Developer ID 署名・Apple 公証済み。マウントと Gatekeeper 検証のみ。Intel Mac での動作は未確認 |
-| Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | 展開して内部の x64 PE バイナリと NSIS 更新フックを検証。Windows 実機での起動は未確認 |
+| macOS 13 以降 · Apple シリコン | [Bandy-0.3.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-0.3.0-beta.1-mac-arm64.dmg) | 署名・Apple 公証済み。Apple シリコン搭載 Mac で起動、バージョン、Wave 5、ローカルの画像メッセージを確認 |
+| macOS 13 以降 · Intel | [Bandy-0.3.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-0.3.0-beta.1-mac-x64.dmg) | 署名・Apple 公証済み。アーキテクチャ、パッケージの内容、公証チケット、Gatekeeper を検証。Intel Mac での実行は未確認 |
+| Windows · x64 | [Bandy-Setup-0.3.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-Setup-0.3.0-beta.1-x64.exe) | 未署名。展開して x64 の実行ファイルとネイティブモジュールを検証。Windows 実機でのインストールと起動は未確認 |
 
-インストール前に、ファイルの SHA-256 を [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt) の同名ファイルの値と照合してください。[確認手順](https://www.bandyagents.com/?lang=ja-JP#checksums) · [v0.2.0-beta.1 リリースノート](./release-notes/v0.2.0-beta.1.md)
+インストール前に、ファイルの SHA-256 を [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/SHA256SUMS.txt) の同名ファイルの値と照合してください。[確認手順](https://www.bandyagents.com/?lang=ja-JP#checksums) · [v0.3.0-beta.1 リリースノート](./release-notes/v0.3.0-beta.1.md)
 
 インストール後、使いたいツールの認証を済ませて、Bandy の「新規プロジェクトグループ」を選びます。ここでは Codex と Antigravity を例にしましたが、普段お使いのツールを組み合わせられます。表示言語は日本語、English、简体中文、繁體中文に対応しています。
 
@@ -115,7 +115,7 @@ Bandy は登録やログインが不要で、ずっと無料です。手数料�
 
 ### 7. コードや API キーは端末の外に送信されますか？
 
-クラウドモデルを使う場合、AI ツールがプロンプトや関連するコードをサービス提供元に送信することがあります。API キーを使う場合は、設定した接続先での認証にそのキーが使われます。
+クラウドモデルを使う場合、AI ツールがプロンプトや添付画像、関連するコードをサービス提供元に送信することがあります。API キーを使う場合は、設定した接続先での認証にそのキーが使われます。
 
 Bandy はプロジェクトとタスクを端末上で管理します。チャット履歴とタスクの結果はローカルの SQLite データベースに、プロジェクト用のファイルは `.agent-hub/` に保存します。
 
@@ -126,13 +126,14 @@ Bandy はプロジェクトとタスクを端末上で管理します。チャ�
 | 段階 | 予定機能 | 利用シーン |
 | :---: | --- | --- |
 | W4 *(公開済み · v0.2)* | **円卓会議・利用枠と自動切替** | 複数 AI で読み取り専用の議論を行い、残り利用枠の一覧確認や 429 レート制限時の自動切替に対応。 |
-| W5 | **共有メモリ** | プロジェクトの決定事項を保存し、次の担当に最近の変更点を自動で伝えます。 |
-| W6 | **プレビューと承認** | 画面上の要素を選んで修正を依頼。飛書、DingTalk、Slack、Telegram で通知を受け取り、承認できます。 |
-| W7 | **CLI と MCP** | ターミナルや MCP クライアントでメモリ検索、差分確認、タスクの引き継ぎができます。 |
-| W8 | **スマホ連携** | QR コードで接続し、外出先で実行状況の確認、操作の承認、タスクの依頼ができます。 |
-| W9 | **SSH と Linux 版** | SSH でリモート開発機に作業を依頼し、手元で差分を確認できます。Linux 版も提供予定です。 |
+| W5 *(公開済み · v0.3)* | **画像の添付とレビューの改善** | 貼り付け、ドラッグ＆ドロップ、ファイル選択で、メッセージごとに最大 5 枚の画像を添付できます。対応する AI はレビューや修正の際にも元の画像を参照できます。長い回答も読みやすくなりました。 |
+| W6 | **共有メモリとバックグラウンド監視** | プロジェクトの決定事項を保存して次の担当に自動共有。任意のバックグラウンド下書き受信箱も追加。 |
+| W7 | **プレビューと承認** | 画面上の要素を選んで修正を依頼。飛書、DingTalk、Slack、Telegram で通知を受け取り、承認できます。 |
+| W8 | **CLI と MCP** | ターミナルや MCP クライアントでメモリ検索、差分確認、タスクの引き継ぎができます。 |
+| W9 | **スマホ連携** | QR コードで接続し、外出先で実行状況の確認、操作の承認、タスクの依頼ができます。 |
+| W10 | **SSH と Linux 版** | SSH でリモート開発機に作業を依頼し、手元で差分を確認できます。Linux 版も提供予定です。 |
 
-W4〜W9 はリリース予定順です。機能と公開時期は [GitHub Releases](https://github.com/BandyAgents/bandy/releases) でお知らせします。
+W4 と W5 は公開済みです。今後の機能と公開時期は [GitHub Releases](https://github.com/BandyAgents/bandy/releases) でお知らせします。
 
 <br>
 

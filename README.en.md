@@ -69,15 +69,15 @@ The Inbox also collects handoff suggestions. Confirm a read-only handoff to Anti
 
 ## Getting started
 
-**[v0.2.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.2.0-beta.1) · Beta (Wave 4) for testing only.** Adds **Multi-Agent Council & Brainstorm (`/council`, `/brainstorm`)**, the **Quota Overview panel with 429 failover**, **desktop Dock/taskbar attention alerts**, and a **persistent review-loop progress bar**. Both Mac builds are signed with Developer ID and notarized by Apple. The Windows EXE is unsigned and may trigger a SmartScreen warning. Use an isolated test environment. Stop if your system blocks installation, the checksum differs or you cannot verify the source.
+**[v0.3.0-beta.1](https://github.com/BandyAgents/bandy/releases/tag/v0.3.0-beta.1) · Beta (Wave 5) for testing only.** Send a screenshot or mockup to an agent that supports images. Attach up to five images per message, preview them before sending and open them at full size afterward. This release improves long replies and review loops. The interface is available in ten languages. Both Mac builds are signed with Developer ID and notarized by Apple. The Windows EXE is unsigned and may trigger a SmartScreen warning. Use an isolated test environment. Stop if your system blocks installation, the checksum differs or you cannot verify the source.
 
 | Platform | Download | What we tested |
 | --- | --- | --- |
-| macOS 13+ · Apple silicon | [Bandy-0.2.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-arm64.dmg) | Developer ID signed & Apple notarized; Wave 4 startup, native quota module and ASAR/fuses verified on an Apple silicon Mac |
-| macOS 13+ · Intel | [Bandy-0.2.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-0.2.0-beta.1-mac-x64.dmg) | Developer ID signed & Apple notarized; mounted and Gatekeeper-verified. No Intel Mac run yet. |
-| Windows · x64 | [Bandy-Setup-0.2.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/Bandy-Setup-0.2.0-beta.1-x64.exe) | Installer unpacked; inner x64 PE payload, native addon and NSIS hooks verified. No Windows run yet. |
+| macOS 13+ · Apple silicon | [Bandy-0.3.0-beta.1-mac-arm64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-0.3.0-beta.1-mac-arm64.dmg) | Signed and notarized. We verified startup, the version, Wave 5 and local image messages on an Apple silicon Mac. |
+| macOS 13+ · Intel | [Bandy-0.3.0-beta.1-mac-x64.dmg](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-0.3.0-beta.1-mac-x64.dmg) | Signed and notarized. We checked the architecture, contents, notarization ticket and Gatekeeper acceptance. No Intel Mac run yet. |
+| Windows · x64 | [Bandy-Setup-0.3.0-beta.1-x64.exe](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/Bandy-Setup-0.3.0-beta.1-x64.exe) | Unsigned. We unpacked the installer and checked the x64 executable and native module. No Windows installation or launch test yet. |
 
-Before installing, compare the file’s SHA-256 with its entry in [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.2.0-beta.1/SHA256SUMS.txt). [How to verify your download](https://www.bandyagents.com/?lang=en-US#checksums) · [v0.2.0-beta.1 release notes](./release-notes/v0.2.0-beta.1.md)
+Before installing, compare the file’s SHA-256 with its entry in [SHA256SUMS.txt](https://github.com/BandyAgents/bandy/releases/download/v0.3.0-beta.1/SHA256SUMS.txt). [How to verify your download](https://www.bandyagents.com/?lang=en-US#checksums) · [v0.3.0-beta.1 release notes](./release-notes/v0.3.0-beta.1.md)
 
 Once installed, sign in to your preferred coding tools, open Bandy and choose **New Project Group**. Codex and Antigravity are the pair in this example. Pick the agents you use. The app supports English, 简体中文, 繁體中文 and 日本語.
 
@@ -115,7 +115,7 @@ No. Bandy is free forever, requires no sign-in and takes no cut. Keep using your
 
 ### 7. Can my code or API keys leave my computer?
 
-When you use a cloud model, your coding tool may send prompts and relevant code to the provider. If you use an API key, the tool uses it to authenticate with the service you configured.
+When you use a cloud model, your coding tool may send prompts, attached images and relevant code to the provider. If you use an API key, the tool uses it to authenticate with the service you configured.
 
 Bandy manages projects and tasks locally. It stores chats and task results in a local SQLite database and keeps project-specific files in `.agent-hub/`.
 
@@ -126,13 +126,14 @@ Bandy manages projects and tasks locally. It stores chats and task results in a 
 | Wave | Feature | Use case |
 | :---: | --- | --- |
 | W4 *(Live · v0.2)* | **Council, quotas & failover** | Run parallel read-only council/brainstorm sessions, track remaining quotas and switch providers automatically on HTTP 429 rate limits. |
-| W5 | **Shared memory** | Save decisions and brief the next agent on recent changes automatically. |
-| W6 | **Preview and approvals** | Select a page element to request edits. Get alerts and approve tasks in Feishu, DingTalk, Slack or Telegram. |
-| W7 | **CLI and MCP** | Search project memory, review diffs and hand off tasks from a terminal or MCP client. |
-| W8 | **Mobile access** | Pair your phone by QR code to see live output, approve actions and assign tasks. |
-| W9 | **SSH and Linux** | Run tasks on a remote machine over SSH and review changes locally. Install Bandy on Linux. |
+| W5 *(Live · v0.3)* | **Images in chat and code review** | Paste, drop or select up to five images per message. Compatible agents can refer to the original images during review and revision. Long replies are easier to follow. |
+| W6 | **Shared memory & watchers** | Save decisions as shared project memory, brief the next agent automatically and collect background watcher drafts. |
+| W7 | **Preview and approvals** | Select a page element to request edits. Get alerts and approve tasks in Feishu, DingTalk, Slack or Telegram. |
+| W8 | **CLI and MCP** | Search project memory, review diffs and hand off tasks from a terminal or MCP client. |
+| W9 | **Mobile access** | Pair your phone by QR code to see live output, approve actions and assign tasks. |
+| W10 | **SSH and Linux** | Run tasks on a remote machine over SSH and review changes locally. Install Bandy on Linux. |
 
-W4 through W9 show the planned release order. See [GitHub Releases](https://github.com/BandyAgents/bandy/releases) for confirmed features and dates.
+W4 and W5 are live. See [GitHub Releases](https://github.com/BandyAgents/bandy/releases) for confirmed features and dates.
 
 <br>
 

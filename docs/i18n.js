@@ -14,7 +14,7 @@ const BANDY_I18N = {
     "coming": "公测筹备中",
     "released": "公测已发布",
     "testOnly": "仅供测试",
-    "risk": "Mac 两个版本均已签名并通过 Apple 公证（Intel 版尚未真机运行）。Windows EXE 未签名，首次运行可能触发 SmartScreen 提示。若系统拦截，请停止安装。",
+    "risk": "Mac 两个版本均已签名并通过 Apple 公证。Windows EXE 未签名，可能触发 SmartScreen 提示。Intel Mac 和 Windows 尚未实机测试。若系统拦截，请停止安装。",
     "notes": "发布说明",
     "arm": "Apple 芯片",
     "terminal": "macOS 终端",
@@ -24,7 +24,7 @@ const BANDY_I18N = {
       "多 Agent 时代，",
       "一个 Bandy 就够了"
     ],
-    "sub": "把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。",
+    "sub": "把 Codex、Claude Code、Antigravity 等 20 多款 AI 编程助手放进同一个项目群。贴一张截图，让支持读图的助手对照界面找问题。",
     "watch": "观看 1 分 46 秒产品演示",
     "progress": "查看发布进度",
     "support": "macOS 13+（Apple 芯片及 Intel）· Windows x64 · Linux 计划 v1.0",
@@ -147,7 +147,7 @@ const BANDY_I18N = {
       ],
       [
         "代码和密钥会离开电脑吗？",
-        "使用云端模型时，AI 工具可能会把提示词和相关代码发送给服务商。用 API 密钥接入时，工具会用它向你配置的服务验证身份。",
+        "使用云端模型时，AI 工具可能会把提示词、所附图片和相关代码发送给服务商。用 API 密钥接入时，工具会用它向你配置的服务验证身份。",
         "Bandy 在本机管理项目和任务，聊天记录与任务结果保存在本机的 SQLite 数据库中。项目相关文件保存在 `.agent-hub/` 目录下。"
       ]
     ],
@@ -159,9 +159,9 @@ const BANDY_I18N = {
         "邀请多位助手并行只读讨论收敛方案，统一查看多源剩余额度并在 429 限流时自动切备用。"
       ],
       [
-        "v0.3 · 即将发布",
-        "多模态发图与审修升级",
-        "支持粘贴与拖拽发图给 20+ 适配器，新增审修高水位防膨胀、PR Review 预取与长回复结论优先展示。"
+        "v0.3 · 已发布",
+        "图片消息与审修闭环",
+        "粘贴、拖入或选择图片，每条消息最多 5 张。支持读图的助手可以对照原图审查和修改，长回复也更易读。"
       ],
       [
         "v0.4",
@@ -199,7 +199,7 @@ const BANDY_I18N = {
     "coming": "公測準備中",
     "released": "公測版已發布",
     "testOnly": "僅供測試",
-    "risk": "兩個 Mac 版本皆已簽署並通過 Apple 公證（Intel 版尚未實機執行）。Windows EXE 尚未簽署，首次執行可能觸發 SmartScreen 提示。若系統攔截，請停止安裝。",
+    "risk": "兩個 Mac 版本皆已簽署並通過 Apple 公證。Windows EXE 尚未簽署，可能觸發 SmartScreen 警告。Intel Mac 和 Windows 尚未實機測試。若系統攔截，請停止安裝。",
     "notes": "版本說明",
     "arm": "Apple 晶片",
     "terminal": "macOS 終端機",
@@ -209,7 +209,7 @@ const BANDY_I18N = {
       "多 Agent 時代，",
       "一個 Bandy 就夠了"
     ],
-    "sub": "把 Codex、Claude Code、Antigravity 等 20 多款 AI 程式設計助手放進同一個專案群組。",
+    "sub": "把 Codex、Claude Code、Antigravity 等 20 多款 AI 程式設計助手放進同一個專案群組。貼上螢幕截圖，讓支援讀圖的助手對照畫面找出問題。",
     "watch": "觀看 1 分 46 秒產品示範",
     "progress": "查看發布進度",
     "support": "macOS 13+（Apple 晶片及 Intel）· Windows x64 · Linux 預計 v1.0",
@@ -332,7 +332,7 @@ const BANDY_I18N = {
       ],
       [
         "程式碼和金鑰會離開我的電腦嗎？",
-        "使用雲端模型時，AI 工具可能會將提示詞和相關程式碼傳送給服務供應商。如果透過 API 金鑰連線，工具會使用金鑰向你指定的服務驗證身分。",
+        "使用雲端模型時，AI 工具可能會將提示詞、附加的圖片和相關程式碼傳送給服務供應商。如果透過 API 金鑰連線，工具會使用金鑰向你指定的服務驗證身分。",
         "Bandy 在本機管理專案和任務，將對話紀錄與任務結果儲存在本機的 SQLite 資料庫中。專案相關檔案則存放在 `.agent-hub/` 目錄下。"
       ]
     ],
@@ -344,9 +344,9 @@ const BANDY_I18N = {
         "邀請多位助手並行唯讀討論收斂方案，統一查看多源剩餘額度並在 429 限流時自動切換備用。"
       ],
       [
-        "v0.3 · 即將發布",
-        "多模態發圖與審修升級",
-        "支援貼上與拖曳發圖給 20+ 介面卡，新增審修高水位防膨脹、PR Review 預取與長回覆結論優先顯示。"
+        "v0.3 · 已發布",
+        "圖片訊息與程式碼審查",
+        "貼上、拖曳或選取圖片，每則訊息最多 5 張。支援讀圖的助手可以對照原圖審查與修改，長篇回覆也更容易閱讀。"
       ],
       [
         "v0.4",
@@ -384,7 +384,7 @@ const BANDY_I18N = {
     "coming": "Beta in preparation",
     "released": "Beta available",
     "testOnly": "For testing only",
-    "risk": "Both Mac builds are signed with Developer ID and notarized by Apple (Intel Mac build has not been run on Intel hardware yet). The Windows EXE is unsigned and may trigger a SmartScreen warning. Stop if your system blocks installation.",
+    "risk": "Both Mac builds are Developer ID signed and notarized by Apple. The unsigned Windows EXE may trigger SmartScreen. We haven’t tested on Intel Macs or Windows PCs. Stop if your system blocks installation.",
     "notes": "Release notes",
     "arm": "Apple silicon",
     "terminal": "macOS Terminal",
@@ -394,7 +394,7 @@ const BANDY_I18N = {
       "In the multi-agent era,",
       "all you need is Bandy."
     ],
-    "sub": "Bring 20+ coding agents, including Codex, Claude Code and Antigravity, into one project chat.",
+    "sub": "Bring 20+ coding agents, including Codex, Claude Code and Antigravity, into one project chat. Paste a screenshot and ask an agent with vision to spot the problem.",
     "watch": "Watch the 1:46 demo",
     "progress": "Beta status",
     "support": "macOS 13+ (Apple silicon & Intel) · Windows x64 · Linux planned for v1.0",
@@ -517,7 +517,7 @@ const BANDY_I18N = {
       ],
       [
         "Can my code or API keys leave my computer?",
-        "When you use a cloud model, your coding tool may send prompts and relevant code to the provider. If you use an API key, the tool uses it to authenticate with the service you configured.",
+        "When you use a cloud model, your coding tool may send prompts, attached images and relevant code to the provider. If you use an API key, the tool uses it to authenticate with the service you configured.",
         "Bandy manages projects and tasks locally. It stores chats and task results in a local SQLite database and keeps project-specific files in `.agent-hub/`."
       ]
     ],
@@ -529,9 +529,9 @@ const BANDY_I18N = {
         "Run parallel read-only council/brainstorm sessions, track remaining quotas and switch providers automatically on HTTP 429 rate limits."
       ],
       [
-        "v0.3 · Coming soon",
-        "Image attachments & review upgrades",
-        "Paste or drag images across 20+ adapters, with review-loop context watermark guards, PR review prefetching and conclusion-first long replies."
+        "v0.3 · Live",
+        "Images in chat and code review",
+        "Paste, drop or select up to five images per message. Compatible agents can refer to the original images during review and revision. Long replies are easier to follow."
       ],
       [
         "v0.4",
@@ -569,7 +569,7 @@ const BANDY_I18N = {
     "coming": "ベータ版準備中",
     "released": "ベータ版公開中",
     "testOnly": "テスト専用",
-    "risk": "Mac 版はどちらも署名済みで Apple の公証を受けています（Intel Mac での実機動作は未確認）。Windows 版 EXE は未署名のため、初回実行時に SmartScreen の警告が出る場合があります。OS がブロックした場合はインストールを中止してください。",
+    "risk": "Mac 版はどちらも署名済みで Apple の公証を受けています。Windows 版の EXE は未署名のため、SmartScreen の警告が出る場合があります。Intel Mac と Windows での実機テストは未実施です。OS がブロックした場合はインストールを中止してください。",
     "notes": "リリースノート",
     "arm": "Apple シリコン",
     "terminal": "macOS ターミナル",
@@ -579,7 +579,7 @@ const BANDY_I18N = {
       "マルチエージェント時代は、",
       "Bandy ひとつで。"
     ],
-    "sub": "Codex、Claude Code、Antigravity など 20 種類以上の AI を、プロジェクトごとのチャットに集められます。",
+    "sub": "Codex、Claude Code、Antigravity など 20 種類以上の AI をプロジェクトのチャットに集め、画像対応の AI にスクリーンショットを見せて問題を相談できます。",
     "watch": "デモを見る（1 分 46 秒）",
     "progress": "配布状況",
     "support": "macOS 13 以降（Apple シリコン・Intel）· Windows x64 · Linux は v1.0 予定",
@@ -702,7 +702,7 @@ const BANDY_I18N = {
       ],
       [
         "コードや API キーは端末の外に送信されますか？",
-        "クラウドモデルを使う場合、AI ツールがプロンプトや関連するコードをサービス提供元に送信することがあります。API キーを使う場合は、設定した接続先での認証にそのキーが使われます。",
+        "クラウドモデルを使う場合、AI ツールがプロンプトや添付画像、関連するコードをサービス提供元に送信することがあります。API キーを使う場合は、設定した接続先での認証にそのキーが使われます。",
         "Bandy はプロジェクトとタスクを端末上で管理します。チャット履歴とタスクの結果はローカルの SQLite データベースに、プロジェクト用のファイルは `.agent-hub/` に保存します。"
       ]
     ],
@@ -714,9 +714,9 @@ const BANDY_I18N = {
         "複数 AI で読み取り専用の議論を行い、残り利用枠の一覧確認や 429 レート制限時の自動切替に対応。"
       ],
       [
-        "v0.3 · まもなく公開",
-        "画像添付とレビュー強化",
-        "20 種類以上のツールへの画像送信に対応。高コンテキスト時の自動圧縮、PR レビュー事前取得、結論優先の長文表示を追加。"
+        "v0.3 · 公開済み",
+        "画像の添付とレビューの改善",
+        "貼り付け、ドラッグ＆ドロップ、ファイル選択で、メッセージごとに最大 5 枚の画像を添付できます。対応する AI はレビューや修正の際にも元の画像を参照できます。長い回答も読みやすくなりました。"
       ],
       [
         "v0.4",
